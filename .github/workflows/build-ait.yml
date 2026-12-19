@@ -1,0 +1,46 @@
+name: build-ait
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-ait:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build web app (Vite)
+        run: npm run build
+
+      - name: Build Apps in Toss artifact (.ait)
+        run: npx ait build
+
+      - name: Verify artifact
+        run: |
+          ls -la protein-deal.ait
+          echo "magic: $(head -c 8 protein-deal.ait)"
+          test "$(head -c 8 protein-deal.ait)" = "AITBUNDL"
+          ls -la dist
+
+      - name: Upload Apps in Toss artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: protein-deal-ait
+          path: |
+            protein-deal.ait
+            dist/**
+          if-no-files-found: error
