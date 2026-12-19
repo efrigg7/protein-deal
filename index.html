@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3182F6">
+<title>단백질·저당 특가</title>
+<style>
+:root {
+  --bg: #F2F4F6;
+  --card: #FFFFFF;
+  --fill: #F2F4F6;
+  --text: #191F28;
+  --sub: #6B7684;
+  --faint: #8B95A1;
+  --blue: #3182F6;
+  --blue-soft: rgba(49, 130, 246, 0.10);
+  --red: #F04452;
+  --red-soft: rgba(240, 68, 82, 0.10);
+  --green: #03B26C;
+  --green-soft: rgba(3, 178, 108, 0.10);
+  --line: rgba(0, 0, 0, 0.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101114;
+    --card: #1B1D22;
+    --fill: rgba(255, 255, 255, 0.08);
+    --text: #F4F5F7;
+    --sub: #B0B8C1;
+    --faint: #7E8490;
+    --blue: #4593FC;
+    --blue-soft: rgba(69, 147, 252, 0.18);
+    --red: #FF5E6B;
+    --red-soft: rgba(255, 94, 107, 0.18);
+    --green: #2AD28F;
+    --green-soft: rgba(42, 210, 143, 0.16);
+    --line: rgba(255, 255, 255, 0.08);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Pretendard, system-ui, -apple-system, sans-serif;
+  font-variant-numeric: tabular-nums;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-tap-highlight-color: transparent;
+}
+.wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 0 calc(28px + env(safe-area-inset-bottom));
+}
+.disclosure {
+  padding: 8px 16px;
+  background: var(--card);
+  color: var(--sub);
+  font-size: 11px;
+  line-height: 1.4;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+}
+.topbar {
+  background: var(--card);
+  padding: 14px 16px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.brand-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 10px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.brand-name {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.live-tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--green);
+  background: var(--green-soft);
+  padding: 3px 7px;
+  border-radius: 999px;
+}
+.fav-pill {
+  appearance: none;
+  border: 0;
+  background: var(--fill);
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  min-height: 38px;
+  padding: 0 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: transform 120ms ease-out;
+}
+.fav-pill.active {
+  background: var(--red);
+  color: #fff;
+}
+.fav-pill:active { transform: scale(.96); }
+
+.hero-wrap {
+  padding: 10px 16px 14px;
+  background: var(--card);
+}
+.hero {
+  background: linear-gradient(135deg, #1B64DA 0%, #3182F6 58%, #57A0FF 100%);
+  color: #fff;
+  border-radius: 20px;
+  padding: 18px 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  right: -28px;
+  top: -32px;
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+}
+.hero-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  position: relative;
+  z-index: 1;
+}
+.hero-badge {
+  background: #fff;
+  color: #1B64DA;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 9px;
+  border-radius: 999px;
+}
+.timer {
+  background: rgba(16, 24, 40, 0.28);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.hero-title {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+  position: relative;
+  z-index: 1;
+}
+.hero-sub {
+  margin: 0;
+  font-size: 12.5px;
+  color: rgba(255, 255, 255, 0.90);
+  line-height: 1.4;
+  position: relative;
+  z-index: 1;
+}
+
+.section {
+  background: var(--card);
+  margin-top: 8px;
+  padding: 16px 0 18px;
+}
+.sec-head {
+  padding: 0 16px 12px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+.sec-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.sec-sub {
+  font-size: 12px;
+  color: var(--sub);
+}
+
+.top-scroll {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 0 16px 4px;
+  scrollbar-width: none;
+}
+.top-scroll::-webkit-scrollbar { display: none; }
+.top-card {
+  flex: 0 0 144px;
+  background: var(--card);
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  cursor: pointer;
+  transition: transform 120ms ease-out;
+}
+.top-card:active { transform: scale(.97); }
+.top-img-box {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background: #F6F7F9;
+  overflow: hidden;
+}
+.top-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.rank-badge {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  background: #191F28;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 7px;
+  border-radius: 8px;
+}
+.rank-badge.r1 { background: var(--red); }
+.top-info {
+  padding: 8px 9px 10px;
+}
+.top-name {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.32;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 32px;
+}
+.top-unit {
+  margin-top: 3px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--green);
+}
+.top-price {
+  margin-top: 2px;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.cats {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 0 16px 12px;
+  scrollbar-width: none;
+}
+.cats::-webkit-scrollbar { display: none; }
+.cat-btn {
+  appearance: none;
+  border: 0;
+  background: var(--fill);
+  color: var(--sub);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: 999px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 120ms ease-out;
+}
+.cat-btn.active {
+  background: var(--text);
+  color: var(--card);
+}
+.cat-btn:active { transform: scale(.96); }
+
+.toolbar {
+  padding: 0 16px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.count {
+  font-size: 12.5px;
+  color: var(--sub);
+}
+.sort-wrap {
+  display: flex;
+  gap: 4px;
+  background: var(--fill);
+  padding: 3px;
+  border-radius: 999px;
+}
+.sort-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--sub);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  min-height: 30px;
+  padding: 0 10px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.sort-btn.active {
+  background: var(--card);
+  color: var(--text);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 10px;
+  padding: 0 16px;
+}
+@media (min-width: 600px) {
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 12px; }
+}
+.prod-card {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: transform 120ms ease-out;
+}
+.prod-card:active { transform: scale(.98); }
+.thumb-wrap {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #F6F7F9;
+  margin-bottom: 8px;
+  border: 1px solid var(--line);
+}
+.thumb-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.ship-badge {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  background: rgba(25, 31, 40, 0.80);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 6px;
+  border-radius: 6px;
+}
+.ship-badge.rocket { background: rgba(49, 130, 246, 0.92); }
+.ship-badge.fresh { background: rgba(3, 178, 108, 0.92); }
+.heart-btn {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  appearance: none;
+  border: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.94);
+  color: #6B7684;
+  font-size: 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+.heart-btn.saved { color: var(--red); }
+.unit-pill {
+  align-self: flex-start;
+  background: var(--green-soft);
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 7px;
+  border-radius: 6px;
+  margin-bottom: 4px;
+}
+.p-name {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 36px;
+}
+.p-price {
+  margin-top: 4px;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.p-cat {
+  margin-top: 2px;
+  font-size: 11.5px;
+  color: var(--sub);
+}
+.empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 36px 12px;
+  color: var(--sub);
+  font-size: 14px;
+}
+
+.footer-box {
+  margin: 12px 16px 0;
+  background: var(--card);
+  border-radius: 18px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer-title { margin: 0; font-size: 14px; font-weight: 800; }
+.footer-desc { margin: 0; font-size: 12.5px; color: var(--sub); line-height: 1.48; }
+.sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: none;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 50;
+}
+.sheet-backdrop.open { display: flex; }
+.sheet {
+  width: 100%;
+  max-width: 520px;
+  max-height: 88vh;
+  overflow-y: auto;
+  background: var(--card);
+  border-radius: 24px 24px 0 0;
+  padding: 12px 18px calc(22px + env(safe-area-inset-bottom));
+}
+.sheet-handle {
+  width: 40px;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--line);
+  margin: 0 auto 14px;
+}
+.sheet-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  border-radius: 16px;
+  background: #FFFFFF;
+  margin-bottom: 14px;
+}
+.sheet-title {
+  margin: 6px 0 4px;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+.sheet-price {
+  font-size: 24px;
+  font-weight: 800;
+  margin: 8px 0 12px;
+}
+.sheet-stats {
+  background: var(--fill);
+  border-radius: 14px;
+  padding: 12px 14px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.stat-label { font-size: 11.5px; color: var(--sub); }
+.stat-val { font-size: 14.5px; font-weight: 800; margin-top: 2px; }
+.sheet-actions { display: flex; gap: 8px; }
+.sheet-close {
+  appearance: none;
+  border: 0;
+  background: var(--fill);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: 14px;
+  cursor: pointer;
+}
+.sheet-buy {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  background: var(--blue);
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 800;
+  border-radius: 14px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="disclosure">
+    ※ 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+  </div>
+
+  <div class="topbar">
+    <div class="brand">
+      <span class="brand-dot">단</span>
+      <h1 class="brand-name">단백질·저당 특가</h1>
+      <span class="live-tag">실상품 연결됨</span>
+    </div>
+    <button type="button" id="savedToggle" class="fav-pill">♥ <span id="savedCount">0</span></button>
+  </div>
+
+  <div class="hero-wrap">
+    <div class="hero">
+      <div class="hero-row">
+        <span class="hero-badge">쿠팡파트너스 API 연동</span>
+        <span class="timer" id="countdown">마감까지 --:--:--</span>
+      </div>
+      <h2 class="hero-title">개당·팩당 체감가까지<br>한눈에 보는 단백질·저당</h2>
+      <p class="hero-sub">2026-12-19 20:05 기준 실제 상품·가격·제휴 링크로 불러왔어요. 눌러서 바로 쿠팡으로 이동해요!</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="sec-head">
+      <h2 class="sec-title">🔥 개당 가성비 TOP 3</h2>
+      <span class="sec-sub">단위당 가격 기준</span>
+    </div>
+    <div class="top-scroll" id="topRow"></div>
+  </div>
+
+  <div class="section">
+    <div class="sec-head">
+      <h2 class="sec-title">전체 상품</h2>
+      <span class="sec-sub" id="resultCount">0개</span>
+    </div>
+
+    <div class="cats" id="catChips"></div>
+
+    <div class="toolbar">
+      <span class="count">카드를 눌러 상세·쿠팡 이동</span>
+      <div class="sort-wrap">
+        <button type="button" class="sort-btn active" data-sort="popular">추천순</button>
+        <button type="button" class="sort-btn" data-sort="price">낮은가격</button>
+        <button type="button" class="sort-btn" data-sort="unit">개당단가</button>
+      </div>
+    </div>
+
+    <div class="grid" id="dealGrid"></div>
+  </div>
+
+  <div class="footer-box">
+    <h3 class="footer-title">가격·배송 정보 안내</h3>
+    <p class="footer-desc">이 미니앱은 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다. 표시된 가격·배송 정보는 2026-12-19 20:05 기준이며, 실제 가격·재고·배송 조건은 구매 전 쿠팡 상품 페이지에서 확인해 주세요.</p>
+    <p class="footer-desc">결제·배송·환불 및 가품 처리는 쿠팡 정책을 따르며, 앱 관련 문의는 efrigg@gmail.com 으로 보내 주세요.</p>
+  </div>
+</div>
+
+<div class="sheet-backdrop" id="sheetBackdrop">
+  <div class="sheet" id="sheet">
+    <div class="sheet-handle"></div>
+    <img class="sheet-img" id="sheetImg" src="" alt="">
+    <div id="sheetBadge" class="unit-pill"></div>
+    <h2 class="sheet-title" id="sheetTitle"></h2>
+    <div class="p-cat" id="sheetMeta"></div>
+    <div class="sheet-price" id="sheetPrice"></div>
+    <div class="sheet-stats">
+      <div>
+        <div class="stat-label" id="sheetUnitLabel">단위 체감가</div>
+        <div class="stat-val" id="sheetUnitVal"></div>
+      </div>
+      <div>
+        <div class="stat-label">배송 정보</div>
+        <div class="stat-val" id="sheetShip"></div>
+      </div>
+    </div>
+    <div class="sheet-actions">
+      <button type="button" class="sheet-close" id="sheetClose">닫기</button>
+      <a class="sheet-buy" id="sheetBuy" href="https://www.coupang.com">쿠팡에서 보기</a>
+    </div>
+  </div>
+</div>
+
+<script>
+const CATEGORIES = [
+  { id: 'all', label: '전체' },
+  { id: 'shake', label: '프로틴' },
+  { id: 'chicken', label: '닭가슴살' },
+  { id: 'drink', label: '제로음료' },
+  { id: 'snack', label: '저당간식' }
+];
+
+const DEALS = [
+  {
+    id: 'cp_19804404986',
+    rank: 1,
+    cat: 'snack',
+    catLabel: '저당간식',
+    img: 'real_8.jpg',
+    ship: '로켓배송',
+    shipClass: 'rocket',
+    name: '닥터유 프로단백질바 크런치 한입쏙 34p',
+    priceNow: 10920,
+    badge: '개당 약 321원',
+    unitLabel: '34p 기준 1개당',
+    unitVal: '약 321원',
+    unitPrice: 321,
+    url: 'https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9788821835&itemId=19804404986&vendorItemId=86906686317&traceid=V0-153-b5625d19ff64199e&requestid=20261219200545424219957722&token=31850C%7CMIXED&pt=0&slot=2'
+  },
+  {
+    id: 'cp_27530091643',
+    rank: 2,
+    cat: 'snack',
+    catLabel: '저당간식',
+    img: 'real_9.jpg',
+    ship: '로켓배송',
+    shipClass: 'rocket',
+    name: '호정가 하루 영양바 20p, 1개, 500g',
+    priceNow: 13590,
+    badge: '개당 약 680원',
+    unitLabel: '20p 기준 1개당',
+    unitVal: '약 680원',
+    unitPrice: 680,
+    url: 'https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8463348565&itemId=27530091643&vendorItemId=92306211837&traceid=V0-153-f8f03e25b38ebf70&clickBeacon=2389a810-fb9c-11f1-a9d7-2dea1404589b%7E3&requestid=20261219200545424219957722&token=31850C%7CMIXED&pt=1&slot=1'
+  },
+  {
+    id: 'cp_25849616606',
+    rank: 3,
+    cat: 'drink',
+    catLabel: '제로음료',
+    img: 'real_6.jpg',
+    ship: '로켓배송',
+    shipClass: 'rocket',
+    name: '[공식] 보람바이오 청포도소다 제로, 24개, 350ml',
+    priceNow: 16890,
+    badge: '캔당 약 704원',
+    unitLabel: '24캔 기준 1캔당',
+    unitVal: '약 704원',
+    unitPrice: 704,
+    url: 'https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8863708481&itemId=25849616606&vendorItemId=95239320828&traceid=V0-153-b64fcd5b34bcfe15&clickBeacon=234a5520-fb9c-11f1-9847-07628a5980ec%7E3&requestid=20261219200545007258711781&token=31850C%7CMIXED&pt=1&slot=1'
+  },
+  {
+    id: 'cp_28235580949',
+    rank: 4,
+    cat: 'chicken',
+    catLabel: '닭가슴살',
+    img: 'real_3.jpg',
+    ship: '일반배송',
+    shipClass: '',
+    name: '뺀닭 블랙페퍼 닭가슴살, 50개, 100g',
+    priceNow: 60000,
+    badge: '팩당 1,200원',
+    unitLabel: '50개 기준 1팩당',
+    unitVal: '1,200원',
+    unitPrice: 1200,
+    url: 'https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9482806099&itemId=28235580949&vendorItemId=95189260724&traceid=V0-153-83eae9f3b8aa1d21&clickBeacon=23120710-fb9c-11f1-a73c-6cc655b688b0%7E3&requestid=20261219200544626256953774&token=31850C%7CMIXED&pt=1&slot=1'
+  },
+  {
+    id: 'cp_23434077985',
+    rank: 5,
+    cat: 'chicken',
+    catLabel: '닭가슴살',
+    img: 'real_4.jpg',
+    ship: '무료배송',
+    shipClass: '',
+    name: '햇살닭 소스 통살 닭가슴살 맛보기 10종, 50개, 100g',
+    priceNow: 65900,
+    badge: '팩당 1,318원',
+    unitLabel: '50개 기준 1팩당',
+    unitVal: '1,318원',
+    unitPrice: 1318,
+    url: 'https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8189859141&itemId=23434077985&vendorItemId=90461007419&traceid=V0-153-0f26335c6e589fe8&clickBeacon=23120710-fb9c-11f1-a3ba-af7c9b804a45%7E3&requestid=20261219200544626256953774&token=31850C%7CMIXED&pt=1&slot=2'
+  },
+  {
+    id: 'cp_25753034367',
+    rank: 6,
+    cat: 'drink',
+    catLabel: '제로음료',
+    img: 'real_7.jpg',
+    ship: '무료배송',
+    shipClass: '',
+    name: '[드링킹] 몬스터 에너지 355ml 4종 24캔 (울트라·시트라·피치킨·레모네이드)',
+    priceNow: 38000,
+    badge: '캔당 약 1,583원',
+    unitLabel: '24캔 기준 1캔당',
+    unitVal: '약 1,583원',
+    unitPrice: 1583,
+    url: 'https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8837201650&itemId=25753034367&vendorItemId=92741302216&traceid=V0-153-d6c9a797b7e12e89&requestid=20261219200545007258711781&token=31850C%7CMIXED&pt=0&slot=3'
+  },
+  {
+    id: 'cp_29408543446',
+    rank: 7,
+    cat: 'shake',
+    catLabel: '프로틴',
+    img: 'real_2.jpg',
+    ship: '로켓배송',
+    shipClass: 'rocket',
+    name: '업발란스 단백질 쉐이크 곡물맛 45g, 5개',
+    priceNow: 11900,
+    badge: '팩당 2,380원',
+    unitLabel: '5개 기준 1팩당',
+    unitVal: '2,380원',
+    unitPrice: 2380,
+    url: 'https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9819194675&itemId=29408543446&vendorItemId=96319022431&traceid=V0-153-2c26f1d899320d8f&requestid=20261219200544172015349493&token=31850C%7CGM&pt=0&slot=3'
+  },
+  {
+    id: 'cp_29198064198',
+    rank: 8,
+    cat: 'shake',
+    catLabel: '프로틴',
+    img: 'real_1.jpg',
+    ship: '로켓배송',
+    shipClass: 'rocket',
+    name: '얼티브 프로틴 고소한맛',
+    priceNow: 12050,
+    badge: '로켓배송 프로틴',
+    unitLabel: '구성 상세',
+    unitVal: '쿠팡에서 확인',
+    unitPrice: 99999,
+    url: 'https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7991437936&itemId=29198064198&vendorItemId=96118561716&traceid=V0-153-8b63656d3064e714&requestid=20261219200544172015349493&token=31850C%7CGM&pt=0&slot=1'
+  },
+  {
+    id: 'cp_28474223380',
+    rank: 9,
+    cat: 'chicken',
+    catLabel: '닭가슴살',
+    img: 'real_5.jpg',
+    ship: '로켓프레시',
+    shipClass: 'fresh',
+    name: '[로켓프레시] 매맛닭 매일매일 맛있는 소스 닭가슴살 달콤불갈비 (냉동)',
+    priceNow: 11900,
+    badge: '로켓프레시 냉동',
+    unitLabel: '구성 상세',
+    unitVal: '쿠팡에서 확인',
+    unitPrice: 99999,
+    url: 'https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9526089813&itemId=28474223380&vendorItemId=95424456522&traceid=V0-153-cb1c8be64f5478d4&requestid=20261219200544626256953774&token=31850C%7CMIXED&pt=0&slot=3'
+  }
+];
+
+let currentCat = sessionStorage.getItem('pd_cat') || 'all';
+let currentSort = sessionStorage.getItem('pd_sort') || 'popular';
+let showSavedOnly = sessionStorage.getItem('pd_saved_only') === '1';
+
+function isSaved(id) {
+  return localStorage.getItem('pd_fav_' + id) === '1';
+}
+function toggleSaved(id, ev) {
+  if (ev) ev.stopPropagation();
+  if (isSaved(id)) localStorage.removeItem('pd_fav_' + id);
+  else localStorage.setItem('pd_fav_' + id, '1');
+  render();
+}
+function updateCountdown() {
+  const now = new Date();
+  const end = new Date(now);
+  end.setHours(23, 59, 59, 999);
+  const diff = Math.max(0, Math.floor((end - now) / 1000));
+  const h = String(Math.floor(diff / 3600)).padStart(2, '0');
+  const m = String(Math.floor((diff % 3600) / 60)).padStart(2, '0');
+  const s = String(diff % 60).padStart(2, '0');
+  document.getElementById('countdown').textContent = '마감까지 ' + h + ':' + m + ':' + s;
+}
+function openSheet(d) {
+  document.getElementById('sheetImg').src = d.img;
+  document.getElementById('sheetBadge').textContent = d.badge;
+  document.getElementById('sheetTitle').textContent = d.name;
+  document.getElementById('sheetMeta').textContent = d.catLabel + ' · 2026-12-19 20:05 기준';
+  document.getElementById('sheetPrice').textContent = d.priceNow.toLocaleString('ko-KR') + '원';
+  document.getElementById('sheetUnitLabel').textContent = d.unitLabel;
+  document.getElementById('sheetUnitVal').textContent = d.unitVal;
+  document.getElementById('sheetShip').textContent = d.ship;
+  document.getElementById('sheetBuy').setAttribute('href', d.url);
+  document.getElementById('sheetBackdrop').classList.add('open');
+}
+function closeSheet() {
+  document.getElementById('sheetBackdrop').classList.remove('open');
+}
+
+function renderTop() {
+  const row = document.getElementById('topRow');
+  row.innerHTML = '';
+  for (const d of DEALS.slice(0, 3)) {
+    const el = document.createElement('div');
+    el.className = 'top-card';
+    el.innerHTML = `
+      <div class="top-img-box">
+        <img src="${d.img}" alt="${d.name}">
+        <span class="rank-badge${d.rank === 1 ? ' r1' : ''}">${d.rank}위</span>
+      </div>
+      <div class="top-info">
+        <div class="top-name">${d.name}</div>
+        <div class="top-unit">${d.badge}</div>
+        <div class="top-price">${d.priceNow.toLocaleString('ko-KR')}원</div>
+      </div>
+    `;
+    el.addEventListener('click', () => openSheet(d));
+    row.appendChild(el);
+  }
+}
+
+function render() {
+  let favCount = 0;
+  for (const d of DEALS) if (isSaved(d.id)) favCount++;
+  document.getElementById('savedCount').textContent = String(favCount);
+  document.getElementById('savedToggle').classList.toggle('active', showSavedOnly);
+
+  const chipWrap = document.getElementById('catChips');
+  chipWrap.innerHTML = '';
+  for (const c of CATEGORIES) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'cat-btn' + (currentCat === c.id ? ' active' : '');
+    b.textContent = c.label;
+    b.addEventListener('click', () => {
+      currentCat = c.id;
+      sessionStorage.setItem('pd_cat', currentCat);
+      render();
+    });
+    chipWrap.appendChild(b);
+  }
+
+  document.querySelectorAll('.sort-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.sort === currentSort);
+  });
+
+  let items = DEALS.filter(d => {
+    if (showSavedOnly && !isSaved(d.id)) return false;
+    if (currentCat !== 'all' && d.cat !== currentCat) return false;
+    return true;
+  });
+
+  items = items.slice().sort((a, b) => {
+    if (currentSort === 'price') return a.priceNow - b.priceNow;
+    if (currentSort === 'unit') return a.unitPrice - b.unitPrice;
+    return a.rank - b.rank;
+  });
+
+  document.getElementById('resultCount').textContent = items.length + '개';
+
+  const grid = document.getElementById('dealGrid');
+  grid.innerHTML = '';
+  if (!items.length) {
+    const e = document.createElement('div');
+    e.className = 'empty';
+    e.textContent = showSavedOnly ? '아직 찜한 상품이 없어요.' : '조건에 맞는 상품이 없어요.';
+    grid.appendChild(e);
+    return;
+  }
+
+  for (const d of items) {
+    const saved = isSaved(d.id);
+    const card = document.createElement('div');
+    card.className = 'prod-card';
+    card.innerHTML = `
+      <div class="thumb-wrap">
+        <img src="${d.img}" alt="${d.name}">
+        <span class="ship-badge ${d.shipClass}">${d.ship}</span>
+        <button type="button" class="heart-btn${saved ? ' saved' : ''}" aria-label="찜">${saved ? '♥' : '♡'}</button>
+      </div>
+      <span class="unit-pill">${d.badge}</span>
+      <h3 class="p-name">${d.name}</h3>
+      <div class="p-price">${d.priceNow.toLocaleString('ko-KR')}원</div>
+      <div class="p-cat">${d.catLabel}</div>
+    `;
+    card.addEventListener('click', () => openSheet(d));
+    card.querySelector('.heart-btn').addEventListener('click', (ev) => toggleSaved(d.id, ev));
+    grid.appendChild(card);
+  }
+}
+
+document.getElementById('savedToggle').addEventListener('click', () => {
+  showSavedOnly = !showSavedOnly;
+  sessionStorage.setItem('pd_saved_only', showSavedOnly ? '1' : '0');
+  render();
+});
+document.querySelectorAll('.sort-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    currentSort = btn.dataset.sort;
+    sessionStorage.setItem('pd_sort', currentSort);
+    render();
+  });
+});
+document.getElementById('sheetClose').addEventListener('click', closeSheet);
+document.getElementById('sheetBackdrop').addEventListener('click', (ev) => {
+  if (ev.target === ev.currentTarget) closeSheet();
+});
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+renderTop();
+render();
+</script>
+</body>
+</html>

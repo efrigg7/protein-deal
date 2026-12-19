@@ -1,0 +1,22 @@
+{
+  "name": "protein-deal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "단백질·저당 특가 — 앱인토스 미니앱 (protein-deal)",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "vite build",
+    "build:ait": "ait build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "@apps-in-toss/web-framework": "^3.13.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
