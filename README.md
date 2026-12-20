@@ -37,6 +37,7 @@ Vite + `@apps-in-toss/web-framework` SDK 3.x 구조이며, GitHub Actions에서 
 1. **GitHub Secrets** (저장소 Settings → Secrets and variables → Actions → New repository secret)
    - `COUPANG_ACCESS_KEY` = 쿠팡파트너스 Access Key
    - `COUPANG_SECRET_KEY` = 쿠팡파트너스 Secret Key
+   - (볼트에 저장된 이름 그대로 `COUPANG_PARTNERS_ACCESS_KEY` / `COUPANG_PARTNERS_SECRET_KEY` 로 등록해도 워크플로가 그대로 읽습니다.)
 2. **공개 `deals.json` 위치** — 앱은 아래 두 URL을 차례로 시도합니다.
    - `https://raw.githubusercontent.com/efrigg7/protein-deal/main/deals.json` (기본)
    - `https://raw.githubusercontent.com/efrigg7/protein-deal-data/main/deals.json` (대안)
