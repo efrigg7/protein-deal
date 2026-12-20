@@ -1,6 +1,6 @@
 {
   "name": "protein-deal",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "description": "단백질·저당 특가 — 앱인토스 미니앱 (protein-deal)",
@@ -8,7 +8,8 @@
     "dev": "vite --host 0.0.0.0 --port 5173",
     "build": "vite build",
     "build:ait": "ait build",
-    "preview": "vite preview --host 0.0.0.0 --port 4173"
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "update:deals": "node scripts/update-deals.mjs"
   },
   "engines": {
     "node": ">=20.19.0"
