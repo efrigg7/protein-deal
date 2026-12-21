@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T18:00:40+09:00",
+  "updatedAt": "2026-12-21T19:19:13+09:00",
   "categories": [
     "전체",
     "닭가슴살",
@@ -9,7 +9,8 @@
     "저당 소스",
     "제로 간식",
     "다이어트 음식",
-    "저당 잼·베이커리"
+    "저당 잼·베이커리",
+    "그릭요거트"
   ],
   "items": [
     {
@@ -23,13 +24,13 @@
       "unitPrice": 1200,
       "unitVal": "1,200원",
       "badge": "개당 1,200원",
-      "image": "https://ads-partners.coupang.com/image1/ZTpxmIuXVlzpgl-bZeAJ1IVi7Qp6yBv0cK_i1Ly8F0FYoUyHOXBKW2Qz36M5M0JAJ95sci_I4HsJEZzAaVoZSAVsZF7NWpz2dQjc6pyG0Sb8QRMG9S4S6kKkm0K1tveJ1XYlx5--cVb3fEtPXtx1CLC6TKABAUtTrN2yH6OLLyQI22DXwysyiMn8s8aNSkR-AwDRy-ODDtV4h4UjZED10C7Rk1Zvpp-09kPAaxeVVhadSwjY_I18RLCTGIU_07hahe6PLTQTDJiYAEMQlmKzIExuePoleR42hA1tuaqJtvu8vCDB_6FAW2YqqOB_W4xHnV_knH3bhaALHiWIlCmnu6GXX24dueoRKHCQfCb2ATWfl1JXCbLIbwCtsHDsIaaG9gqFaMPk18mpTELhnizGmw3cKx2CtDuouO6jjbCFmX3TFtVydVaywMwE09IYQxSjZWZ-NxJzjtBUwfghBUNqStsUcGRhMSbrgIUTN9Q84yBb76EkwMJBVyJYs3F1GXtg7UQ7dFUjke_aggrkwd04cOtp0Jdshw==",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9482806099&itemId=28235580949&vendorItemId=95189260724&traceid=V0-153-83eae9f3b8aa1d21&clickBeacon=dbee3890-fd1c-11f1-a853-ffb2a0171715%7E3&requestid=20261221175941560030747961&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/5_e-efG4ChAFiNEn51wHrB8UaqWyVa1eZNnH9IkKkDblAz9SfIBhggQyFqoqDrgrlHVEFxez2Do2zYZmL5tsYm97xFdAGIiriXtB5n9PI73wNxxRpYSP0otXBEjDZHwEvDILeUcnR5c_xvgnyen9p5xt_StyACjMQcTuDtsYTT2hnvL2U_LsT6qxwW__KehbG8pieEkdxxHJWe-PFR1mvsZdvwjECH3h3K7FNiEa5-WFMrtcEGp6PRuVwQY8JMeVGGcpBQ6j0NZH-zu0pxFvAlD2m2f-4Gm1foejqPzxMIbE0jxKq8IB3zUTAyXHUdpPBmBTvCyq-z1Je2I2vxhXbQT-5FS-l9B_yxFxRuF_soFUKyvgMLQUjs0ezva0zkZKJUn3u7EsvaJuVMhA5xQymIEVmsICMf3j3vnrFA8-7S9KW5fhYAlTwLHu4Dn644N0zh8tNlEGI-4gqYdxcnUhK8H2tgJyBPZdKsfc-xhDCoINeNQO_dDBD88g2S1kZEhxlsS54dIZmCNLtRtS6uXNTfKqcuHr",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9482806099&itemId=28235580949&vendorItemId=95189260724&traceid=V0-153-83eae9f3b8aa1d21&clickBeacon=d0f5af30-fd27-11f1-b465-33e9ee0a857c%7E3&requestid=20261221191807564073833439&token=31850C%7CMIXED&pt=1&slot=1",
       "ship": "일반배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8176622053",
@@ -42,13 +43,13 @@
       "unitPrice": 1021,
       "unitVal": "1,021원",
       "badge": "개당 1,021원",
-      "image": "https://ads-partners.coupang.com/image1/obNFiovpHCAVWxO5oSmrY0P3CCpe0VxlpuPw_QoTsTuC1BtAC1GuvzXCFNGjfT3lR0g4lVvMzPJU3njMuhaOxK-F5nt9CZYI5F72UNzU8MSJyAA19lA8a0NNz-5JsSPAMibclhz9bpaRKbJZlboazkFyjHNh1aUMiVGp0emAkBnDVt-Blg-ISzzNn-V7XEJ2TpkBCYJvpmkQYLNB7JIvjaJfU2IHE5DsZ0Ra7jvgYrhs5sllzEbZwDLRT6NaTYGTwem5lg5JsvNkauBEubCvdF3o4lrfA0sJ52KhB0dBrhNZsflVZixahQII0HZ6SqnN023AvD3jUAb9Jtx9bwIITQLeNmCU8HE5pee8Ja4Wu3F27kFX8L7eLfuKJlrl-sMupN7nAEzwo3c7wcfUsN-p_p_dbKu4YohiXFnXSWlXXMX1zo_c9V3LDFELOWTc7Ofi9_-fsXNaQrrptow7hOX8ozr5xYjpCXEMuhA2A1Q3FruQ-7pI0eGK1mxDKs1PcO7FI0NLEq7JL3kI1nitAdgrfI8yLjZ9fw4=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8176622053&itemId=23367048537&vendorItemId=90203613120&traceid=V0-153-00f20cd12f0ac563&clickBeacon=dd10e6a0-fd1c-11f1-955f-3c899701fe17%7E3&requestid=20261221175943413256951868&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/zQKi_01kVghO9e59zc6_rZOlc7Z8SBGh0jlXniElI6M3NcbjL8iJ5yMvEbkM50jGpHctWQbtkM_NuWhWtsEo1I9teM6BOhWeIxTAo-87wsa6YRu29tiKJ5auDPwNBtqrgYSgC1GNp7vJ81yjfiCHD9oENBgfzC0TC-lJEHHw9s6A7qkGSBhk5sapGVpKO5fxM6RB-72dt0vOMrSaJ8V5UPaNGytByAFgqUQlIxsRhnd7UAj2D8qIoDjphaQMwi9YyF1BZKL3VSC4HZWuvICPzWgGA2TNC7NgST32BcI-9asiGX_OXF4ZxcECW8cR18Ok381dP8tkXnXZOBEPnp6Hnm49tcXJLN6R5QRu3bRoVlbHS7ZNx-yWcMKM613XIlcUhNz_vXtN59QSKHDWzQ66zv0-ZXrHLWWGPSP8nXYjk2oGdUzwE5J7JlsdJ_OaRxN93y3P9pJn1PJ65q_ggULHRvy3-VRI0D_zpohfUY3mxpp594O6aUE8-zc1V1NWlEJKDj2Yf24mhZS6Yg041O9Xjvjww_gA",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8176622053&itemId=23367048537&vendorItemId=90203613120&traceid=V0-153-00f20cd12f0ac563&clickBeacon=d20bda20-fd27-11f1-a72c-5f690d9d587b%7E3&requestid=20261221191809410326914161&token=31850C%7CMIXED&pt=1&slot=1",
       "ship": "무료배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": true,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9251379718",
@@ -61,13 +62,13 @@
       "unitPrice": 1783,
       "unitVal": "1,783원",
       "badge": "개당 1,783원",
-      "image": "https://ads-partners.coupang.com/image1/4CS2D4AEmPekrvg84EGKH1f_Ei21fD-LYwi4Boa9FP9tngvPFIDrz7DnalklOjWekCNLpxWQOfOHVsc_xhIeGDe78fPEmShbLHotp_yX_WdhZ0OjUXFifDZNnrp2qDAtvyt3WLiDllYU_OS6fhS_GLW0wHm2i1_oho_XeKLcfXQpldacTIKklVEWCR624YOTOST00xM0ij1zNirAdwxWQKkzEhl-FPWErWaLAJEz3Ls6KBAgyiY5o1szHmjKD-KWsC3Q3i_nqL1Az_4nJ7woq5EwGOrFXqmXIvpWwAXS8HTfKsKvoPbwKRVQLCytzldaIzExchQbTlqgVkPahtm5WKxtRxPSHSj_3pnqZTIMqWfXJ1WdpyNv1dJwV-x_TWZeZY0sMgevuarVQvuRdRGTptVCfUnNwon7yFOApOEw7DuPLZuSBeqoHpoyYLkkVTYoQQvp55VMXM-Hq2MU6BzvfRc9jxZ7wwiu3-mziJcCrtmgRsllkPYurihIAH6WnEyLmUk_iVkKgAo9ul93u4YhX-fcRAtF0pwnE-A2isft0DRE",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9251379718&itemId=27364248403&vendorItemId=94168097268&traceid=V0-153-67128f6196811d39&clickBeacon=de1e8610-fd1c-11f1-b712-92faf91d5fec%7E3&requestid=20261221175945238156581304&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/lKUTDsHtog1e9yG4lO-ZAhEvWfIg-8xPNOGsG37y4gCgJ9sa0E2Fy3aajnEAqK9gQ4lQkV_JaRx4FNz0sKrl9dHz5tIioJ1IdPtWJ8C_5298yv-KDueZSpTYmUwbdzbB0AmvrMLPu9cIzC4t30pe_jo75moML1W4f-gns7ccEUJoZcFcW7U67HoZCQOAefElP3CMn_BuG3CRJMGMXRsJjg8SSYrjdPbMvmyK9RydpFrHB-8qa5JDFmbquepM81sHqqR1j2rx83AeDZCQuOP3B4ovFKQHqqeYwfcKx4IRYNL6tQhihOZtYu5p_WHq1pcJy_N__-WkNW1y6_WIKmW4QjKiJerWI8uiCMukWp5vejWD9ffu8NRYJkLyDO-ZEAU63yrVaP5oOvfMftbIlkE3AqtSU0fUY7Cu0wJwgMG6kid1sbCZvlEfBUe_36x5_l9FYWpcuUm9A5f2M6VZxu8o-5bA_V6eqPAsvPbt-I6Iyu0WmGswHd5wWCjYLrz5LSZT-bzZS53xT2CrjXUSUG74j5wzRsIz_PGrO1zoqIm0WQ==",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9251379718&itemId=27364248403&vendorItemId=94168097268&traceid=V0-153-67128f6196811d39&clickBeacon=d3247610-fd27-11f1-8519-430dc42ac5f4%7E3&requestid=20261221191811213073834518&token=31850C%7CMIXED&pt=1&slot=1",
       "ship": "무료배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": true,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9685173101",
@@ -80,13 +81,13 @@
       "unitPrice": 1318,
       "unitVal": "1,318원",
       "badge": "개당 1,318원",
-      "image": "https://ads-partners.coupang.com/image1/rSWa1Ygkdw5VgjzkraX5Y8gsKcd2l1JF-XSmfSZuBhtznmeGcZIQjP7pT05nECzcJtKAnwqLJU7A3tV2055EvNuIkWIBwhlvxYHcDuDHdOhziCqRC8hw_M-nlXKs1VFVR0euL8ceKUdRRuANTJ87AxNxRYLLRXPZpSQBc-2bskzGBrSHB20j42KNxoP5CTM4dguqYDtscMOcg_8Irq6ewbtl30w-SnN9fv9jbeSumiY0wxKM4J2FyXpraLJ1b233jXRImt8182JF81GcgSNGOlwgLJl3Pw6WGRuMtzXuW4PGPZeq5_UmmnWkQ2P4KpsRssLJ5l0zj9XnLeM_IRXyLlQBjxFOmXVbhVaJgCfLuiIwkpn3qVPsF1BHB1mmox21BN6ECZw6vuGRynoJ6xvjvdXBi9kr43kLZK8VNzLnPZSDJtvMUWRo4EDtZ2nQedzfjpL6BrxxZXu3auk809X5wvGc5SfMnH5JnLKvkvRovooodHrufiwndqZ6wpsWV36KhqRFFA7E6iBRqYsPqyGFbxeQPbnf9CA=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9685173101&itemId=28963580377&vendorItemId=95893575653&traceid=V0-153-f064b4449b5bb6fb&clickBeacon=dbee3890-fd1c-11f1-8177-ddcf889e7d2f%7E3&requestid=20261221175941560030747961&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/tqRyiYbzmrRMWVnktmYtrLrXE69KC4wgHo8jN_YFEX4NSnqh4EmUn8xbXMB7RC1Jh3yFR4u0p-jUb1xY9aC-a_Kh0dY6shyzkqQbDGoP4OhLeoQiuHNpqvsNLOU_1AE6oHpCVhGgnwWWIKX-lW472PyNw8byCIB2_2Yw-Tf7yUL90CDy7zTjK09EiI7XO5wY-GoUiFvWCAIIo0BA0dWZqp1dXrL1Ob-DukZCKzRJwzO2fMTaZaNTVGtpXXMRcdbzdQ58MZFHzNQ84ReMI-_km1kObZTUQqphrkQv9VGCG5KeRR8GZWYfcgrxf0yV8Kvxy2KcyNIqK100HAxZE0d6knbAp4RfRafAxxN-41JYlgwJcP_mIx5VG8ECSwmgmJNHxg7p207xIzdWXaNqorcRtROKQrLrz_BlXNq0zAiMrNpxueb4WrwzaYpPwPf8qZE-cywk51j9MCkNsET_o5qrvA6rqs93ZJlikIwdtBzIQP1Kt40sPY5QCcpeNPVymo5msnM0aN5ECyfCnwz4dacGGS25dTWtKW3k",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9685173101&itemId=28963580377&vendorItemId=95893575653&traceid=V0-153-f064b4449b5bb6fb&clickBeacon=d0f5af30-fd27-11f1-a639-b11685057f5d%7E3&requestid=20261221191807564073833439&token=31850C%7CMIXED&pt=1&slot=2",
       "ship": "무료배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": true,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8721477488",
@@ -99,13 +100,13 @@
       "unitPrice": 1964,
       "unitVal": "1,964원",
       "badge": "개당 1,964원",
-      "image": "https://ads-partners.coupang.com/image1/QEl78DLoikcYv5SEQNM0DEZTAVmbzWKAL9oNay9c56sbbJDCuh8IiT6d2-ChVJ0Qi7WRx1sAQ1wk1w8qByFKu-76UZc5R4cGJUSgKOs3f06Arzps9IQWBTcDkLmrsB6rwzp2aDj3WcK-wfgxd129JLtwN1MpxwMZYS5QQyQV1zx1TJq2rL0UJ-29RjLP3NZsXBWGbDDJCi1XSP9LsWeE9TzA_-L57HRcFvrl7pgXHii_zDc5ooP1x-Dp-UvAa8Bx1AtEGkOcjmGptZDWKuqXADiHlszYsEP9wfjLWl9HIf_npd-O5LFg7a6ULyW8zm4nihfz1YGCefMmvy8aYgiytaKX9WZBKiXLopUsmq94_Jyp-D6VmC5guL_Sa9enWgkKpLIa_xGepkW0Hao-sDb5V2Wc_EE4MNLvTU_6Jzq7LvCnXz7is5QStjcof8E1DrCPo5KuJsRk3RgewFRLwzwKmqFDcRGtNdALBSi2-4AZDmXkcFIfw-nkMSBl43dX30Fc9IyyMt2Pdw==",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8721477488&itemId=25265607604&vendorItemId=92261413227&traceid=V0-153-9f975a3a2ad9bb63&clickBeacon=dd10e6a0-fd1c-11f1-a403-a4f6bf87eb11%7E3&requestid=20261221175943413256951868&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/y2_x10XEY9P-sI2iy-Jzh5XbSVZlCwvsyEqr1A9hPsslZHPRjOyL5r-BTqG6dg0_A3rga6poetG0MSKIBwKh5UySMonOZKESEsX5xDVPL3SpdgZXJrdrXwX-3Ux28RMRJY9aLxRAnJuckRJZtWAX3ORobjbv9yuOTqpQt5eh7-GwYfDWj4_mFr6xNVPbB-dQdca9U3fL3vi9uKHMxCXjia2BQwdYSDElJxQoR_ix0CORjB2Mj7Xr6SdArWPSrMmPo3bRZVztLJmz4oTm39DcwEpLHKYhhKiSMvAWqYLCcetPsLwMmZBSmEMpzUNe3bxLRI_QgTSFsDVoxtoFcR8RScMdfpGhXOE2iKi-2ZaiSX_JuUM7rRaBLia6n0UWvi3Eteb-wRdhmYcuhlJryQe9Gr7teAMpN-Rm5_2ajGiQTlxbeRH523tzvbg970IL1J2tQDT7-X2B_UaImYvedLYIBirFDTHmg0tSGtb-7_Ns1Qjvc41f2hhjesZih2fNJCCzKhmTe5IDBA==",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8721477488&itemId=25265607604&vendorItemId=92261413227&traceid=V0-153-9f975a3a2ad9bb63&clickBeacon=d20bda20-fd27-11f1-ae8f-7afef63f3d72%7E3&requestid=20261221191809410326914161&token=31850C%7CMIXED&pt=1&slot=2",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8999721671",
@@ -118,13 +119,13 @@
       "unitPrice": 2160,
       "unitVal": "2,160원",
       "badge": "개당 2,160원",
-      "image": "https://ads-partners.coupang.com/image1/aJa5ywyQFyZoi-fiaNb2u6COSlsO5HvZTG65WpnYVJ6UyQA0s22S79TFqxSpFyVgzNoAHm6S7mHKMI036XhYTENncBVvgvz9t7RDUCobvx77jGAcaWg4GFIzBTRuyV4cKa0CM6BuC0ALxdgTPVD-Ow4jl_FwGTCZ598LKAeSKm8IY32xbIXcI1vrZm3-UtkjZhkbMUWMj3IKx_6Lj5A9v_mkUeTbr1Yz5fpu0bQf8DDQp_WoY43MkhlHsNVZfZEXQwKbkJfZnQbRMgS5GekrBMaBkpPquKO3BDg-o8BsAbVuzGZslbAiKp-MsmjYNPEi50LBDXGmV7RCaIl0g0tn__LQ4FdCk5aBHfhqSLWQeOCAb2wjXg_xrSFKXHaJvPRl23fF2xXxJTKvOtTNhSmLSGZaxckegz3KIxG_J8fU43VSnGJYqWBQE-23Z6niOlzWqkdkwiB6TjA5cAGZ_warny5pQrAT0DiJ0xqmWtungG1A-3Smnw0G0s3C5x5qJQBltf0wHdp4n-F1d_5OkWurOPUV5YP_4uW4uuXOP3qz2ovw24Q=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8999721671&itemId=26372625530&vendorItemId=82499729594&traceid=V0-153-3670341d4f05f906&clickBeacon=de1e8610-fd1c-11f1-b0a9-2c6d890d2964%7E3&requestid=20261221175945238156581304&token=31850C%7CMIXED&pt=1&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/JqkHWttc9vJt26pIJpqMJxZDK7CI9vgPkf4BV0ikBVFpNVSY7LAfAYp-1WulV-p4v5Qp3i_zAE5vcaid5XFzt2vncx0cLSPdb8j_7kH1JO4KgYpE0XenQzt5guOgKHNT6_-mI7BMvFTJOMQS0vdy_yFfoF8AR12_dxMJZwPhzVS-RqYh74JGo6-8x1GJJmiYd1OX0BRx1IV38IAAYAUOntQCcu9O2R19mXUtqfk9erd4g0WjV0fpGnVlsjvUfj14uHJx4hIdUop5l7dadZ_8y8jBwbMpGTKimCWMyviAihC6Qiyn7d8ix_FIl1cI91PI9k6bO44fnP9vWF3miWYNoWy4O3BOvA387WXeJnePpvFJQeP-rXY8Eyes1zbQV1Ha6LDatWKz11gVb-1hWlEP3voBuh03nZfNRojkxYYIIAdTlRB9N-JfCf62Q64u4wVD01_FPipWTsViq6EmYnPOkr5VBx8wLmyagmVc91FJKlT6fImcEjcj6xrcxG9N0FTqala5DjrbmshTEBkTR3QOxa_PKA8Jwo83fQ32IVMqTyWhJkY=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8999721671&itemId=26372625530&vendorItemId=82499729594&traceid=V0-153-3670341d4f05f906&clickBeacon=d3247610-fd27-11f1-9e2a-00ac9a73f9db%7E3&requestid=20261221191811213073834518&token=31850C%7CMIXED&pt=1&slot=3",
       "ship": "무료배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": true,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_7118492748",
@@ -137,13 +138,13 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "로켓프레시",
-      "image": "https://ads-partners.coupang.com/image1/Koo5OD1kDb8FLz8KKtoV37JM8ZYb8Eg_kPuOs18CmyrS9yw_5ZV8F1XP2IrPnd-kWIARB4EPJ0JGWFWKiP-slm5xgsnPy1ZbZpC-uvCl0biJb2bJY0k-5bxXSyeGemQk5wJZi_zEIq8x5FYPk1Pa1udFEophMenC_1Vw-QAaQg70y6xV6nwMfBXUynojc8MFK1RyMoo0cwq-dH5D40EDuzK2DusRak8D23Yd-wCwtLvA0NkWq1vjhgvP6fshL_mKFsiBpgdatOAAT9F0E90SOVqOZ8hkv9z000MsGWuBX_XC5SJeYhsH_rUCM4-4Ifs2oKe7qahSxMS7s8tnKUbO5O9iSh220nOuKLHHdlGuj4oAymBNBulqj9fpFAfPra6JIcsboHNxDH9nDqRHCigXPFwhjo0GbqTx72ovuXGtKQsOtIWvLa0w0BJitq2vWovJ3aOw-FE7Q-_6bm-oPqCBWQ13jxdE36akm6ShlDYn625A8w9Jk5C47C03kQAri5R5SHhV7D7XsxX80V_Lte_GRV0d",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7118492748&itemId=19224578448&vendorItemId=86341241228&traceid=V0-153-04378a3ae2a95210&requestid=20261221175941560030747961&token=31850C%7CMIXED&pt=0&slot=5",
+      "image": "https://ads-partners.coupang.com/image1/y_Cve6o_ABZEYolXy5FLas4iVDri1_lGZFj277IJSS0p4jUsu0TggkBfc_Q9PJXMYlIhj6iPAINdykYWLhr--ZR7Tk9m86x2qN4n8J-8_uzFLJKXV5Pmd0PkJ7E4Uv_6pOhkStBjuOH3NSUUGd6sLE0IQeBFSYD5alYQitQHUaOFhFyFps6M2zPodOvHVmUQ-HKlp2KUETpgw6uEfc-GxzOSaTbmpo235tC1d-2HxoxwGfciudUEngbbj2GI2qy9LF6WAfAOk3DvKPUWdorVfJiEqO1xshEWh7V2ApNVUTUt9zitVGg1EqB-dLzsPxxYYG_t6aORm6QKzz9h_UeF5Spnx6j3diXzFqN87Vl2m4SgDK3PGNQM88nWnEPRC1v04nOdOQ5G7pZVZPiWfXkNFl1hPymtvHNBGaoYGXldZLLyZjFIkYkNVRjBP7aSLtlWH8NCXZjd0w8VLkvWP76s4yMMlPaeiBzPtOlUAEEsraa-NoG_oMVBCqlghApAi8_eN3yL8QmVpgZQWwNtroiSWRKxzR8=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7118492748&itemId=19224578448&vendorItemId=86341241228&traceid=V0-153-04378a3ae2a95210&requestid=20261221191807564073833439&token=31850C%7CMIXED&pt=0&slot=5",
       "ship": "로켓프레시",
       "shipClass": "fresh",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8464959012",
@@ -156,13 +157,13 @@
       "unitPrice": 2690,
       "unitVal": "2,690원",
       "badge": "개당 2,690원",
-      "image": "https://ads-partners.coupang.com/image1/zxK_A__VfXrcR-wUz9PiiCQCcq-n2T67OGV6hWM8kVtdgmBTtPAFH0RPhsxky9AdCNsecKlGMOkHaJvbBjAsl1_sqk3IOUl0_QA-03vz_IWiJLrzZiDAyICe1s51zYNZAukj-1tM2yk-reb4DWvqE4lox-GK6j5sxCEjW887A108_x1qk-Z41SjnkeTtgvHk8i2XqtMPYDN6L_BmqFIoKpXfqtOAtZW9VXm4pJynj_EBGzTd4XozCZ8tcmNMxbvJkER7c0PdMgxRog98L__xtYLs2yAZunXUkPQ8Q4zajKi0AqlL446-ZS1-qhjAEBB4UOl61RveMnNmAhEzMDAthUfL-pTS-xK3qIu7eF96NKnYsR6Rcljhx7C01eXLLTsRm1PvSSacXK_X5VxWzG3gLZZ6e1XEVWlWEQ3EZDx1aMiTuzQyohpptA170szqPXDs1G6a4wYOG875A6KKVPhDSsS9sEB2D8nI3GQahGjGCcClewd5O0xJGQUuWD3k5DjmUfjCyXJ0FoBqh4kCSUdq8p5vNCsltRk=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8464959012&itemId=25781160027&vendorItemId=92769065437&traceid=V0-153-f0c662f961062504&clickBeacon=dd10e6a0-fd1c-11f1-b6f3-a92bb5ae91da%7E3&requestid=20261221175943413256951868&token=31850C%7CMIXED&pt=1&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/bsjZVX6Sk3GSULjwbnY_ZAyaj5DK_SLJESTvVapn6SJvm3NGFlBDmxSlT96E2sKD5QfETY4wrA4f8nrt3dqJm1L7Qa9kX2vWHOow_Za1aSaiXk9aQsW6MJfPMR2Ofm5JTqmYG-uV_k4Pz5VMSY5TYkCMWQCcEpfN_Rggw13QRivhtevCuZmd75SpaH5bs32zofQ3uRpQBoHW2OSEPLQmdqogyg38zdbdaQmhFQjnwkSyM6tCDCscXLxC-7-kUylEpv_YDK73iOU5o67t7lBA24JEnnuWs77FVMGvLx-EYJfCMM13iOMetiBLJE9GmFvu-TCeGps-JzlrXYbJr2yJ-KvYU_ZZriQWLrkFhXPm1uH0nimt7TR-Ol9Zsv6ulq-CwDzaVgo-x-ZY50BkQYSMNz0ZbsjO60qNOXo3NPE6YTYxPOY14y033Z0J5Uwkb_vecikkCxJyELsMTxQcwEczwGQtHqhxm4TA0LmrgepX5vGqrDg3OKKKnFm4FaRg7GyfX17_dzoBFjHNHGRhXyaFrWf1nXe0xIM=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8464959012&itemId=25781160027&vendorItemId=92769065437&traceid=V0-153-f0c662f961062504&clickBeacon=d20bda20-fd27-11f1-9708-dd5c179d66d0%7E3&requestid=20261221191809410326914161&token=31850C%7CMIXED&pt=1&slot=3",
       "ship": "무료배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": true,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_7537043284",
@@ -175,13 +176,13 @@
       "unitPrice": 4649,
       "unitVal": "4,649원",
       "badge": "100g당 4,649원",
-      "image": "https://ads-partners.coupang.com/image1/sll0Onro2tGqltUtslFU9teAzax-pOkMmBNpOGcliXSu7cwNVzieIHf_yqUroiJCwrlcWsGChddA4e_dQKQdsUqfSslZFPeYuMINwSm_qxWFmTAs1WWO07MwsQAAHnpl6E_riqs9wOveqDBYrWMj-1Xmg5CkdGCh9NoLFHFPkRuH322GOH48k7H7CrghU3DcFQqNRYP9wg8pAcJhwFHib1QYIQvBfofl-3SoqPCFt274Wm8Eg08MGq49yqCcb1He6J0v_W_m0g0Qzm533h24A4sIyznPrnYAtL_kDhe2nlMl5mf__OL8m7AR5TRtQ0kTFmzEGZKySYFovmCuNiweOXQi2vtkN-1xWt6hp2L1O_ISnnnK4Y6uCUe96hu9S5wHiNl9v8k5pTSpziYqlhQVCTnH_cTL0C14WiephhD_Cp74QOhBlDu9ivLb-PbuVHw_aY-gAhrgdTslc2iRMC6EZnc4POYuEIZExTBrM6iSTqOUuanNGEEKTJzjsQcAZa853_08kWfEjAY=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7537043284&itemId=23428822892&vendorItemId=93298164916&traceid=V0-153-ee0bda74326d0ac6&clickBeacon=df3c5220-fd1c-11f1-bdc3-e6e551e0e0b9%7E3&requestid=20261221175947033179189000&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/yE512QJxhycrOxIQyGRuhsJ2oeG4Gptepv4h5frq8BjSAwf5fAPCohEmw_B0LFiQ-suGxdjnUXElP1s205l4db_fZ8A_OJ8yEmVl2e3TZe4rnayHzJv2oJKKy87WhG6wU_STydwuvJVR6IXd0hyaCxsC5-VHShTmN1pnNlyRmDECWQPCglfvbF978WVwu6q50A5yzTwDgWGJs3UGcfMnf6jsNKcCY6QYCUmTynPhcOyjgeKC_Lh2TI7CDlxNdcdraON5ordLPB2mbagW2p-IaNxM5SW1sCYzR0YXy6CnTF72HzEwOE3f19k0NtjrOtxJbPCGDPD07wVCY8qbYJVmsOvSjaYk1J2HEksgNDb2dIOjcOTGKGXTgGIMPh3PItgat5feXu6RMtCfSkvEBwiXwpfh_urIXjTmpHSiN7-klvndYrkjIK2v9ohCgN05E_CFIdU55s9UJea64GzCX2LsIB9Kgmqe6kkYRidduZ7zUQCHhPfqY7JtSA_ooWMkd6qf7v_xmYpWqoAHTQ==",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7537043284&itemId=23428822892&vendorItemId=93298164916&traceid=V0-153-ee0bda74326d0ac6&clickBeacon=d434ad90-fd27-11f1-9762-87058b89d9d4%7E3&requestid=20261221191813057194702237&token=31850C%7CMIXED&pt=1&slot=2",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9484529613",
@@ -194,13 +195,13 @@
       "unitPrice": 2913,
       "unitVal": "2,913원",
       "badge": "개당 2,913원",
-      "image": "https://ads-partners.coupang.com/image1/spyt4Z4p3yI8196yskoI28Fh8CoXTo6_N0KPPgryVlXggaA4VCNloQrlqWKGlo-yHC3MMXj7GzRuysRNe76jX38vs2336rPf86bnQ2hBOxCkjO-TePBoDivRozV1VAklCKQ9HeAbfa0O9AjgpXVIPgn0yKU_dUiLk2ZjuyLL61MResIFWp-pbvNQ_BY6rjrUqi3B55NSUfCHoxWv14FDsztcsn2MZIF2uyO7sCXue0nhKeeZQGCvHmo0leJEVTGx9Zp-K_NrDNBt9cjocYe0Ktz1oH3mW6LT9ugpDiGD8ksxVc6rz8r2SiYV9hwoSPnhRvygjhdNQTQ8h0nBEsZQYcODRaZX01AhYp0tWL3BmgzPpl0adUPo8nz3yCTsa4IRoF9ldkSwLx7jd_qFZ5sAsdT6aetdrZY_43ymPU68IEq8pIw0ekbOj1Ks-5J6FrAPTbxHLP6QYmi8MojaiPJ5FsRQFNpE_BR3SP9Qb9OIwYitxnlv8xioqj9gxgID3OG775RI1OW3PBecIFuWSq9BNVS9rofhvIfjyg==",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9484529613&itemId=28295098319&vendorItemId=95247956056&traceid=V0-153-2f2d4fd7eff345eb&clickBeacon=e05192b0-fd1c-11f1-a27c-5d5cd7d87770%7E3&requestid=20261221175948869204089137&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/ODULn_VCGxLPwrJaOBZOFvo0dVL_BUJHNac3hEjxZMO06oXzoJ4VQIgTBEf1pgNerWEU1dgaZeIOLjv5nNowwNcNMS-tGls5TCAyLZHui2vY6lE7DxFxVSQjfbZARWrjt_99a5FHlqsJ_ZpfmCKJh8mahGRqIyCHNl1if-N6t1i_V98Tb_qPaqDOVrk1kQWhNBB0OVxS8HEjclMZ5pFQvVLx02Wni5Kt7iN7RKJdS9REcUr4uIpOMSChy7jdFxGTQDLJaWCoZ1jviqJabB5pLlhbkST4yk34uLb6N-LDD9b_Y-tBLDKaZl102Q9E2Kq2wOKpp3dtJ2GfMAWCzz6DCAIs_fWsFGVM_LFZPHrs8gBlJwKwRCqgAJxwxYosUypfJEku1MBclBl-h23ilMxZ4iljvP2dRDXvR2h25giEIw0FB2HatlYj4yJAxKNi69H7RL44OLoyiyjwUoWbm3BKoCTFkr8SzEjfwLPSulSJXnsODhlj5NA8v2GEVq9nTCZxKCvd4WWoJ5eibEI72Mb89S6GSsKrTvw5",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9484529613&itemId=28295098319&vendorItemId=95247956056&traceid=V0-153-2f2d4fd7eff345eb&clickBeacon=d5413b90-fd27-11f1-8501-b55556bab702%7E3&requestid=20261221191814835119987728&token=31850C%7CMIXED&pt=1&slot=1",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8019609059",
@@ -213,13 +214,13 @@
       "unitPrice": 735,
       "unitVal": "735원",
       "badge": "개당 735원",
-      "image": "https://ads-partners.coupang.com/image1/WmMlHcqHEWPZbRdcWuNiR05E4z4sLLUQdUzLxaW2OVFu8158QeIxS_yQoT4ZgFlvuuxCFJw6wvmnvQBxUa3WGdx7ylrddTTT8nL435g4KJ-vntpcFpjQSLY7ShbpvXAn9OgrTJB7yRDHhj2CdYoMmUyi0JRLGOL-ebgnORwaWWGyOAALmFSIeEVHJbySgxCl7ZQy_iPfViGuDpWzkRhpWrVtwr_YKMZ8s1LBfPP1WAthzVk5GLB5mIodPr0gxytp99YW9znIOquda6fyowyY6i1ThFlaHNz_HPNXtZIjeRaUy_ockkB2dj2m4_tLyKs5U86nRKNcldG0AgHCRsR7yAzBJLPmWeRp-LyJP4H5xbEGNeD0P1KglTsfcHBztMYpXQPin-pCmRwzr-s2TZYZ-cl-7NrE8EyTRPCCT92HUgCvb5HPX0K5POlj2YBN7wfD6lVLTy4TtnxW9_tHHPmz3a2gWtMeLnDqV0nzI4g1vy1Ag-izOYI9oW1ZnE2-7PozK04WjhIzjrSSbw7p4wr_plyTh7QlaK4vrAnKjIMo6aR5DPWXryKKiAI-WH_oE4vy_S8iztjTZ7C9jAiJuxChFfMhnA==",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8019609059&itemId=20186792847&vendorItemId=96177835638&traceid=V0-153-f44363c7d2d9fa47&clickBeacon=e167bda0-fd1c-11f1-8cd5-c7ddf6cfee83%7E3&requestid=20261221175950682253256133&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/tbvVm0neDLvWQhBCtW4Sy5cbQgLBR5o56glxGEUBVdd-xxHMNptzubVzHAoIgbm0taZmZOrNHfW7-x9Qii7MSJxT0NZgKw4MfnhIW2AyWqUa8HZP_KDhlepGr8NboCElubKrs8nkNMKDRWLAnRdG55Vo4RK6_pYIW9qPH2lvHYa1VUQEaxs_369Hr3c9pcspjFlpqbDxrLpDd1j_6KU4wxE9cRRDxzrjYjFbdcsl-JtTR-QImbI7RDOZzlymDjScbGnQoqj12hsNndrGiQY6FEQrT-D44sn3xBpRXcH1wkfl5QBQABnebim7xhiWTDPKQcTc9WbseibfJdQFF_SVCSHKV3olvTdiMaqk5uo6uj2QN80a47TtfBZ0UcYqmmDh7Je-hSiAGexAlBOqHdeXqEvqf8kYRZE2WW1Pe-lGr5jZkPiQKs2f8GYayqtLbVDKSKOwo4TlXXFwqJz7J-su9dlQHCodu1EuJaT1GHyPBNnzBvXP2HpEtUYNvIL1rzT5SjiMEmCVXps-1w53sV0JOjzGulypACmvCEGlK23hmdB2Cu5EbOCc4UtNcaAqa3DvA_-f5V78HD0jsG4CozGmXE83jHnR",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8019609059&itemId=20186792847&vendorItemId=96177835638&traceid=V0-153-f44363c7d2d9fa47&clickBeacon=d6a7a960-fd27-11f1-af4f-3f3fa4cec27f%7E3&requestid=20261221191817148292213821&token=31850C%7CMIXED&pt=1&slot=1",
       "ship": "무료배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": true,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8581696743",
@@ -232,13 +233,13 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "로켓배송",
-      "image": "https://ads-partners.coupang.com/image1/Ypgv9e2qvVWkJzSKYpASzKuL0xWV1uvMfo_EiHs470lr2iUXf6cQSCJFT5ROv9CCrDeu4j5WBYARYsvLHc0AhqTSC9xTJrQpF6H6PXLaFit6TN5KJkUMRS30CZEomiGH2eo8ZYjzbjB12dgMf2LSnMyR9wvwm4Yo91oB5pUFlAAUa2siBarZyQB1Vv8rz-ywnO68s3IqLNMVWf6FBmH0UA4My3VG0f9nKxeH_X5UY4xaXGW1NRZTYjqjfchCFgeAs-0aPkhWdfrgQtDDiHDe0fIw596KoN7a9h4joFb9HvutLOQoPiZnQOIIrkwFJ7LA5aiRcfMyVCFyGIrqXbwRfTr_siPrwf4Wygf1Sm1HUNdLQQXXMHbnWnQVkOmSxzOIj4WzXF2KAJUYYQMEv3SB1wPR__dCiwjando63Z7vgHDguLquYwJRWgxJ6-0mZUtbgrTC8ADwWv20diOh4IV_OHNkAOTzWwhCe7vpTXk_4ofVVpZ6lzZhOJIXquzV7pnB4Cqy62gfGiYagVCJw3hK",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8581696743&itemId=24874597994&vendorItemId=91881459778&traceid=V0-153-a955567687f4e655&requestid=20261221175952503119986594&token=31850C%7CGM&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/wdZewUlcDxF4vOkbwd7tJcK7f0iOdcnJG5mhHcwF8tovFaLqrFK9ACu7RJwqZC66IRTqotjWlAwD3JbYQRqPKVKVmM1-LNRpAQ1DeQP2Fykj7pRwUKWl3EbxRw2eVWfzIHlcr_o-1sNsBpbR-8yzNqBsXiUfrun1QV6gxgNcUq4ODvc1h14y5agknATbFpj3szYS3AWS4J8Z5stFwAMlXQH-mbwz-Gga10OdHNXTrOjgpK0yb8nmBSMRydD1DUtTGja7X1PIdVjHY5h4D5NdTcRbiPK01fLjKihAC561ZsjQ-fTU5PclzYLFtiRgc-jdDHvjBBzugcuHMmb_kGfPiWIajC80ozBKGwK87FYmd3pTBto5i8KNq6UQGmQ-NC8MoHpes6RqvmV05r0Ky6UDzxDOJZcpGIqGa_JMAy1byYNPwWbLS5B97WICC36vWuSf28oCndlgMr-ZZORMiSW_zOGyCPYCJDuR0iJeFcgwCEAAQuUmBzbWLX9hZe7h9VRMAmzr6XpuaxiMvDR5jilr",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8581696743&itemId=24874597994&vendorItemId=91881459778&traceid=V0-153-a955567687f4e655&requestid=20261221191818975198303147&token=31850C%7CGM&pt=0&slot=1",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9582875430",
@@ -251,13 +252,13 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "로켓배송",
-      "image": "https://ads-partners.coupang.com/image1/k9nqHbvpGB9nH6iUk1pdcGnDBczVCC3JuCOQKr5DjrasY-La06K8bv_5-doJI_p5_nI_VNnn0VpypAEblK2qlk--weN-_Q_7LcmpNV338L5g-ykUx0xnDIuuv-xebP5pW9-njHtfUMkTVO2b_vYAFNl_tpTlIb3HjyZCyoPi-X41J4EcaFrD9yHHZfBBxlsF8COkOmbkTXNDl99Bv_aMDYheWxglIe1U3rnc_DZXPWQjieVnaAK1nRkfY3SvSSrCCjneN_V0IickGSR968LEo-nvIXiAOjaLuZo0uBS9DsPUF3g9onyU1b8OKGVWmTT3AA-YRc6zHqAmdAjm-_JzzBmX_crD3_NY0Oyzv6lV4bHPki6o5VZHdduLxChmWCJBXSs7gP6SlcPSEdZTdggP42c1HG0Iuyq6xELL39QQ6jl5Ax_tSKu02eWLPF1SyqiFFvLaTO65an4l2kdR5KCHOyL5n-wIt6vWBlcZ2H5GLpVxti5c-31icdXOJ-1ljeSJWPpM0CLVydIzcenUWR9yWeNk",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9582875430&itemId=28605233665&vendorItemId=95548775505&traceid=V0-153-a43eef0219c3895b&requestid=20261221175947033179189000&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/tSpba8p1GItQxXMntePHIk5CTG6oRSVe6NryTJGEX-Cr6bxGGTs_rxBLJ2ytRc9o6vqtsDOjHw79Ac8nfiHp81Z3Gz13QGUxIftcwFH6f5t4KGVAKvFH2Bvw6MQGtwFK4fJr4Q4u_g-Eozi1zaom2Kn6dvGJGspiDcZh27Uhr4ggGvhaH3WzGkPzUQCoEv4REtJP563sXtnBSVcG_NWzMT99KD3HzYlFS7Cjr4AX23qmaL3lzs-0kw79zcegQ034W8Igt5mMvVx9LYjwsxpLyflYAuRk_D6MtDb0GFJ_R4IsUqXrZ7w-_CxcTYPeQaWoinaXELbLUh5dk9FHSnuFeUn--DkSuj02yfxdyd1xMKs0mR-Zp7AK6TVumGI8FAGgmiZ4tAoY_84HoP67NQZU7YwUAZFv7cpvMc4wDNnpADQOQB3vZsRLEzvmjtOPmVaN6WKTnM81k1YpH8_ZlHdebzHlWnGzK8jhND2D_rENljcTDaVWITBTM5otIeetwBo2RVJ7sr5aXs-GHrRflmw-bii_p9o=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9582875430&itemId=28605233665&vendorItemId=95548775505&traceid=V0-153-a43eef0219c3895b&requestid=20261221191813057194702237&token=31850C%7CMIXED&pt=0&slot=3",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9485548777",
@@ -270,13 +271,13 @@
       "unitPrice": 2038,
       "unitVal": "2,038원",
       "badge": "개당 2,038원",
-      "image": "https://ads-partners.coupang.com/image1/3I5o33gg_3Ubm9un3BnIzrIj1vzq3yo_GvqLYrvKP_3KUUWXvfsMgddtEvCO_MIDZcc6ACmJinm0lkk8-1LBXhRmgJVtZ9LJPvkWLqh5t0YvUg6NHw3zA3Y2_bjQTFK_q26U5L34qm45aHP0F3_7lY9Cnr32vdwBnVRs7CvAMFHywmj-DWFX7dpnIDOnw5nvbV3C_twmvMkodZ_Y2p_ZwtVs6_TJ13YWgyiHZN_apPL9frryNGSOU4i3mfsjfrZOrKRSx6xhdjSjKjgLHazY2tNwLZXhZ7ryH_8yUFdg3GW8QJPdRWhW1Ime4IJkWVkRJT7OU5nSRemEJ9INp2JLWWhQqmzv717R4AQSNbY3rYRRI5mAJs8OnRuE9ySFlW9EB2s5JYdl_AYsD_Qj2kwx-hPd2P4FvxcjqBY1tbmalqMpEpiyDxYom9nBcFDym8p5KFNspM1uxGRDrWvnQ4lshIbyQHQurjnFrmSNGUOzdUw0T6TymaWLLO8qGrpO6jFSgshb4UUDPpphoEcD87rbeo_w8CKZFfs=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9485548777&itemId=28295175623&vendorItemId=95248031959&traceid=V0-153-b8dd03972356b948&clickBeacon=e05192b0-fd1c-11f1-9c26-30e201a8d77c%7E3&requestid=20261221175948869204089137&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/3b9o_jVcCBK1qlHX3aPbuvd9QE35R98-d2DnroJtWJoxhaCciiD9BqDtxFEsBVBEgVKRUdmW6ulOg6KDgTsqRnzted3niacs3O-35ToGsaUFinyYM8icy2hhhRyJY2h6_KHYkCqnTbMHUs5IKBEzYNVPdGOm7JCjrZIK6hMtyzcVpPLvol1W3HejizsiKZ9SdQqsIGPZYJzMSPL17ymY1SMl1hpRQ8-p8-tOGW0yIDC0DzhYKlgKq-Dn4DbSU53LXxohnGtfeLwAmteNFkwmdjO8W2XacTf4cvm4qvzJt1Afze0_osQr9RnNSwc6kVpWb9BGvQfJMffJdqBHTVj1Kenf4_Uj31uDsWj0NqhMcwtA7Mx08BRsaVBSiT2OxXS-7jQWQ-QzukPHiVoOyupNaMCtKJsa_J7l5O0--KqFrzMqMQrCjOuO9q8W-IK0FNXcf1eTtIBIzJKsy9oGv8nhs10youB4ySgvZBi-5NZfqMrPBz1w_mjABezAwduqrBcq4MDS-WTECpsv4GQ5XG_cbqsklZJOLE6x",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9485548777&itemId=28295175623&vendorItemId=95248031959&traceid=V0-153-b8dd03972356b948&clickBeacon=d5413b90-fd27-11f1-858f-ee3228ad4cc3%7E3&requestid=20261221191814835119987728&token=31850C%7CMIXED&pt=1&slot=2",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9620604823",
@@ -289,13 +290,13 @@
       "unitPrice": 790,
       "unitVal": "790원",
       "badge": "개당 790원",
-      "image": "https://ads-partners.coupang.com/image1/NzRxZ9P9NrrZ-78RN7QR4kf3uC4kWt0K8PlL4jv8L8weZJNGhsCu_OgbjSl9Sbry3qa361s2Q0VOnItoQAuegWa6eeuJIc6JPOASb2A88e5F88511msScsXcj1zf_Rx_EJIv8zjX7NenjItNp-vSs74dECcQ9gzjm3jDpF2YlCrXsW8vWoOyRqcqLzVGOOTX9nBQLf7xAJX9MDXZwm2l1qoNcQnj_Y-qP__d1F1syh3DLT-6RUAWR3Qh5S720TQz_ewgJpPgzJIvzehwjG14XmzECZvXuOVQ3kQN2NnpQqSRjfugsTZET5Vw6KYyvYB3fg97ky81tygmatRhKGo9s7CyF-zK-EIFq-9WfvUmYhvCzoyx_23Z8PJProsl9eLDYC7fskM2k4BacgYvysaBqGYQGTL2W4d4-RIQsjfxn5Tzi1qKw3a9MTeMrCgHDoGJwuzD4y6RMjGUJnOB84U5cPy_G-rTebkNQF1N3zH1BpQtX6S9BtrO6NGXWhf-qfxQ7xluaaZasN-t7z7rzxIE6e6_D28iTarRn2XUeqBE8YwgDchOmxWJVPfUzpERBnKQEZfT5VaM5v-_1L0IAQvDHKQsTmlC",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9620604823&itemId=28728460362&vendorItemId=95668691829&traceid=V0-153-142187eff7e6befa&clickBeacon=e167e4b0-fd1c-11f1-8694-d5849ec29962%7E3&requestid=20261221175950682253256133&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/suLnSMJd-oCcWcHcst4GLVIdbx_O-Q0Uys_R29_Ylb4427jvHijJuN9K5-pROpbnIijhQqvkPshTMqKhr41nIpqh5dCb3GsYXHOJWIsj-RWQymkSdhEND_RZLLaImvXOuAAsxJUpof-daxC_09-jQjLu0uOFM4I2CBZSSHvlDV8-_zC6yOQQ1YBzn9NquLRF12nCy44Onfv2-3azJEV29-cD44La_IPWJVwconQJsSjhUg2VHFgY2jzTAopAzUZMPedtKsM3FKegbP2l2JjEn2nyibE9js7Fn2-8R4IEsZhL_fkbj7qNHMKbNu_4GpcK8MEV1SS8yKdLbqhPO8p3fH6MY53HrS6ylIxiazBM4AjByT42aUPjVZT1E9Zw4sh_m17dwNiPSPRLgjjWqpbNbF-QpEwW9ByiDUhsyf8t8dTYvPf_TPAEC6KzlGMIoNzbWdaFSkbgyXdBXCG-dWRwUHsqUw6Ap5AykEVonhn7eHDtWx9WkWTSXXa387zkkVMhz28pY19mRF7r2noWEUClwsv1whJ_MYM3vm3ztxAwMrvNO_SlUv6Qi1RiWjX8AxJYCtrjr60FMOkpr1oTxblVWEZyrJI=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9620604823&itemId=28728460362&vendorItemId=95668691829&traceid=V0-153-142187eff7e6befa&clickBeacon=d6a7a960-fd27-11f1-bb21-2b48d94063fc%7E3&requestid=20261221191817148292213821&token=31850C%7CMIXED&pt=1&slot=2",
       "ship": "무료배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": true,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9570391954",
@@ -308,32 +309,32 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "로켓배송",
-      "image": "https://ads-partners.coupang.com/image1/AAjGr70FZdYfQES-AA88YaFm9aw_zTVR5x0azCHvGZUiXR72qW7rbsaXNY0XE2RcaehhtC9WGxsxF1y7-qiwdVB9KrQArTXjB88N7k1MASpLpcHdO2fagg1AxKC_xE9Q7_A4m2Fr0ps3u94YWkukAOvT6502XsJUjCQ70INU0untd95kjdJhsvGW9PLuBiDEN4Xq90636-Fv7K2RcFfac47ncZgoHQMx0a-WxgT1gpUVkSz9x4Dcn670DHXqmOLJ2KL7EjcjWAjQM-7ItDoXVZlDu6tQhMN9DxNei4K8UN1LSH3eV2myR-RhqmycTBqmLP4ZTx8d0XBNu05qXgaHgIJ8IP2HTS09CAYDmwtPfiaqtiMpp-qvuBgqxROIgwutCnK1w290xW_fx26dMNyI8ss3oPswZ-w2TSgbqin7DIYUhOj5neuEDy63vydVjz-OJ9kDZpfrKGbmbm3Vmh8BmWM5zKU_Ywvfu4bhheTA5rnxOoFO8O0b89dLD7-q2ccbntDuxzxMHG2tiskDTqIqacu7kEmsBXU7NcEyctrBTA==",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9570391954&itemId=28760506301&vendorItemId=95699071753&traceid=V0-153-da9d9dcce3e442cd&requestid=20261221175952503119986594&token=31850C%7CGM&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/5kKf44QWTBSUITkl5qlFRz3JtIi91wAy_ZKI6WsskTOlLWXm4NRlYA4XzYGKgRS1T9dD59xzrG1XZ3SIQ9XoXxxAXjxCuJQiIe5EcR2AGHRtpSoS-KkrtwP6iuFgqpL-TWROUr3zP4tCVLRl5Cgh6bPvnzk_79t2jk4Gu9fmPdBVuH4FEkBECJWqWlDjvyw1xjmAieO4qFk78pCrTefelAgxlNEP6lpIYm2deLF8xPAS1hBRLebjWjERbw-QDAzlekUugrkbG6OeLKErijrhGK3UyBg3FljE23FPaj0QXGiJo_wJrOlOkNqrgramIptHLerL5wFV4Yk4F00OK0wO5-WcdAycEy6y3N-9jT1jeAa5HBXoBsVLGM_L3BfRFHIyVbdW19Zc-7pEJHiKAD4Xl3CHj3MIo_E0oHCpefVJRr3YsilMN8rypG-iT8cB1wFsDDyG47nRvGDkvknmADnObCj2u1fD0Rv1p7zrsEoFlecycN5msIOEqtW5HPFxgod5a5d9F1zn-WvhjJd7NsCQHj8OOLpCGw-sSzxd-QnRnzQ=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9570391954&itemId=28760506301&vendorItemId=95699071753&traceid=V0-153-da9d9dcce3e442cd&requestid=20261221191818975198303147&token=31850C%7CGM&pt=0&slot=3",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
-      "id": "cp_9153164800",
-      "productId": 9153164800,
-      "name": "시리얼 에너지바 프로틴바 15종류 15개입 (켈로그 포스트 힘내고 네이처밸리 커클랜드), 1박스, 40g",
+      "id": "cp_9788821835",
+      "productId": 9788821835,
+      "name": "닥터유 프로단백질바 크런치 한입쏙 34p",
       "category": "프로틴바·간식",
-      "price": 19800,
+      "price": 10920,
       "unitKind": "count",
-      "unitLabel": "15개 기준 1개당",
-      "unitPrice": 1320,
-      "unitVal": "1,320원",
-      "badge": "개당 1,320원",
-      "image": "https://ads-partners.coupang.com/image1/9UaTJMlp4zGJoExv9Wuv-ibrDRkSWccR2UUjThj0iN8EVHJqwBXOKD1r6nMdDeQmWmC26hn_MVialX8GjXNbBp1FLQI_Cnbii_w8133QmeW_jxUNRJzukUMCQUcBpaUXcZPmpCq28vjCIUJF8h1GEw3gpC2JnfA8KxtqGBpOZlogJRNbVleuCnEHCTgBBTG2fiQZTmHpot0w9qzRSfH0cBobyEQ8la5LuI96r0UtTv_E7kjVrjuoxyTNfyuuUeJ_uzakyUP9KdKBD1rQVfhZJ_O3JX23abyNMVgfB7wqrGM02BrUc9dob7QOXrMjm0_h4t2WX5vY63wGrc9R6Xivgt_TKxK75AdVnRds0h3GyutSxws_58B1t1Jc2ujjmu4JbWvwYhSDK0orpzoQTn66g0l3YHpZi76n_oMIOAW_0b1j8P7SNpgF98qTlH4cBSwJas1wFUtWkg1T598bHf3oejVNEK142AzLJYcM4ZJrb9H2KIHCTx9X-JcqnJxtEx0g1-B07yxxvgJcgVlpzgAzwRiHO0-Wqjk=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9153164800&itemId=26954651245&vendorItemId=93923700186&traceid=V0-153-569d984c2fc83013&clickBeacon=e3848320-fd1c-11f1-97c7-e5b1a342049d%7E3&requestid=20261221175954295164730414&token=31850C%7CMIXED&pt=1&slot=2",
+      "unitLabel": "34개 기준 1개당",
+      "unitPrice": 321,
+      "unitVal": "321원",
+      "badge": "개당 321원",
+      "image": "https://ads-partners.coupang.com/image1/d_WvyIJ0rbO_2AaCd8nZc5NXloIqcjtZm3opVz_KDaUS933zRXxzP6TBAPeWEN-GHyigcvV5dgM0TsVc712PErxcOLeEcmcGBIJec8vF37Gj-mfY7EoxyBsRjZMhPpHi5Nt8peh9rzxZ8FZLcF1JO4uZeb4hMUTmNQNv_eR0cwyLavOQN3ymI58nlcniXfnn70bk9TvgJRkD3E5-_NE25vg8HF5Xru2mCw89yZGJXoG884HSQl59Ueo77d4WR9PSGcXkH3hg0zryaOR7SztBEoOl6T1pvhnzJnaUyxXFdDkVRcrzR9gUI3d6rCdqMwineoMKVGCpglIpv2vLfKiMeQgUBs8Lz76q5O3BMfGEDYOeUCCZUaj3H2D1xvaS9HIMDUDHSvpuncs_UYbMmYhp5gtVCn6IR4GH_svaDTI5mOxgmpLBcI1hKlgUhL9vJEML8WdPKoVhJQdc236mbwrts6alvTQGsED7U8mcXhaYnM5ekRP2jkd0mohV2Ph0aQT4p7_WckhSDOHhbTf_MEodUE9PwL5dpWeqffjZkZh6m5QwMNXfYu8toNcF4ok=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9788821835&itemId=19804404986&vendorItemId=86906686317&traceid=V0-153-b5625d19ff64199e&requestid=20261221191820876219959831&token=31850C%7CMIXED&pt=0&slot=1",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9141848229",
@@ -346,13 +347,13 @@
       "unitPrice": 1290,
       "unitVal": "1,290원",
       "badge": "개당 1,290원",
-      "image": "https://ads-partners.coupang.com/image1/LSrPBO7ulxTdXBitLXNqP-PdUbm0zlNA7NYQmHHTSUuNb1Zf8USbxvu0HoBhOaasVV6rVdwm2ReFoE4fj7ooJXsCC40Ccvp3njBBZHZOQqauDXo8q8E72DrRCdj0LzTA5XSbi2qCzcMQ8sXfIE5EOGhjzgju_7CJ_35nzLupjB8zoGhFD3FQ9csrTioA8W6KJDa1GHE092AjeQEfSv7tTyg_IuH5BGpIIkoWCoP0hUQ_Y4S6kr_fap3BuYfuR1XDmK03WbrybELqE32vXZq7oZwEioUaTVsb-MpEgiuj0RKcA8vwoIJa5zysxEOGg-4IzDDYrboNvpHrj9odc_l0RsfY_kaqN-F5jsp7FinxxGEhsHcwTyoiyfJuOT9VvcMPulM_t8jC9FleU2KDQ12a2bSrFVIsha3MlpH7Zy6RsGgFDhjTwIjc11CQcCAPpCUZyiTIyVlDPqjaQ6SNhBUxfDkUSERgiwZscqVmyWzOBTmQYFrwCOdjjgwihABFibUul-rATnHDfs7KvAHGYllG4g2S27NeFAx2lybqgalcZ0gO7A==",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9141848229&itemId=20668243066&vendorItemId=91656035093&traceid=V0-153-bc26da0005384fab&requestid=20261221175956058005144488&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/er2zLjbmAaVpHT_feln5e3YyqCu040avbv6nf1FvaXWEw6kVoA5x3JECC_mDM4WzObmSmGZTsmHY2gj4uU4zHyzt5OmUqr5aqgElSC-mbRSoEuNGnHDzDQqqi7ZJHUso6NrtnnFRQI4p8QHxVSKUEmVz6ngBBTZBnUZeTn1LsmGSSHRF2-kpnH49XTiwGYU1_Iz2ZhjMupJSCTAm0jtI6R06_p_qbvHoiWt0ivbb_w2VZFhzuMYfbsk4bLyi1IDowgu5XgMvY2DaosJY_E5CUQazNdKwhU69DSvEAmk6lnAH4MjSu38PoOtv8SHRFt2bMmO9qh68CTz2SyVHsNzFyIuVAq_awQT5EYabqh9wjiVIfxw0v9H_tYWkTObvWLsb_d3tJLV0imBVZRUFdFD_jykEJ2vRgC6ezmHVyp04rdz5v-nK9tHxR8Jtb2-t0LnE7dOx9cuzRPimcYcxCXI5nGHM_Kynr6rO3bicYaTW0PEb-x9UHr4cnUNMXfXR_-eW1FEIP8uund039-bYVEYxrBW6e35x_Xjd10CRn0WUlN8J_ow=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9141848229&itemId=20668243066&vendorItemId=91656035093&traceid=V0-153-bc26da0005384fab&requestid=20261221191822661010861153&token=31850C%7CMIXED&pt=0&slot=1",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_7925333446",
@@ -365,13 +366,13 @@
       "unitPrice": 10867,
       "unitVal": "10,867원",
       "badge": "개당 10,867원",
-      "image": "https://ads-partners.coupang.com/image1/HbptXjGUPD__HytPHWStHoIDH3HA5NyrT5Q_6X9cPn55Ov9RJTt8zwOQ_izXiHWfxVkFdOmWdKkbmPEfo2zP2mJHpu6oYeW_KmzApNdKsMjQ9oHLdYqcYmkZ2UYkrPmm0pjaa-LpyCUWKrC3k4Nkk-sWpTpFsss2RzfpM1py97VBIA2sE7DhJy7CrKfE5MQVNsU2yNOSi4ICso2teveP5rnzrbmvWi27HYk223wW_9aJEvbEWvKERwWcEAvQBtFSU4YVcUgIGBkw7-5wEeLOr07adf1m6dNso1SGIgDVkG1eiYKvZx8AupozSl2RhI9RBVi1Ct8EP_xlZizpYTrSu87krd-Utl0A5jQ9_voBggyACeh_3KTmZe0Uh-QRw9JCZ7MBVdbsT64YtamAOs9NusNiNK-UoSxupl5_mv6lBA5DWoOGl6t-TLmoTlGdmwaOzR7viaWXgLm6ziRpWbmPBvjVo93VgfzJHM8ucrIx2gg8ZicbqVML_F-knJSC1IeAgcxogj0CxSy-XcNYIifFMNXazVqr",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7925333446&itemId=21787312222&vendorItemId=94064729042&traceid=V0-153-f656b96f383d5748&clickBeacon=e5aba8e0-fd1c-11f1-9ac3-a7c70cb1503c%7E3&requestid=20261221175957877147741589&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/YJRfUcDDJ4OfTi0VYOvd0ZC6KyVDL1Zs1uFWLtF0eEFdDzxvLcEWKcHh4Qf5_BoMog74uvrjiJI9UaTeSakjfQMmHYliNH9nNCW2Fi2XK7Vs8YwScRmpGeAD-JPxACMxMdWMC-wgOylRnvXtg0U32BVi4PYimJ8qFW8pzlTZpVAcIMedi3lnVyRoySed1DBOmeqT5Pw9njW0MakolsCoQqjHSjVxiLcgy77Hnlf_lQblEiE9nKAnTTspPZX7uiTRe_J0RtD3YxOM1b2HraT2vAyIhdf_TWFGu-cbFJEsS1j9fXARvTDT-RXVth-1ypWLJs9e5Gu_7Gno6sOKxKtftQiul9Yp4RyN-oqWQwvCJ4Xs-Rn8gHpUdIGZOJbtYuhFyqEqVVKyUMn5gMg56sAHFeQBEfbHFc2zuTH981H1-GfBZgLOok3T9Tm8vh_hlD94jSNieY5xGeV3EWOp0Cu0tNfcZ-cAApQlE6c58Gw5pzBWpYCEDgXGRNoUEPUt8Q8eHIMyg2hcOaDYrXEa7m9VUmZb630=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7925333446&itemId=21787312222&vendorItemId=94064729042&traceid=V0-153-f656b96f383d5748&clickBeacon=db084460-fd27-11f1-a954-237e173f2e06%7E3&requestid=20261221191824476018785104&token=31850C%7CMIXED&pt=1&slot=1",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9668673263",
@@ -384,32 +385,32 @@
       "unitPrice": 2190,
       "unitVal": "2,190원",
       "badge": "개당 2,190원",
-      "image": "https://ads-partners.coupang.com/image1/iuifK5H5uwZu9bK5it7jWeAu5KVUgWwA8KfC-SoDz3BHJUNqQAu0ZYANJQ5hcE4AVuU18QsZ8B5mIv7YOJbsV5w3mNC-WHXUpVkpQeOq1rDN6S9jPo4SQxkJaltduYN0eEkFJe1Dbs8c0hFeq6lMO8NXtmKCPjjPGSy6OE6JiYnmcEe-iMO-gVqXb4134i_mlFKmdzg9qB-sCDj9U02bFzr2cJGknfOHLM2G12hzCz2Wua4b5QFZOulWAyVcu9NyCw7KbobrDaspUWmF3i2zKJIPh8cA4mFNhwfPigOoeEe7mHAJmkY5hMiRvQul0xYEIyZBYz4xChW-026jx23rxk7MfCHH-BkTFScxZydGRf1Rpvj-JmMzsVwFAEUUnjxa6YngYh56HEw8p0mLl0DNrDciG8QX_jfhy9LlJCcNcB0xL_EjMZEXsQ0Ysh2bYDryzFYRfWgY67cCkiXIHIL2fytVct7I2maiG_oQfLqhvDNZIAmpOFfHfwPqXzFLm39tZWI-B3aiq4P7YKFpe-rFWe8saOU=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9668673263&itemId=28907580538&vendorItemId=95916560525&traceid=V0-153-645c9748f5493a1a&clickBeacon=e6be7870-fd1c-11f1-b22a-e784587fdebd%7E3&requestid=20261221175959672256957407&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/2p-FOvSnTEhPfQ2O2na0kCPehtn3g2stTwRzCh1wGiXjbVMw2EHSOT3AlfpreDyGOr0Wo1kAQeXnFvYz7lReQr5k4sOd8uzuWn7jEfZLXt6NdfGv0C3GD-DnekqnLXBgRy1oQRgK0MRVRy-n7hD0t1tO7lCaXh_UnBxRpFuebfn22mdFR5LEqIS35NV25lrmdyO5mkXwZ9CqyzDghEgfdzF-Xl7VMJ7A2gB-zhJ-d59RCq_GrB_K0BK_4SDwe3n0xyrtebG_hvX2J0WBC7vkrCfhKjeX3h5UrctN6f97KMmEutYUUV4zJIqGAmAIgjdmTNtgHAoAvkb3jQEg58Pq3TdNibW9zmGeHgpbHO5BPI0tklnJ9Zz1Nme1FitgW0-Nl-mae0JMFQZFe0EUMjJluddOT7B7c7mjZYkNo4BVMi9N9EX3zGKZHtCae6tW-UlBNLfbu979Y7MF11Xyu-tN9-3IHi5vf61eV6UB7FVlY3tTOnZJ4yDinAd3JmmfXmYFehDWgdJwo8426MlCApMoO9Ao3v3YHA==",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9668673263&itemId=28907580538&vendorItemId=95916560525&traceid=V0-153-645c9748f5493a1a&clickBeacon=dc1a77b0-fd27-11f1-9e27-3b45d8ac8160%7E3&requestid=20261221191826287204080579&token=31850C%7CMIXED&pt=1&slot=1",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
-      "id": "cp_9788821835",
-      "productId": 9788821835,
-      "name": "닥터유 프로단백질바 크런치 한입쏙 34p",
+      "id": "cp_332471584",
+      "productId": 332471584,
+      "name": "곰곰 단백질바",
       "category": "프로틴바·간식",
-      "price": 11590,
-      "unitKind": "count",
-      "unitLabel": "34개 기준 1개당",
-      "unitPrice": 341,
-      "unitVal": "341원",
-      "badge": "개당 341원",
-      "image": "https://ads-partners.coupang.com/image1/6rcJB_u6KuJ_2nd-6uQxbcEjZgybK1bab88dcczfzflF5hXXaMZXsw1ehYvzUTGgbV71aDlbxcQKPKBUXLJ7H778jx5qJ0bVPaI_y9XGIR8vdx03DrX5KepJE1YdFxhqxRUQeSANSs-bEsszzXZ5kRl53aeyl8Zp1_t59hmEz_ySxFFvVX5hTxA7ZdMLj59llVTHB4mldFRqKid_dZF8W4flBKadSl_Xv5stV-ATfCOIPubbUNhtqDZxTYL9wr7BsQZyHvROW5TFlsvh7qGEFeG875jis_jgOeQi7VyoGaekJGW_HU1lCIi2c-oOOY1-Me-rm4LMa6SBHKXmYtPYoajE2nUXqyG2QQZ7HfngXNgGbNKFfdSFsGEyG6KO34UfKebSEmx68n-QUwL_XQWWStuDwhJOyWEaIPW0pEepaLJiVgzUcvJJQWnJUB6C3pYmT51G1ElXOzSAb9sILDQHHa43i6x28niZFJlYD15Prn-HtkhnAakcJhlL7HqkEr08WxRBydaeptHNkqzlSM32eqADVK-5Dqk9fx08Mi001ZZYbMO7YK3RZR711ZeG",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9788821835&itemId=19804404986&vendorItemId=86906686317&traceid=V0-153-b5625d19ff64199e&requestid=20261221175954295164730414&token=31850C%7CMIXED&pt=0&slot=3",
+      "price": 21760,
+      "unitKind": null,
+      "unitLabel": "구성 상세",
+      "unitPrice": null,
+      "unitVal": "쿠팡에서 확인",
+      "badge": "로켓배송",
+      "image": "https://ads-partners.coupang.com/image1/XX4e-f2zS8wlC7GvXZz7WWe8ANSazcK4KeJI5sUOWPYbIXuZIOveqCEhiCQEsQ2eaxrkk0CrGIglVwFhEiqqzJRpcfiPtqiPp2sIayjP-JaO1e-J9hFE-GWuKx69-Ke_2QppZADz3e36zG1uOXekU3MOOTUguThkswKODTjW-Q8GH3n_SNhXqIlZbi3lOnamCENVR8OCBVBd8hlrnfIjMkCZJ00Ry-oteCRU-KQiLXFyVbKa8A1JkjH4bJDgbyRWLS6FeabetX8gECqpd0JfPwdtTFD_QqDgTTwFkLocmWbrTPbczFLqkKYsNr3ddeBgSJPKVsu2MgSq6GxGh6oLIazuqa-U4scDFXQ8P5jBddUWkRYOgLyV4Rw-b8ER8RlhDhUO5I274oQ90qtMIRvqkdqQk6IxAUiCYqoFo2jbthQxd-Q1j6DFayhUYgiPRm1fxCc1Rp1eeDnHxN5gAsG2gOHio2dSsgAv4RuyzRNz7QCyop2PcP7l1Sfvs5HFdY1zT93xzE4OjodaYQ2nJ9AqxgZNKBe7B552BdXIeYQx9pah_Y5M9UCjV9kaG_8=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=332471584&itemId=19013180937&vendorItemId=86137801293&traceid=V0-153-d2318495be662963&requestid=20261221191820876219959831&token=31850C%7CMIXED&pt=0&slot=2",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9546736483",
@@ -422,13 +423,13 @@
       "unitPrice": 1319,
       "unitVal": "1,319원",
       "badge": "개당 1,319원",
-      "image": "https://ads-partners.coupang.com/image1/gV_7V0dtrUSMZ0UbgRccOpzwejoQstBAbOOK4fuIqoN-R2p0UEkvQnwRKW_4KNjb1lMsQH8ZHt13dLT6xMnu_9kMhlURyFa3Gez7K_XMmvdRPtUl0aGA4QOdnwYbjQOdUpGbONX2ENn73rodRQg4S5M1haMFtjuhUxH9vsnkTy1bFdufNo4rnBJQ8jhz86cmql4jA9EMrXB5cSHtC9-Z2nSLZ-h2inDdD2cABqTvr1ps0rJfWplVlfvhlM_HJgSdO_bpe-7TSRhB7MNSkt2HtOpc6NbRgyuy7bhG18fmuSRq2Zl3oOtlf0H5g-uCDoajo8YUHjFeERIzZsZ4WbLQ0aOyYMZsv20VIqdJRU_xAJlslwrBbrH0Ybw1CZr7PNPojHQdCdAHyHTGiD1LOUUVD7gGZ2gYhJTeK4Pm_59ZBeXw2R-FZswzMJuCN4JD8h8v6KfvzcX2tz16MeRgLOwRQdPIOM622__gaKOC-6UZDz9ONRqlntVKeZISGqaDydaDhzYrW7Pqw7yOL7xUUYLAVX6lloJ1D_neMT6Kk8RPLjT_yv4=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9546736483&itemId=28481688296&vendorItemId=95431812247&traceid=V0-153-d4d403a4d70004c4&requestid=20261221175956058005144488&token=31850C%7CMIXED&pt=0&slot=4",
+      "image": "https://ads-partners.coupang.com/image1/xslBp0ySrsL_ztyfxmIRHraUI7DQTwACnf9emCiX7wufQIxs5-8Zn4ImOvXBcrUY4itiTocVZy2OlVF6sfGCoJJsEY93xqvJhQNp25jqpF6aKLSsznavfA9Ez8Oi5tu12tIVcd8fAzUqL8_W1uXDrlXLfz6kcWJQbgVyvtE2q3gT4hAgF7Jl2n1pOz2W1frzFLG_kj1KnC3KwrGrPCZ4Kme03Gxm89OIfxAjqQz3ujjDG2VPQAUPCoM5wSRx-k0hBN5YiQ48Iq8fiwSc6z_CLq4fzrk8EaXloSksxhZyIG-7NGTJ0-mbcldERQwDeR7wLb1Ajm5gLo8qOBi9J2d3e963nq5s7B--YEPVek4bJxVd-8tr3KUu4MiocCWf4VmtPIua3XPnZxU99WNjI3RfFfryOpFbS9tvQT7LSB8ytQ-qzKSSaywWXo_ha8XVa6fwktAX3IwP7UjTPMeqA0bZZn8xVyRr347PaGn_NCyq5o4oBNyUV9p9ThOqIElykiZhAfapzKi4Ll_bH_wxXp2PVMWVBHB35DeZ6qRLhRDiavVwSZI=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9546736483&itemId=28481688296&vendorItemId=95431812247&traceid=V0-153-d4d403a4d70004c4&requestid=20261221191822661010861153&token=31850C%7CMIXED&pt=0&slot=4",
       "ship": "무료배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": true,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8192630377",
@@ -441,13 +442,13 @@
       "unitPrice": 12450,
       "unitVal": "12,450원",
       "badge": "개당 12,450원",
-      "image": "https://ads-partners.coupang.com/image1/XwCrmyFiZqUi_zXiX1u-a681LFQ4DxmAMHfuti519k_hOOxV5COJ-30gp6bzKa0-fkr8M2ORIvdM7aoBoFK32SW-_WAwbW3EfGLu-SwCcDytDmKhb3uHg2-eHdTKNvUI5bpOdK3YzBPdHD94U8Ja3WwyRA59GVg_DhUNYGm63jJBz5S5FEUxwKWEvCcG09e_UVAARx2Nn8B2L_-Ti_7eJ3oz_cpV5dJTsedfJ2p8mvwwfQL-_2AbzsgFGFckUflEP6Gg8_JQCJCh0MFf8a79slbQtrzc5tDOokyNSfSStOTXmclpsXtEDN55KwRbNFYQ18ZdRsK_WkisU5e7LfYE8EVHSkn10Dp2IPayzafIDF09DEK8KwFEPUqA9vwX_sYpU5VQtGw7K0hy0XWn8LROcgEUxfCebjZMNyT5WocurbIF1h1DGP4r9hmDjIC6HXWloDt1gtqca1otay-YaZlDpWshGxpajajN0dlg7RmBuCwN2VdEzy_WHIwwjlCwEVsgg5KO9cr3cO90Vf8QF93Sr7u_3q3dlpoc",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8192630377&itemId=23451991940&vendorItemId=91097865843&traceid=V0-153-5aba4ae39f5de8c7&clickBeacon=e5aba8e0-fd1c-11f1-af0e-c08d8ac3b9f8%7E3&requestid=20261221175957877147741589&token=31850C%7CMIXED&pt=1&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/7xzmPr0I5OfqQigr72BL6VCychVkOMttkqzHHacFyDQ4FWU12qE6_M8bMuvs7YaGJCHU_O_mvERyhFv8ZC_Mx9y7BMxEwfU-NZ1fPC_qdGRQ_NAJbUhhT5tCBqk7942l2FH6WfvcAqtKf_WCj_PCnXs65S0tv2cu2o34p-M6N-839GI2KwxWrtneW7KmIwfhcr73iYEqm_iPzXKMyVSQE7FNic2J3pJPhAxe8EIXZMuyVZQ6XNhSRXsYnj-UPGqA7PglCwgspPWtD67Rr_LTrbntFQn2dnyO_nSkjTsyKZxolakjEIvMpm4apA9ed3nlMrEgx8ZCtlFTVhCUF2nMDIShd86Qh5RBIj43bY8Tc6oMZlVhvsLst4uXJXiWAuxZUKV8qG323HWnVYdJ1rWmo0dSjE17n6F0foMO2Ho1aLc2-8STiQij_eoHHB1zNilDm1Cqi8zy7HAlFeg6DzL-OfLvxSKo0yeR3HDU3ioxHAvdJsZCZhNbn2AlvX0rDRCH0fMdXxQhUP8RxWqeyvELyQD-Owz4ZwwYUA==",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8192630377&itemId=23451991940&vendorItemId=91097865843&traceid=V0-153-5aba4ae39f5de8c7&clickBeacon=db084460-fd27-11f1-bf55-3c8101453d2f%7E3&requestid=20261221191824476018785104&token=31850C%7CMIXED&pt=1&slot=3",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9712240492",
@@ -460,13 +461,13 @@
       "unitPrice": 5150,
       "unitVal": "5,150원",
       "badge": "개당 5,150원",
-      "image": "https://ads-partners.coupang.com/image1/Sf5MjndHrry_PAiSSdEAZPCOH2334Ka7CPLrQlT0o7gkwhfr7_GJXQw33CepX6rrF5qHcbbUsQFOMum5z7dNJFg9qjwljGkgyhFBMlroqJBuinLQpxhL8wk2OiIdrilkYYbsowYN0VI-Pzyji8J-yky0A5oDdn0PNoA93gjKdD1VUcgHoJ4GoWfSHoAOhz_QQ6GKbndmZNYkvgGibehpJxOMnCG75-hkdRXcZYv6NUAveoyZ2gF1haROV3a4ZJSDbBlmiTpSiFreq9N1R5u88aeAUx5FiHso8azbxx-XiDYl2RZoAiso8JQPJjM_Z0rdfR8t1bukQDdrvrgPaw7agTjyzzZOj39FM77LOPN7l1mCD-S6-XQWTVz7G1Ry-Xv_FwG3RaOFOQussN8lcLcpgMuJR6aGpP_lXy400i_cJdQVdypiJ0cgzHCNg4eRKI8cz7qkroHku7jswRYjMIzeDLuQIqz9TnL76G_RtoXbFlJ3O8-5nT7ZrTmcZAhXLriTqCeRQzw5isAI-KTIwJaN2Qw4XI8ypg==",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9712240492&itemId=28105989945&vendorItemId=96005484185&traceid=V0-153-585cb045a722c732&clickBeacon=e6be7870-fd1c-11f1-aab7-7fbd45a2d880%7E3&requestid=20261221175959672256957407&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/0bumaZOTB0qe3DER0U_3FWZ9bU69qX0BgnivO4tca_2rXQeJOYjkxBCH9wasRFedLAriVOYsmDY_nda7vhkrTfj3HFewFUTwo7c3DumtEVQr1nT7UpJDsqxvGEgyWXhA2j4mHyhlE3QEEWlpUOthdJhQvCy8zqd_dJdu_NfklhPIP5sVbpm69l8HL2nHoQwcbzgk6u02xWe0tlkQCzGS15fo4w7lzkYyZlpLQAPgKYV1twnsxT44Vc1vnjiJN9hAl79_rwYKXEkPDzVbM2RTvVvi8BQQSZStI0-EbLJ3KmaqgVB3kUSV-4ted4YmqfC6zJbgxpiyeX12G8_EmP_bKrhrT4Tdmk5qroPfHCmlsZVpyAzQa6DbfZBDTV0teUE9GiCMJFcd3LIoLBKD1uEPE0qa8N30ElY6VyMsvoo6zdHcqSr89KB--6ALrYp8aqsITEFQANxiiYP_43m1DpdBhlliq0tbfiTB4bG4hetC0u2SUMgE1uH1GVTcSdQAlt4EnJZxgZ3YmPe8W2HbtrpSV7XhRiI=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9712240492&itemId=28105989945&vendorItemId=96005484185&traceid=V0-153-585cb045a722c732&clickBeacon=dc1a9ec0-fd27-11f1-b462-a1c5a98f605a%7E3&requestid=20261221191826287204080579&token=31850C%7CMIXED&pt=1&slot=2",
       "ship": "일반배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8413329981",
@@ -479,13 +480,13 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "로켓배송",
-      "image": "https://ads-partners.coupang.com/image1/mLpvj7OUFksJCM0UmNmx8KHIu_FDggj7RGfngDpsFdaThzsLGA-JWlJk8Bn100fvUnFdIVOdgqq8IVfUSARImgVSNct_uvd26t2nNxi6isjGcIvcdGnztHTFjHLSABL3v4P1tga39WTchApF0X2DGMqb2DrsXDr4LprXbMuJWrx4ATTRVqdihsgj1QA5DBiG3kuzPcMe4QgUbFd3B_394N5_RAg-i-4DUVptjeoGkAGM7KAklUg1_J76ocEGzPiloEZHTcqvK8TUXQUUJzul-r-XrbU3T1EUJI_j_rV9ENGjfT_SXQZcSXMSID1STpMc9YAa721Am8x0vp2VV9-I4o7OH6qZCVmhWwizw1lFeX4aAFDAaUxOdSqwR23wjw4fyOeT-3HlvBH7zRojxjIMIdQIqZmpRi9Jt3TXGopbDQryyGjfX6v7YUbvN8bcZaQ2FSMecSRiJfSHZzd3Qb3qMHPj5uO-o7AD_LC9C99fv51ZS2FChkAWkgvyavf602lsVePo52UxpJG2XZLhGrfcuo5Z",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8413329981&itemId=24334672826&vendorItemId=91350241835&traceid=V0-153-8020ca4fc873ce26&requestid=20261221180001531030744720&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/GifkcBO7H8D3ATfmGtS-i_KHN1Wneg3oGOvHr0OgkM1OmjMIEkIRvrOtgPyik1YqWb2t32NHUAW3EGB4DrbOWNFAxv3WC7FSmZRH8Ntfiu-lpvpwRh1j4QQzeN3jutu9nOVTPsn3oBUAlGEExK8HRgyWmYi8aY8QIMpsPoYlkJu1uYKrXgvWXIC6KC6U5vmKSPAFUktVB1ofhwKNk-7zRAJ-Yrmr0KxQAWgQZIFt2IhQfKnxtyPECvkB9w23cC7zMAykbJg7q8w2GfFRKObiucc_Vkhb3HwiMo7vqI1Dscj_0fAbQAdTZLV3WtFPYMB5mjaoMXd6mqzXLQ6n2CWYKhdpTUzsCSZwrwUKSMCAoNgaN3S5dFR806x39uSv1vvtKxWAXgSyGgV4t4sRks93V-Vi7sIeFl7N0EH93E3aUY1Hne7oZ_EOB3wAV8qADmHBj-vhl_HV2dpvwcdCoJYco0uqxHW7S8yTV9D7GriK2-K1rCRvoRxBX2ZOV5bK8_l_AhUpS7aN8OwaQwr0dm5-7H4oig==",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8413329981&itemId=24334672826&vendorItemId=91350241835&traceid=V0-153-8020ca4fc873ce26&requestid=20261221191828092044460656&token=31850C%7CMIXED&pt=0&slot=1",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_6701332699",
@@ -498,13 +499,13 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "로켓프레시",
-      "image": "https://ads-partners.coupang.com/image1/LVqArGhYCOs5xhTSLXpQNIecQ1pEQTL5ABbeLzWCkHvO-muRKhQqjpkPLWrv693SIJDTDyGWZEQUFBgSzQKmb6DhGRQCEaYOrnNTsWHnyryxPA0On_-IXoNY4E-t7dTvGAYA9CQSKGbHABOjr89uLd17JsawnbGb1OJdwHq3gusTkngrk9-y288i_9zuE-jLAzgw-PGnkYur1ejbAUflxFCBHjkbcawFU-llBQq_EY_NncPMADViNz4ccftYOrjkAD3vWc9SFJ4DJPnFvDN3FacYVcY2mkJ4FTmGXtU7YSCxUgE28QiGBXOle9jpjalGzgk003zM6Wt9fcqL7nf1kZ6QK61xgWLyp3j6_qo3RZfjk79ik5qH2rNJYeOUGfJQ9Zv8uyBNWVNde8k-PfVexKWWR367T-SOe1wnfq7hmrboWo1sKrAGstQdIFiJLIAMPiaBTvOEhYo6wxipD6A-BWIYeHzJCecWTapP9ulx3Cm_smvoz-MeCwqKqOF1op1SQWguhYPjauhCWHz5D-H7ta8=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=6701332699&itemId=15523822084&vendorItemId=82743050674&traceid=V0-153-2a4dabb637d1c0b2&requestid=20261221180003411119980427&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/wfqzNsTqMpyxUxOXwW_gHS7ycebXhga9GqwhvHD62hWxdWB-bg-OYFO9vB238gNj2ih6M2TxWK4TSUl8bqabk-q6VfeQHsZ6yEwWUMLaSIxda8FrKPW0TJWyoowI-SrfqdCZeXp82UKm1MjuIKDbiR1-KduwdMpzaUKrvxRkQef72b9TRXshlhd0E6lccw1vgCk98SkEP7Ed9-FSsmHM8W3mX95w014Cgv4HP8TeRurFvVavi2_aQrVQvNx6lgSRcCok05izU1Q_NQ4Lj_xB0plMhVk2FehtIaDQNSuhhf7zLL-QFbATB1lpiFGf-v6srgjD7iDzlnNe1OEsevPR2ee8e7PvIl_9NHapBrlK3atncm0G-z9rteTZWTaB_Vt0KJfJWY5pJZxRMCqAVoCCLo6WQguYQxFJiYwqDdvCek4ZFJx0fDUnB8ZOv3T--rqlwQdkqsAzSoyvDBT9C6qsEBidHqmvBUcDpU1zZq-TTADY0InCeaagc6Gck6GISmhz-vInbfiAZZG_J7IKRsDj8zs=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=6701332699&itemId=15523822084&vendorItemId=82743050674&traceid=V0-153-2a4dabb637d1c0b2&requestid=20261221191829899034160876&token=31850C%7CMIXED&pt=0&slot=1",
       "ship": "로켓프레시",
       "shipClass": "fresh",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8798720003",
@@ -517,13 +518,13 @@
       "unitPrice": 1026,
       "unitVal": "1,026원",
       "badge": "100g당 1,026원",
-      "image": "https://ads-partners.coupang.com/image1/x3g1_b_w-DDCdOMHx5MYLHDyQ-mYaoTDsMH-J4oJ46Fj99Q1Z7Rl_7EJtQHEo6bL71Uran-k4gKdmabGkK8M_2BNN-3duzqQHfNUN9kalfSj3MxPR3bFGoC1BCKLmsCz-cW6DZ1QsgXDq0fpWujBTdsNw6ki9WHGTZNSmE1dkeuLVuXZQoHwciRRvq5ncWu5V2haJ5ij8W6iIn4UcWujXjFzP5Iy70PjU8uIoaGOdbeHOsv_eMOJXMXcwr5AfFKjtNB92GXEEPt5YyLJUsAm8gEcE0AjUu7Bme7LQ4rOXQZWTouHVNcHowa2BtouuL557_2hVXKCe4ayj5seH91VTcRfwbqUQY0JjZYb_DFj9jxhdQ_-ETMvjTc9KQQI9ryrYwXuMpCU07E5HVFpL6DUCdXyb4w46S6FNC0ZLPhTJLNXT0etS1VfNz4KGw4PwkRvrG6crhW3pVai7inUQXuPLjO5P6c2l__0HIFaPSEBqg0jVCZsRzbRwdMA5-vZfgUWVqD4oeIUu1Y=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8798720003&itemId=25677767266&vendorItemId=92608095926&traceid=V0-153-5973ecfa3461ba59&clickBeacon=ea0984c0-fd1c-11f1-b8f8-b80e41994d6b%7E3&requestid=20261221180005197253251253&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/gpGtUM4ILVk38RSMgkYGHdB5n3U5g5IyYuWVPADfkHl0Octt2XyjpL2FmnW7CtcmQ4aYWgLlaa-NmmXzQYiSFSsplyPXguQn_QeRT-1K3WbSWnFAx4kmeEEOO8mc6iqHQoBH-vYJMe3ofzULeaBddLeWfThwU-XKBFnhfBuBtxi3kUPOOb9ArCN2k9uepaRG1rIUus1U4xusJxMjPfBHZ0TEwmOC88GqlO5kMjH73A_9wMMy8R4koBC1ZBKNpC9i-_KNCeeTpNR486E6sjNWeTN3hkOzIsOY6ykMqy-iPEIKrXZfOSkuVZMbtrjdX0iWN7rYzD4PdnJnBw8_BubkAJvV5jo242SaIIwVFNh6KlVB1ZhV8N5WyOqsw9Rfu4lx2bURQB-a5pQEi9SXZK9PNhmK3kOhzTv11wqccBrhiBhp6cJSn6za5l5CI_SC90ajXtHAL-_NQ7zbfyzn8AzB37wQ1x-rJ7EVObOdU4AHD1PMc6T6vA94ZrzmZFKTIja7uvA2UsHZSzFV",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8798720003&itemId=25677767266&vendorItemId=92608095926&traceid=V0-153-5973ecfa3461ba59&clickBeacon=df530d70-fd27-11f1-87e2-7df77dfea279%7E3&requestid=20261221191831703010864247&token=31850C%7CMIXED&pt=1&slot=1",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9730525809",
@@ -536,13 +537,13 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "로켓배송",
-      "image": "https://ads-partners.coupang.com/image1/2thjY-xRn162FqY-2mOBdjaiT5ndh6IMgcuNdhXtciWeptoOj4Zc6iyShrJtZ87YALBCFd40n3ovXIVI3GKsaVXvaCVzP3m67fo0hCRuIx5vVzPYpqVUQsvdA-yTS6iErbcV2XkBt-6tqGVQ2A1ZlqI9DoKUQOye2ulWMa-FqbhmLVGKHPOwY7C-L8_eckNU4BVy5QHLP14nsQGF2SGFKLTH3Qrt3WcyggZSAIxvR81Sd8PHzspLkTDgKJY1WZRHdds4cp0sTq37iwmWCkXEfDLs8bWoCHgIt7hT6rZP1Nh1x7Bjvbjg0LgCLkRKI8NFzV7Apu3r-tzmPyVqRMWb3kKzXKOf-GHwq6kP7zk1L2mPii30_7rTo2-nSywRWi4JqVKNlq1BboHzbrRHEO5njgWTTwWXy_qmjj7Z-SJpOEdryItGklKV2j9x8q3_KcO3WGtNM7pvEZXWW-fjsQxlKZrr7ULOzUMV2LlPfYogCGWB-T8bbT5X-7rRlT--7XfA5X2SaJfI3XRDzFVbGCNyAu0W",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9730525809&itemId=29118217047&vendorItemId=96042667193&traceid=V0-153-37253106ea62bb9f&requestid=20261221180007086119981727&token=31850C%7CMIXED&pt=0&slot=4",
+      "image": "https://ads-partners.coupang.com/image1/7jh-0F1nYEqrCnLX7peVtkpt-EU1C10ndsO5TmklzQgr8sTB0AZhjHCHAOxyGVnUjgbGXwita4Y1wE22dhzA-auunrLGnOG745XG39QMCNKotRrs-9HobUT_c6mGqEPvFoG1JgJeDZ0RNn8xi5rn-zoQ2beECmMaTEMmlMBLeTmp02frD4vX-MpZp_gJIGS7xHVIXLIDCv77NJcXaAMTLnt984RrA4rWkiK5CyTjCd3OG9kYCTFb5bGFjZsVOJVjCekZaZaN4b1VtzRfGDMWvr8WtxYNOc1DQJz4mt1H8bb7Zs_7UhejXUJBAvgtZLwNzqzcPmPDu9AR7j8Xv3Y_rFzmcqnasA6r80gtwSyXs4wjW843K8XSydxQ8hJwKghM5SAnPsFBNJn_a_hIHQFOJlZthgL04uSjjl9NAotuvE15ldU_ZKBBJdL4br4uDZsbwbwp_evkiwBaYQpYr98et8f_M5YocqCa9KY3OAQmmB-zkGKc6loGxtAhs_fUkqKzdV2UREgAmBD2vCbImWAJ33ZN",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9730525809&itemId=29118217047&vendorItemId=96042667193&traceid=V0-153-37253106ea62bb9f&requestid=20261221191833486175918753&token=31850C%7CMIXED&pt=0&slot=4",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_7844654259",
@@ -555,13 +556,13 @@
       "unitPrice": 2415,
       "unitVal": "2,415원",
       "badge": "100g당 2,415원",
-      "image": "https://ads-partners.coupang.com/image1/S1ZlQ_DTl5o8Vi1iS7J2CGGwTAWkrtBK2fSJSGPN5J9UGcvKSJak82L91oVEBVRmXiWeX0dNhjBnpp1wUqEotSijUGWqYlGSSNKJW7kRz4oZynGATxy-0kQfAdEVmhxu3H3LztHOECkkBIOgGpN8IbrZlQV8nPuoVsyA-RIGhJFBvLAKcMl2bgesPmnd0BqTmoTmlqptm-jPoZMOUn-i2RzH1VlPbd7-21CFV-uoiR-JvYZWweF2_j6sscR4jgP4U0UlR0hpBNt-PZA6zjuwjqdzzLTI48n7qKpPoy0KjUH91sH-d3_6LD9laC15jCXHMf2aZcVwSYKVjuodNptTKgniJA1EQSv8fGnUje6FEKx7uHxt99j54mwgJ0ICPk6sCQXwOeWdHhVzLmSu8p-7dUkgGuaq6uEOmn36c1znFN6koq5UkzV1YlHuEr00uWSBBypGSl7QdcuwoKysCMdb7PYttFZ5_IR1B7aV6E6s0arCCIljqRuqcP943oqpdHwI2YzqvVozG_-k3TSNWiuLddtCls2jxk0=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7844654259&itemId=21364725806&vendorItemId=81008853892&traceid=V0-153-333b9f560df398fe&clickBeacon=ec598f40-fd1c-11f1-a8b1-379001624d75%7E3&requestid=20261221180009077185600029&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/TToIm73uCoSGQpV-TQCFFUK1xq-NArkS6SLXxBom45K5tg7JwXl92-4tQ5xWHrLk64ydfThMrWobGNNS7wzM2jsaawNWFC4PBhn0xRo_O8b19empNkfPebIxEH4gewGyg38Fw0r_rtqtlJ_zmxiSnbpdGpLrZTgcBjubre00OyGraW-pC_M_whaHKS-DfWx-PxoaKbR3eAm5YMH50cAmhJVyQMF1UfmVLfM7NUsNEXXXS6WJwHivRSpM7S-iUofqidG27bZkBxelkrzJ1ae6iLOa6Z-C-tsod_LiVYf7IYnEJjAtYi7EqyF9ykWLhB9D3oVyFOgMUhU6sF6pHwj3l64gOfrgA_oE7jnT0VgwsngcQW_Eqw6IwlVN4Ndb7eYbFSv2PfhpVeV_VJ0wCyLcl9oJ6R7457whrQtaBQiJgLKtqYgIY4U4ZsKHOgyd5UZHFqQxEVQRU0ORkSNpuSZHD1y-v3wUHd3DKfnPmMv9KFWR73okTh2MpZLNsta9FlSgOZHYvKD58M83tBP6MsGD_Hxb15ybK6c=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7844654259&itemId=21364725806&vendorItemId=81008853892&traceid=V0-153-333b9f560df398fe&clickBeacon=e17725f0-fd27-11f1-bf5e-0071e6a9cf5c%7E3&requestid=20261221191835290175919423&token=31850C%7CMIXED&pt=1&slot=2",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9671531780",
@@ -574,13 +575,13 @@
       "unitPrice": 1450,
       "unitVal": "1,450원",
       "badge": "100g당 1,450원",
-      "image": "https://ads-partners.coupang.com/image1/BC5sZ9WY86FJ8T4mBL81O7WO_7qiore_0RzFhLJ2FmieowaCScrdHlHZdBHfNq-Q2DY0g7keFm53t3TawHhH7hgElGH3dqD7FVRMx5HLE843woZmhfLMnV-ZM8g0v7MgXhLSARbwmUsds1E3hL3oj2hC1xUKVLskWZ6RuhPU1hfqUaMambkgC6C0fLqtYW-fRsbs47YxAG3prWRubjgAQNyBNUsCVf8nDwAGFneuYBvZQbllEAJb2u85wQOYk8QXCMRxjkCHDGnhAMN9K5vxyXk78PHxRFNQ2QkgbOBI1RLzItp93U4DAuRvBx9UKYfvWOF9GJuxG--S9J4Su9oZ_fRU8YcHQu7iAw_YLseCgzOwZ3lDDoOXaooTaZpLIXYmIZwyeqdfFwLR4ta4QNY3U1KkvPJ7JqICDXk_slMwA2XnPAaUuFq9I6q1ZrirjIZnzc8-k0lUIx_VWRerdjylDqLdmiJOojH3CACBUVHD8iBedz6dXmretuB6ITrQOsgstIXI6CSIg8U=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9671531780&itemId=28917349940&vendorItemId=95849082663&traceid=V0-153-c3dc3e0cbd62e13f&clickBeacon=e7e4d000-fd1c-11f1-8504-ac67a4407b19%7E3&requestid=20261221180001531030744720&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/cbaLwyJGw8ixiKPxcewulO7-qklFHaNJB9719wtJZ6krPDSnkj--3O5mjaXAodU7x3Lwi_OmY0FyjVEU7BSKsfT4WXQbpqcDIxzZ2_3nNQkQm7TwanqG2vRCHTpbOHxIfi9i_H3l4RbL1eJrzyQfn7v3j2JyJH5rNzkjdwfsbfce_uwS9_ufPMhRUpeOzjN2ig0NpSVGnwLNCLF9hcSaAJxQAP8L_ieSnOPKF-GDehXrjgWBujruiWSyfgCo5mlynXIVl3JY5X9jJtzRp1xVjWLXeULWQuYD_CelBa5zhfrJG9a03jK3AK_DzhCjMXGBq5W7i64z4NF5v6VdIXd5VeARBA6zbz0YHJLOwKoqjYuK8vkE7HVr30Xs4pabLog0O2lboWLhumvPfOynqqNWCd7QxXrcw7OHMOtOnn_nf-0jqDXoCLP0PWgOJF7psNCrE-0XfMMGK2TwNUfQgzFOkYBzX1jJsrXyDQFnlJGX--3lvQr7gVJcqyUOt9kPW7ryrNHU2GUT-Fg=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9671531780&itemId=28917349940&vendorItemId=95849082663&traceid=V0-153-c3dc3e0cbd62e13f&clickBeacon=dd2ef4f0-fd27-11f1-8163-e5776cc49aab%7E3&requestid=20261221191828092044460656&token=31850C%7CMIXED&pt=1&slot=2",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_7792781296",
@@ -593,13 +594,13 @@
       "unitPrice": 2760,
       "unitVal": "2,760원",
       "badge": "100g당 2,760원",
-      "image": "https://ads-partners.coupang.com/image1/M1mVJU2EzqRXzxsSM74eaZejBIz6eB6R66_hqfhyBUZv-Lj32kbfHBmi5yB7_LEWZsBAxLw8OILjU9DWuU8R2D9NHrIUOPhd-Z9cYP4590nzS9rw5ZQSqZpgDXAsok8XIrrmcr6LFRCWIwH2mr8_W3ZIa5wdxrRPkf1wxu-hLfvebJS5DdyWGzBFKAy5OPNnDDBkhH7z6hhABcte3VqMgzHcprCI_sa31fgN9ZdPDmWFxUknYar9lcvCgzHuP8ks8PKPpEtocEBJkWfkSeAP-wRyQRZc0YFqxwdMBH_MetvwGsEEM71ir67zA9wEGHIBl6kSYOm-gLi6aDen2clC7n0AGLrm1dDJgxLs2Z-sTOl4sqkk91pIKmsyRO5PF9uqv8mrd2_9GGhd85HOI2p1xYCVHKkZzdjntEH-PjLvHpcFO5dQRovOoDlF-XfQzW4n26Mdv8LMQGLWCPqk383gHq5rZGK8QU5ASONg8d8Xe0qfPrkRED9NW1QwGm0yekvQerd-FmI7nEk=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7792781296&itemId=20457660915&vendorItemId=95469365284&traceid=V0-153-155d0a740ab7a15b&clickBeacon=e8f94d40-fd1c-11f1-98eb-3d69819e4ef8%7E3&requestid=20261221180003411119980427&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/Tdkp1QRmKJmf-idyTV1PWbAWyo72qe0DEtCtE7eD06ucXVbhFGvfJmHgbJx8kkfDp1UAm9LgF1VlYMGNZANt2UjVRwffKh7f1Uk_hHCg9eoileFomN_nSykubavJU7f55hrCPPamYriWtjP3MKgK68twnvY7G6g7ZnIN_cxGmz6357hbis3gotZRZ5oeJInkqU-H0ktDv1IXpkz1N-aCHyjexSFKuXSfOdCcTwFH7nctDThwy4yqzLa0OxMQcxmR6kbWO8Nm8H-h9M7mRpkIt-HPIDzdp9cP2_5y3RwEF69ZSRUzp3EN2ZnraYMGNtaETFJyTuVSESyfqzniBMtTbe8DoRkmblFkYn9EfqaQJ1hkMmkli3GQ1ddhJaMkOVhv78_KX2KTSxSBLXDjIiGwy75D8cZJvXkdBnWIFLHCdvUFAGZ2t7c9aJKcpe_ePtr2MpP8bo8uiROWuvzSdmU-lneCxcKSh7AKid9w0GJlt0_jVW8deoO32iGnEsOJGiubW2OGyYSzVEU=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7792781296&itemId=20457660915&vendorItemId=95469365284&traceid=V0-153-155d0a740ab7a15b&clickBeacon=de419d70-fd27-11f1-9b97-9af8299246bb%7E3&requestid=20261221191829899034160876&token=31850C%7CMIXED&pt=1&slot=2",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8798720005",
@@ -612,13 +613,13 @@
       "unitPrice": 994,
       "unitVal": "994원",
       "badge": "100g당 994원",
-      "image": "https://ads-partners.coupang.com/image1/klgNMd236NY--INSkhDY76dSBwIaCV9INIXjZ3LwatFelfCr36Dy1-jUrrwn-_s5rKyyLXOHN0JT8ZGerfL0yWGdpeReb4xaqpi6QR848870zaU1-s0uu9DkfFaJiV-2Pa0HH3rH-JJba4kCvrz3PbC_O8A1-uuWGfpMSnUjOBD2TewjtG1KxH9A_14zy64izoeHBC-1-T6nZcY4VywYNYTN34lj5SMPOHesKQVjrJWfuxIVa-CiWBZoXVisVr75BJJlwncCgwQqgLrBMExhyGltD0SC-FpCdk74UcNmmpuyzmuI6iq7fHoaASvKwJVOg-99n_30f9f34hFiJ0oA4g-8Kwvj1OSk1QIVnhplHsxZaWjuGoL8tmhBog5pkOJqELQG4GI5G9JWuWFl4jVlX8gMNlcvwMXtvUY44BUYMOlYlgtVWFGUJAtVgOBiFHGm6L61On0VvKN6JfZM6N4JjeKc04_6PeQMfZOtiY0_eKRdlS0Q79ozcwr4Q9ILgwxdnxVpr2n0JqY=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8798720005&itemId=25617715634&vendorItemId=92608095934&traceid=V0-153-fcbc58cfd1fb0061&clickBeacon=ea09abd0-fd1c-11f1-821a-16ebe0c19424%7E3&requestid=20261221180005197253251253&token=31850C%7CMIXED&pt=1&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/ZV_ZkC3ohFNYabL5Zbs4sXbu1C4lIFde7lH0ttVJJQW0NoP3etuUO2EqLH9Uktebkwa-FilcHYN31gt2mj3vAY0y57wV8L1UNYzJ0OSYM7PGRiOQtl1eJaAYp25v14QYG3_Jc_zTgqfPjO-xQLe64F7SXuL6SHoSkUCGIb1vxGXslPv2nl1TkXkx3W3w09ksCvK-ceJ9jM0UgMLBpU1rDqjHTOeYGtuPhunZVw-DF2fQlAfPTahOkrHwVD5yQbOxyLfc8Qxmv08RmlQYf98DurGTYcMgLRZ3qllWV8EzTPLtgbRBlOkeh--M2olyQZQaS27s7H72tFtMQJyg8YzmMN1_c804hPPwra9EaPZWwO4XVPSrIVFcf-Vi1CdtZ7R5nK43ld1QfzGHYMb7Zwgd_oOWr4ExXRqJ1MQlfp-cyyK7as6sBXAAfT65CaMeKHMQJDOtV3VzVU99j4mvB6XM88D9r4mTODxoxdykJBAMa8chnDBEBr2Uz_hT2xi0cCyWGs2P03Luf00=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8798720005&itemId=25617715634&vendorItemId=92608095934&traceid=V0-153-fcbc58cfd1fb0061&clickBeacon=df530d70-fd27-11f1-b98c-c3e41ef20aa3%7E3&requestid=20261221191831703010864247&token=31850C%7CMIXED&pt=1&slot=3",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9466118232",
@@ -631,13 +632,13 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "로켓배송",
-      "image": "https://ads-partners.coupang.com/image1/psqnt9rFmAogqPbzprf3ZB8C8fOs5MBk0qlH_TwaHDBx3vCbBqe1Pc88TB6w3hZWXW8CfKXkCLMDRX3r0qjbidIKwbjHly4IMPFaJAH5o2D4e9kkPFNUNP6fl6a3CS6DWJsCZMGdULCXCtg6rfDeMd5XxMzZ0thWiiaJUU4uGLGoOWXUOGm2EltZ_ECpwmXhAObFLTP5H7z-zNJaY91uSaKEZkm6sq_PoU9P3DcZxJMeVVBAeyTCtqYwS50cqF3vl6VdMP-FtIsefo-qdPY--cbnat9KubVQnVV0xrhKXOGvsBq0Q-Q7r7QZixR1tXiLrHJ5w-zNzTKEsK_NHaVjTFFDqqRkajsiOtxyOG4wfAr3TdYndCYIkLk_p8Nhbi30oI8ypccmX0h9JoZheGZoav75MUndHIRlhdXdcWn4f15kuJ9-e9g489_J6Oztjw5MlhJQa3QHxUKKYgk0Faaub_dHbUDGhmLjWYZC4-yDoFeZBKj9GcStsmyVsL68m70lO8TW5MdKAWv-LM7Jr3o7L05QCNQ=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9466118232&itemId=28171304680&vendorItemId=95126193408&traceid=V0-153-2aa2293945eb162b&requestid=20261221180007086119981727&token=31850C%7CMIXED&pt=0&slot=5",
+      "image": "https://ads-partners.coupang.com/image1/t97NA1D218PXYe05t1bkZSXhnlUhkRIT2Cx2kx-ndi16HAJENdJSEFxAn6eE_8i5yHzWLSu0g2WTZvIkuZR1acRv2FlpgaQ7PetjUx9y7Jp8q8HYErlpto_ThpT_frWNSIp0W5zf4uooCvRmKVdM8LHdWBg-3RrhpmbfkTLf7mnGSIK_PXfBj-DZn19PnpcBoNFnHjKp4Qdhm1VPc4ESLBa3ZfTRuf7hL5hUlr-mzg_Nz7xijPRmWVr-dwp9Odbd9fSyMVVq1jPXMsgfO3Q_yylAYC-EwTey1JO4Uxz7_hvlR6MhWwtb-D-qLaTzKAioB9YCHt2ccKvuz_xW2S0xDmLk95UZQTSKb7ohS0x1oMIY3NN2jtCHf5uxY6hnsAjx0D1lXEwMvUnTm2jtoCQ6U7OShFBtKz9TV9B1dcFimSLHZ9kdVe30_BXT8GP4BI0TbR3LMwN6nAqiYP2LDKZnh-SOjxrFtJ6ZZJNsXAPmXqYyEsCgUp9pyUwURBMnnsVNjcKnBsoxnY4FsTLigN0fz_qiHw==",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9466118232&itemId=28171304680&vendorItemId=95126193408&traceid=V0-153-2aa2293945eb162b&requestid=20261221191833486175918753&token=31850C%7CMIXED&pt=0&slot=5",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_6572002316",
@@ -650,13 +651,13 @@
       "unitPrice": 485,
       "unitVal": "485원",
       "badge": "개당 485원",
-      "image": "https://ads-partners.coupang.com/image1/dFWU-UhzuN9NG6bYdE03x8gf2MtRlDiFL_r6MMchTdGtsZln0MwKaWA39fvU3pX2TTyK7m2KiKSsIDhN97IfMj_SH9qNQi1LFDrPAKMWvu0aZM7k2dySQzbgZ9isOPyCurHl3zy62hQ05mdY71MwbTUYSDNF6lHxb_he4d_8EenDd4ITpyC-pkVXc50famxW33p4TXS7W6YYUFKfzcd7Yf2m6lPbTgwhQbi1DqeaTkIT1n4-_5PLKKIN1yfvIX2SgxRedZYhqibT61_S0WCJ25fVfbqWLjuIkYBDeIadbbJZ-BQgAQwR4EvZqhBCBTBOF7NVKDHrhX5RJk9_iJoCQpM14HMz_7HyGG5dqZeFd5KoZHSymNyN-yPQ7tWbGG_kTIsoB2pjgPPpYpCvbBICmUXACplUl9nJcoQivAjhPKO5da1sK4xXMTmMtvzrMUr47Hx1hN-43vH1bb73j-P_yXgaNVV8Udue6AHu2cNz1FSV_f65HUJJRTYRbZ9JDm8qQfbbqRH6p9bz9JL8xsLt5a7l",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=6572002316&itemId=18171928418&vendorItemId=85321268286&traceid=V0-153-a56466d05cb82c75&requestid=20261221180010872140584460&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/9zCKygkakFffogAS91Y026b5nM-mShw2VEUwCQjUyJOLORABNHNDMLS3r_t1G4-OFMwCTCBtuYpQxlN6oDbAOzHAD29g-2pG7CBnlEgDY4sVpKE9OaszlEppl269Ri-gdIXdc5e9qkbY530psXplHMYDE-f3qljIvOT4V5U_BT4HHF5oBqD6XnmXbJGOJV8ajg0dZwle7BaOKxrZDUIb6UlGgs74n603mkose6YFo2UdQLaL-UC9EEY2WpHVBwUM8t4mxVCP6bddHjo-nFpB-mQvukwllL2g986KbcvRyWSnTmD_mMRtvPgEEdbTDz3CpagOD4cWNJOf3B01qFkfKza5aAELfed7YtTHclNRCSl2GJhwTqWLWgGxp9xfPzYDF_JFdejwVPejMkQ_ORbApb9WuUZwVvTpe9oGw5S277gSdIwuItn47o20H5k92Yw-t9wQzyGg7fpuH_e3cmxjCXo6piEoZa_RkCM4iNem3eDHnfDQWGvQpoqLIIkFGPvtfMv4KeT0ebNw-nGVkhrKzCAl",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=6572002316&itemId=18171928418&vendorItemId=85321268286&traceid=V0-153-a56466d05cb82c75&requestid=20261221191837080274821646&token=31850C%7CMIXED&pt=0&slot=1",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_6881819868",
@@ -669,13 +670,13 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "로켓배송",
-      "image": "https://ads-partners.coupang.com/image1/V-D6UkMd6YeMqCW6V7hOPLNMAwavQwtyJncfMmIC8lWjgGx9KpoHqqx5YGEz896XajcQGfB7PKpV2nuKGGJdehNGjihVonI24NkEOjZE1KihgF07s7bTazppMBR-6PXvZiOPc6izPsi7Zl3ELigfzqiUMf-igHjqzoiVN1_IwXrS3esJZDXFXavkLj2n3gLEFDhjLzCJRwCc7cP8xxIVl7BQursvjdtd2OpxAlfXl_XZQftHRyqI9qAefQ7KF8cNGX01aYka-WmvEEcOfORa44YgGn4ufqj2Aumz80aCxRYAs_sWriK7PTzn44uEYWgRtIrhly9OjptVIsXXOu_9YvtBpyAk4P8m4Xz3-dXQZ2tdgPHASOXeKYtM89myFDhdzwPW7Lciej2U16P5Dn-eLO1QYE6K8DNXSz878Jlb-SQG1koI5oN2HBfrMMlW2-bEgprMij2mPBYgT_CoNLr8aeixUqjpXDHb-bWxoSjlM3qt4djNJ0OTHmBIx0nW9S-96QmK4CMaCEu19Rq_J7dH1pzb",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=6881819868&itemId=16494415924&vendorItemId=83682182308&traceid=V0-153-4ae82c54375ef19a&requestid=20261221180012683030748890&token=31850C%7CMIXED&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/Wj5-BeYiMcLf0bB4WjaTmtuZydI_44q4SAuXkYFujAJohlBnK-zbxLFmGgY_w66DtmAD-ElptSWJdFbnQe436XmFHwa6eDeQEYQbjyIGwytT186uOMHntBDzKnF-8ZEKPzPnIPFZLDhaezbqXjZgVBNwrnGQKglj2jB-DtapCYL7WHSZzhCi0V9OaTlu0Ad1RZANzQIQgBPg6tcGBKRcGKmQabsXQM_U9-11S8jS4Nbb84fR4qseya7HlmOyEx2ICT9Pt5UzcOTWeVQf5n-H-AFdZKh_boSnqvltPpG1eGilJycgJ0AqCCkIA5pbDAULvTDfbWdcUla3IDLzYCcyZTRtbC0cnT6XWwKJwb09ZjsvwMIP4jLuybaHJBup5GN839FzRK69z4RAjB4o1wbGk-GDAc0OPEeEhgZlfYeR20WgzTgN9ZijTQY5MtyTcSafe0jp8NQfq0bO33TkVeOlBfyUsI3o-1EQ286QwWW2iHL1WBVhkYr6tN2AxyM22CK4nmq0-b9D1h69EuSatY3-zzCv",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=6881819868&itemId=16494415924&vendorItemId=83682182308&traceid=V0-153-4ae82c54375ef19a&requestid=20261221191838891108268740&token=31850C%7CMIXED&pt=0&slot=2",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8728469564",
@@ -688,13 +689,13 @@
       "unitPrice": 1630,
       "unitVal": "1,630원",
       "badge": "개당 1,630원",
-      "image": "https://ads-partners.coupang.com/image1/kVzE4Rsh5_2NIfrckViMO2aGIhzZ8Tgjv-BSjNgqArbCdxh8YniBcnDrcBOZW5E2Cj5oPcVaTf25KF-7eSTNZjhVGBCnUAQrNrSGmTDtLoTd39i0gqTnd6TzV0_hcns-phv-EFG_I_FGX44ZsXQujs_KSYE_9_EeNnrbSVf-qHdRDFJXQIWwb4iiI7djwLkwdHdjy0VuqxuvYUQD4tvR8WaZmeuFHfTVLxK0JjoHnRmvwiNh44rjOiikbYYMp6KnBqR5NaBhvC61BzvE_9-V3nXaj0u3m-r4rGcsDhBtdTsbhVAXyror72RaMfsKWx7LCFO83SDVYt6QAlWOqgE1s3GX8THFs1r42v9BrYxFlo7NCl_G8Fz2XW9ukw87WJEuM-1TaR65Vy1TxZnfnl210Y35EQMMS_KLxUyUT8Hl07go2K4-CYu7qNB6aFXtKkr5ghrmYnYIasBjlKK5S8jMC1tRwS4BcyPbZV1u21OLNjSLnvpTiF4vT3u7a_BFHEkT9SS_Xh1FVinn30Gx1Zzd1j3rr0ovKsw=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8728469564&itemId=25359369753&vendorItemId=92923623390&traceid=V0-153-8c56aa97ca0d44cf&clickBeacon=ef9f9280-fd1c-11f1-8a4b-30af5c212ce3%7E3&requestid=20261221180014532256952466&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/36XSYz1HUQFrbDMt3xqVxkpnp6EKzqJGtMFBZTu-GvMZW5qvrUIoubl2BzKOJMuD2R2uq7UVD6VSp2tDs1Wouq4vbwmBGhGHZdV7sYza1yIgjtY1mzqzftBZAaVU1nUFgF0xJLNrVRlkcPHN6sAgzLNk1Q7oMMp9eCmPApzlCgedtOWBU6ONV7zWmlnXt4WNbjRG376X3gYBLJLjeNhcSEebuyU4v0UvBbgQeKhz9HAHQpPaFzUSrPAHHBeSdMs2r3KkjKN8dhEPROFYrcHGjEzpx1U2wBXQvX7xP0J8LReyTrKuv4QwhidSOWPlHqZRrKAI99z1UEoc5Tt0i55JifKXJCIi2z-G29sGD9yEqPUbO6iYPk6Pz4qxhx7qsgtNbYbx_9qZbzJAOUVPr8YLFGBEesqfTZe8GKiYHOLimncvG1Y-bHSf18zeU19OH96bSP97KSsLpbnS72jplfm709UTDRfCDoFgMMYDAMUun6Cy_dutIG4_5WnoIVv8ov3V2PxHi0TxXwyiLkX-Dy5wJRxL8dzV0IBm",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8728469564&itemId=25359369753&vendorItemId=92923623390&traceid=V0-153-8c56aa97ca0d44cf&clickBeacon=e4b2f000-fd27-11f1-82fd-fbe0a2bc3290%7E3&requestid=20261221191840687292212322&token=31850C%7CMIXED&pt=1&slot=1",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9783916686",
@@ -707,13 +708,13 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "무료배송",
-      "image": "https://ads-partners.coupang.com/image1/FlDZ8wT4AbxrSYXgFlre4kN7czHh0Bl6KBW4xIs_bIUTkewpQBmnFp0jjMkWM_Gydkib6VVsOT5OVJ8eJtDrJRPzj6ufHivvmOtFPJOJJEEu17Bya7n_4sBWf1uqDzLGWiiwB7kmrlpwHZobmwHPJADJ6-ADuAoYww_aroP2p7qdYEaaY04u4jEsZd6w-IaONq80QiRDF0G9xJ8oIzYBeqz8HZXeaMbqDDNvNMf8iFTQOAZl9-uYPnFMPp2gGAvUQ9QOO_tVMVcLm7J29cSthZBlEwA4NbS3TmRb0JjGDjOEoVXbXBr9-gey-ygiUa6Ct5h7fs_-8nrgBRoEyiJqraU-fPRnWt5Bd_aVGk2-X-Wh1C2F-63uvxGTqKWudatX7u6fIaQe5AIxmuM4Ww3C_zY_Kg_11aMXxRc_HbyZv1XtmZpoUQVPAWRos2jDlYfNY_vxR9l0OMK2vTLfrc7G6KClknixpbqlp2yFTAiHS_0DQZnpaYE2F0lsirbykdidk5jhoYL07XDPo_VoBAjCgGZBPOO2duNhl75X2GAceb5v-ro=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9783916686&itemId=29292130595&vendorItemId=90933622454&traceid=V0-153-984314f777b71ebe&requestid=20261221180016355256953204&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/rlLEOKz_MmqA_EOurmjkEAGirOh3o2flyVDUvd1gqGUCiSCo75HGomuxfI9rox90shLHKQkwAPz8_OqDXH2M1taj5sukBP8LkqNMlT6ncDfM9P8MoISetNpDXvGpTEumftKn5c6HYIwYnxorypahcrcL_OfMGvyEqQSOGJXQY1QymHZ4txvabS0pwNPU83Up011kSTgaVYBe5nxhrjBQNmXTNhaqZWa6P84N5C0x95hgW12nh0WtlzsxWk2bFmMlLd4HzZTAv_AKoUIBxhFnTVhai6P0Q-WFxCbVud9fq4UXSRsEHspU0Q2eg2mkt0LIZBrjBFJtqHl6t2o5v1V-rjFY2W_O5hNgjcMjUgz3nc4EZQqV7EtT64jg3qtn8iwHv3LuW5cYFBO5e2OAUyuBDt1Rzj3uqEUyiQ3Va77yPmRATESHClojFdCG7H8LKfbhQLQW36M6go94IV9D78rm7F5NlC2fdbl77ZRHe_8Dvqvdq6pDqyEq9l9kG7snmyR6mKh8xN_hDipUXbBBVEx_ORCP5k0wXZLQBKMH1H0hcwzAHg==",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9783916686&itemId=29292130595&vendorItemId=90933622454&traceid=V0-153-984314f777b71ebe&requestid=20261221191842509234210476&token=31850C%7CMIXED&pt=0&slot=1",
       "ship": "무료배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": true,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8180059688",
@@ -726,13 +727,13 @@
       "unitPrice": 1148,
       "unitVal": "1,148원",
       "badge": "개당 1,148원",
-      "image": "https://ads-partners.coupang.com/image1/vhH7WaWveuDwepTsvjiiHCtyinFMh1YsDV4U4YUGAGNGJ0l4W-Mj5Mg79XTWcX3qwKn5ca3u6K5WtYuT6jR7uZ-wq88bA2tERx4m5RQf_XJM0J8VfeuO0xAQ8NW7ZppEiAESDjGCIt0HAKczLfmziKZ7FwLvfnwhFeneS_AodWQli39TaQ3ywxT-1lMm6-XE5VF8sw1R4ka2uqRWTwZBMV6uF2H2dWX-TqMOhvrA7V8y8VMiNGOFblnro9ykGuyZpkLzOveHjZcj8EIYXU0Z4mPgdxRIahK7lWS0YXu8CArms1WighW-eSTTLHo3jeEkU33AOZd1URU2nj5_eFUq_QfsDd5gPFL0-2a1MB4Uq01XH8p9Gnmz75y-k9rdJWM0AO8FWS-jLsJzG2fVxqfFgTstSD0Fff4JszHWF1NBFGsWlnB_4wBBw2nMI0W7U45Tg_q0I8bcYr48j3W7Z1y1XjelP3XCEH9GMZxDAO-Pu9G17pYoT2pbEOZKrwQkGu88Xs60puPZgatjHO5zPQ==",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8180059688&itemId=23425941248&vendorItemId=87856122969&traceid=V0-153-3f66fbc6d8ff1f89&clickBeacon=f1c2e7b0-fd1c-11f1-8826-57836501447c%7E3&requestid=20261221180018138255795586&token=31850C%7CMIXED&pt=1&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/rydXMZb73Vu8Okoar84a8AfCqKDqN5fY-p5L0NQ_ZJ689S-Pmt1ype0bVBPiD5AR0Mt9t0HJ6YAONgkqXDTZSL0KMBI9XUyBvsLpbpNTzpe6dMvuVi-bLgLv3BfD_GGem6aSAkyxChO3eY4PuuDlPkGLweHC-JAsOrgL7WqIOa4S-vRmlr_bDLNve0DZ_bJ6pOOTGiEc9YnXiKz9dK5eECnkoGv0sn8sGqgQMy20y7k32s0FSl9MiKjKypBrTBjdC44f_-ReDW30l-B3rTU5Fztjm8zSvBOnSoJms18yD7GTt5ItteIicyo9kHS07EMJJzrFtMxJrVhen2oLLLKb7yuEcp5Qs-Wtq7z0qlrdKNmqvMwMS12zS62cEXqglOtZ3Y5yocLc7HkqlKRBXU0mMyBRxcL7x3nHCvwtuViWhYplXWxFNzKDkDxPp-UdR9qasah0lwL4fTXz1C32pCQBzISEdXAWDy7vDG6Hsi1LbitskE1v_LlxY8N3SieRTJnPQz9L-XuctqwOETzw",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8180059688&itemId=23425941248&vendorItemId=87856122969&traceid=V0-153-3f66fbc6d8ff1f89&clickBeacon=e6da15c0-fd27-11f1-922d-c0bdc90afdc8%7E3&requestid=20261221191844322164738395&token=31850C%7CMIXED&pt=1&slot=3",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8926822903",
@@ -745,13 +746,13 @@
       "unitPrice": 3500,
       "unitVal": "3,500원",
       "badge": "개당 3,500원",
-      "image": "https://ads-partners.coupang.com/image1/rLzvJ2iGh-9GkgyTrJD4TMt230PK1lCO5UeJysltudE4kS_2URlATXJyqu5xnv8fTRXx_kxWqjWOjF0TUCka_I5ubru44ZF4XEHCF6qoL9AwzF0WPcaB-7Cq-A8x1o6JV7gcA5aH8H1BvTUgU4K9bfjI-Hq0_8q0ZbnXn3CH49Okqe8wnnSSiXmb-09KlRggzCURKcDYMWWd5csZUsolaZM6aa7DkBY5Zm3K8YoRpCQu3ievFl7TwDLcTakSw0QjKZ2tUSZKN_igmxhdEXTWkjui8J2rbQZg0mlDQStXYcg0t73NYSnf5G5T8t-mNTZ6LEDeihFZ5inRVcOl4MR6SWq5sTGyMx1qjy0o46RtNUM29wgONnbYV4XNJ57cPENBFPKmqDdgp65iMDutEpYYDwYYZfKhOy5_8wWlqKluFOKHRVPzZoU4rSaaoGyrZwwZyj5yAQ_Ygd2AXCPjOhaNqHueA7Pln_0ey-XqCDiO4Hw9LbdSNdU0NXmPQFMyTDcIzVMAxc7FIdeJ7jcMEdWjHeUsspZ1cEZI",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8926822903&itemId=28678279314&vendorItemId=88386753611&traceid=V0-153-20ae4e851b5d3846&clickBeacon=ed6be9a0-fd1c-11f1-aa1b-3910a847cde0%7E3&requestid=20261221180010872140584460&token=31850C%7CMIXED&pt=1&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/vPbSZrTPEnbQg2zXvIgo4n5FO4Hcat42CSELo2N-iSANxCkiC0LtM8PCkLeG5A1G2QFJcIja6h5oniNR62MzoB5HhGLg6bTmJpKyLMAFzkUnD7pdBxo9UdcBa1hhIQcGE2bR5TNoakcgy9AUf6aEPyrQrB0MyXeAO6B5rfg20jG6otnFYdDnwATezL4Ex711un3SB97C_6StIniRzqMj7ALiYRj8vIy0uTy6j_bBabN_L-_48-J6Ba5PrmGXJI7-8LI2PcCl0vsWPwO8jv1AvAA2mX_K0AdgY_11bsX-LAtaefZXA4AOr7iY7s_iD3uJkooBeZ5Duy1ZpNb5O9cEW346Zjgz8Wo68vzQgN9DYd3yT4lP0U-xZzSDNLZJal6InNNMi4OHijA_nnC7EVDgT_gbvK1L8vUizC6z1n2jtaEJk-OIp7Gsjnl_tyNdsl6qJK177-MWUz_TZ9bgyQ7OBcP_V_VCN44lIzU3yLHSqE-YBpFSbiv6DTNgzMxxZ1PnpkqBJwLUGQanLZjVNH8DL45fXUfyvdc=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8926822903&itemId=28678279314&vendorItemId=88386753611&traceid=V0-153-20ae4e851b5d3846&clickBeacon=e289a760-fd27-11f1-8e07-d3bfc22da17a%7E3&requestid=20261221191837080274821646&token=31850C%7CMIXED&pt=1&slot=3",
       "ship": "무료배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": true,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9230875054",
@@ -764,13 +765,13 @@
       "unitPrice": 1958,
       "unitVal": "1,958원",
       "badge": "개당 1,958원",
-      "image": "https://ads-partners.coupang.com/image1/2gd5aBx6sCZILCSA2n1JjC8GZZtVV-YFMbo4zM1ZCLbo6pKM5ppu1LakjPkLw729GHlpXepGF9xsyH3siinsy3sQSPPVSKWEwUnlJC1ItyipObc3c0Ibo8OkpB8gEjsWbpqWzBo-IaUEkvzYtJaPU7YY2BVKT0KsNAjim2vYbrzl_1eFnl2QMGuHwNQYyk2_O0EYJQKGKUtuOLL8T0CdBWGRO0fJW-6cMwsT3WzMFCFw79imeNjlrOLGmffjXFlBoYrmPcGpg1J18i7HH8IMhIw-UuoGnueZE0hNXdC3pKInmMfwChBnXIg2HnmnO37pFzbf4mGlbQZpHuaR5U3ONqrqCW2se2i0HMb5OEYfQdbAYCvyAX07j7UFmcpDQ45V8a1W3EqwD5QMolQtnSC_lrcffCxcak_3bOAUIDzZm5zhpnVyObaytoSsBsJJGk7_NvHSOjuJ5W25CbAH_aEr1OKwP6Pekc6sFddl0QqrYvx-VUWs8Yye9U-dE2mJqBOgqWER-SHjpXvonE3WDcUSDQU_ntiI8i0S",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9230875054&itemId=27286468492&vendorItemId=94253512785&traceid=V0-153-8b71ded4f0b756c9&clickBeacon=ee81c670-fd1c-11f1-ae66-77a7ef104781%7E3&requestid=20261221180012683030748890&token=31850C%7CMIXED&pt=1&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/oydC3La2f2dKbjKwo3672JJg_2npML7dZX6dIyJxNPLiYjxjricLdRkSMimJ0rDHkODnp6dWF-4OmvAHfHrPWoqGLydYtOT7i0q3fsm9HLz2vGJ74QnMYzVxu_Xc4SEEEnYtWNYdF5b91vUKpjU9hPltsiJ3O7Z7-cSFU-Z2gw-JvMdXQlIVu-VRp81nR6SDx-isUQWMdcEo474nTAt44amZxNDO2wYSfSAjTMvVwusR3RaYwXd5XeCpC2OC_4TAlf7DBSfmDLZ9TJZWfursF0FEBe_8cdYhV4LJdtCn8BztKdbkgsssTTxIBFqPgg8btaReaUP10I7yVzqcj9CWQVWhFUDdfG5WzUv2P0kGGjpnMm1tkTNsqLtJvz_v5rVcKA5nlHQdMi7Gta9VWaLuM4kcMLxFrV9CWAnFGzUAm9Dl9eCZnRWTwOdfLrTsw-aynQWN3485TUN72TPAdTVriSw8J6v83vxzES84jEZ3mTC1Yd1n2qwFC9ux9xo3w1U9Ft6Bx2hDlYkq3HiS_tHcnRslSVo7UC-_CQ==",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9230875054&itemId=27286468492&vendorItemId=94253512785&traceid=V0-153-8b71ded4f0b756c9&clickBeacon=e39d6150-fd27-11f1-a0cd-dc977039a12f%7E3&requestid=20261221191838891108268740&token=31850C%7CMIXED&pt=1&slot=3",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_6731459543",
@@ -783,13 +784,13 @@
       "unitPrice": 581,
       "unitVal": "581원",
       "badge": "개당 581원",
-      "image": "https://ads-partners.coupang.com/image1/ps6eogFsndQFON3ipp6zbiQEomq41c8o7V0xCdXnWKUPUXBXLMjHzcWKf6wCWOWQjAGjLUqWx6DMc1r3NAWmKGqqbAf3XCjgrgoeoEvuopAi3Z4qzryt-TRvi9_tOOx7Z-z3CEFHdGhhBSf9fPg4ZyOx5cKK3mP6x3jupFpDoyobrHTJ-udLaWBUopZ60b7P3kxzNR2fCYNK2bZ3xIl4qYpHQhror7M5LRZkayuo5iZpzLZ2FTW4GLyfGWnnUkfEKx3fEtqqqVDxEjLKMLRNBy4e6Wyx7GES9oPeNvXu-XZhNO15CwH7xY3c3TCuXlLvXztkIQiYTSXqtyBLQMtfIPW4bpd3XF8BQAZ2r7xZoddTZznH8LQaov1aslgQgM_k0vsHpW3gVn6P0CyHjPAp_HCQSpxta8YtkoxLDmAvuRgs_Lfefukwl41sWM63WtLhHfephe7Rmh_txTmdFZ_83MNYx0vu_rSxJxNz1KRVQjNHPYnEcd805lmEM8cwjWQSoopYaC6m43TxlBhhXDFb04A=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=6731459543&itemId=20687153100&vendorItemId=85251359233&traceid=V0-153-7f6d4daabc873337&requestid=20261221180014532256952466&token=31850C%7CMIXED&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/Ejw3wbSdcdQxqoONEjq3BIsGWN2tPstAtVJ0pDlayK1NNqlVQMiUFSRR8ljzjo8-7jZNUNTa2tCsity_mqq_GL7juX21gJ2nC8LrUYm5GeYf0AopLhAv9WllDByJV5fmp9wgrAkiPK5R74DB4Mo1XzkPPOvJalph5iqa0C3K1Csxs5PXjt6-k9vNtdNyoOK3BAlUqy8cLebslcBFuBEZYDy8zL4R0UJfczhHPXYTXU8W2RkBNOtR6bgnyMzLnuRWEzWjKMNakC6mJ34Np6vfDyxZw7-ThnXBAejBqCSvDdpu5vImiR-gBK6dMSyXo0qYPQCcjwJXpm3uUOnhgFcNMRdOomYPBj9MYAckLLmLVA2J_8BvQ3NDHlNA3finqy8-CuLEEzfy60PaBYdV4O5S6HhfH5wcldvT2LXEjFWEIMTIPyM517XeOVY-SmScQdORBT9GsETgnDi_-NyPiJzEWIK1dDXbJLtt7zciH5qL63aGptHbk0iS6B91iziIMt7VhvfaJS37yKmidQu7bNYssyc=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=6731459543&itemId=20687153100&vendorItemId=85251359233&traceid=V0-153-7f6d4daabc873337&requestid=20261221191840687292212322&token=31850C%7CMIXED&pt=0&slot=2",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8231874611",
@@ -802,32 +803,32 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "로켓프레시",
-      "image": "https://ads-partners.coupang.com/image1/Lxp754zj9BE7iiuILz_KtNpRFHNuxoltsWd-6ItwxsAHU9Tf823ovljETKkjv96IZsAFB6dvkAtR8lZx3CoEDokQ8JKgjmsCRUuBhuaHYLE0GTdl9HsBA1_e-ufPABL619CtxES_rcYGSaCT8HHPEnScmEz3-3_9kCQpfn0t_G3dcuVxDsaBbhcmNOlOfyi71gmdmA-Q21a5P2jBIVWcwIFGPhXzYLKjQylbvFnZIv78CYepXm481gm6FIyOfAQDqIRZOLLAnwALRiIRSdHuTUuKahUNOfkToDlt_Gd823gRfdBBS0OTKumDQ7tW5ribU5I5sg0m1Tb06lkZ61YRxFFkWLpu2_Y40dE_73jGS51w5GJWI88kwUYd6KkJIRZDwUqsXwVbtLXXUbcxuvNGaCM4nuRpRThv1eDpaG2KV0TEJFC4agFk9T9VAVA10QWEXzMJVLIqB6U8zJ4rKXAi95oTMkzwAImbtpG5iDaDcR8G69cI1-rw8C-YJhSVlqVJ1ojB2P7DWqBkKVM=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8231874611&itemId=23693095451&vendorItemId=90718227680&traceid=V0-153-c5d0817de0a0d67e&requestid=20261221180016355256953204&token=31850C%7CMIXED&pt=0&slot=6",
+      "image": "https://ads-partners.coupang.com/image1/03f7Y9Lr_QmBUeuc01sE4gpLF6hNY7gfZHmTJsjcJjPWiuLfXMtg2-jSPWePha1JrHcgrI7_qOyfgnEISmwAJA_f_IZVgF7_eSNj8kKW2PuVsUUQmc7OgjGg0Bk5767HmOhJZVBsKy3oP04CPn3retFrCDW0fS03pMKoySTHShzP_I2P-99Yrl5bUCJdEuxEcQ_oRLMXY_BRDjhHbyPD4_6m7GqMyFRv3BkRjxntQ4vXDnQEqmwPogU9TN7GJWfrsqwAJN_XM-OPcTbcsTyLYF9D22zP-YvBGOZQGVTsaER54C3Lr_iFQ-mnFWtQOEm_8mZbdQROmv5q2DjlyoU4kbKBgE4mVI7T9redTNKLJkVL6dOPtmN3XJUe3hrbW9ELZLf5cZBkpZ31R2ZGK6rpU1o7RAfkrJDmStfPUXLo0UVxjsDmruE4PpfG6-R6NywtYxQgSsbfbyAIkaR_2xDURcz6qLJ-hWC1GREKZ8ihg9Ry9y6O9lmDhHxeKQuxxfvleo4qy0OJcZIpIGw=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8231874611&itemId=23693095451&vendorItemId=90718227680&traceid=V0-153-c5d0817de0a0d67e&requestid=20261221191842509234210476&token=31850C%7CMIXED&pt=0&slot=6",
       "ship": "로켓프레시",
       "shipClass": "fresh",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
-      "id": "cp_7923155383",
-      "productId": 7923155383,
-      "name": "[동원] 보성홍차 아이스티 제로 애플 500ml 12개 + 샤인머스캣 500ml 12개, 24개, 500ml",
+      "id": "cp_8908647034",
+      "productId": 8908647034,
+      "name": "웅진 티즐 제로티 5종 15입 세트 ( 자몽블랙티 피치우롱티 유자그린티 피치얼그레이 오디블랙티 ), 15개, 500ml",
       "category": "제로 간식",
-      "price": 16900,
+      "price": 18500,
       "unitKind": "count",
-      "unitLabel": "24개 기준 1개당",
-      "unitPrice": 704,
-      "unitVal": "704원",
-      "badge": "개당 704원",
-      "image": "https://ads-partners.coupang.com/image1/mXeOeiHQwRfyc_G6mSSmSUN9VBr0672A_gI9Ts8NmES-EyqifURVZ7Vs0koDevD8hyG0-JFBtlxOzoaqRjVnKgFYipNriXRDL613iWKsospvXMTMYysoKSADlqCWdKnlTMHWzJCNJxqrNhjV7AJ_Y4-mkMEMIGg78iVZIfNDaYy-Cco75MlEbXv0PJWndchjZLOcoWhRkrubXKTn63kV-pQa-44nwq6D5-egTGW9PVzVNik9jDpimPO8D1Tb7qkQf6QQ-zRuqoSwwOJ4y6UkWQH2zyFsxxFGRdAbj9ssgGN5ycwoULcC4vHOXK6A8P6SpspfdFSqO_AneO_EsjrXqrWiDuBKWi2twXj5vpbt5iAFPbQLd00NWmaI5tJMSPHOESJRZ4Pia0mKcyASMwe1UAyRIJ1BTfr7BRPwHK4IlwC7zXkW6Io4GrfoqcFeE3Vcgt0jjojtY7fR_QcBbhLNMZit5DKVo1rswwypHtPzTFxiNaRQ53ztr6MKfWENTXqlhpHCpR9q76aC9tB-g2_lmO4O8rgS3yF85A==",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7923155383&itemId=25075161942&vendorItemId=92336131372&traceid=V0-153-062496c1aabf31a6&clickBeacon=f1c2e7b0-fd1c-11f1-aa68-e37032b677e0%7E3&requestid=20261221180018138255795586&token=31850C%7CMIXED&pt=1&slot=2",
-      "ship": "무료배송",
-      "shipClass": "",
-      "isRocket": false,
-      "isFreeShipping": true,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "unitLabel": "15개 기준 1개당",
+      "unitPrice": 1233,
+      "unitVal": "1,233원",
+      "badge": "개당 1,233원",
+      "image": "https://ads-partners.coupang.com/image1/wN8b27qJfj73BIHYwC9oDKNZZ-AlNpYTi3n8r5TDQ5XiUUbI0kMvA1PZpoGHl9BgP0DnfyHiKrSlnwU0ZPvb2TG1MPCRqED_GlRxP76Js9jt4g6m35ENovGIKAR88pA6hnaHhbf3SOwbSsiXnsjTb_7kNdyln373a3RGyYc0QdvCmc1kk040i_1xIj8piD48KnjTYdzy4ZuseTVRawiUs_FNCfw3e-fsyTUygetpnxHP4l6iW571bHcfhZJ_BRMnAaSzHozNGgpnBM3O94hwIogQZwoqabD_UCJXFI9AExIanmzdkXfsL83wIdx1hqGaLewS3jC-dtxFBojrxb6VblmpMP8TO35Te7et7pAY-mfq84F2EIzfOVp40XXr0MZXrQfR2G2uU5j7vusGt6qPoy17J18wuZdmvc4vYFLsdkoPiC1UEbwiFzcaAVpMU_wHk6HmTffbMym0t3iG1RGutPebxiyBtijJBa9guWtYgzd-JLk64AfJq27AlBCafFJq5RUsmC9unFfnPCpvw6ivE7HS7Vs0A05l",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8908647034&itemId=26020501616&vendorItemId=92977119969&traceid=V0-153-fe8b5c9d86ee54e5&clickBeacon=e6da15c0-fd27-11f1-bced-30a48d7c84ec%7E3&requestid=20261221191844322164738395&token=31850C%7CMIXED&pt=1&slot=2",
+      "ship": "로켓배송",
+      "shipClass": "rocket",
+      "isRocket": true,
+      "isFreeShipping": false,
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_1757691703",
@@ -840,13 +841,13 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "로켓배송",
-      "image": "https://ads-partners.coupang.com/image1/QzIlGu3ISC3RZKAKQ3_bECnc0O4G5vhK0Ifyrom7cv3Aq2qku-efgMDon3F0wRqvSIaBkK6O1EGxT51Xz4GqxjqCop7bTtjJFLbaAuiqxLQyGRkKE7FoRzLNEl4Zc6tJ86AY-tbjX4KAgM13GbtSf8wygxszViM91lrD_q7-67zNcmsLoeGaERHoFWIlc6xit_DZ_7jqkpBrAGuRKkSOv1IBRRa3gx67WBdEPi48dzlcwEKDKeQNolR4sj4ThdfqolzGEMKXNOCvlOA_BLDuedlQ7f5xifReEcic3MuAWa4iCQgBlVRbK3EeX5JpmlgEQx8w7YwwBCNosfjIaO0vP4jIrW-yzOfcjEyvH-Zmtjn2Ns3668WdLYwZwePYrWsD8v1guaAv6D5Uut3mYK_1yn4_y3inym1PBDXavOahSxqZzA-2V7A2Zc6MI6fxDTmfHkwvcWfBLkwXgro356AtsIJjg5itpwk_G2YhVut4ByIYwEVEsKSdgQ9pefmj5aRdFb8h-ZGcZQ9n9OUsw9aq71s=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=1757691703&itemId=2993523275&vendorItemId=70981816684&traceid=V0-153-94bd568c2e198476&requestid=20261221180019940156583857&token=31850C%7CGM&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/spAYqDvVG02odjqfsuy9oEHUrkopmF9X3h1pNy-hzB1zZuAM5dmgVoHKZHItNp_A-GVM37APPfE3oS_dN2Uhb5eS17JJdM71R4WSHrF3GdC0vseyZr5RySeraQd6FO7WyssfAL3kHDhuExEcJsnzOZyDkBhnXtXplW92w8yw_y3BixPVq22VpVxLwX9SMAUva7AkbjDAvHUB07zlvzNcumHi6GE-6NaNjdwbILZOwulIB6JaOwYh-qkaRlaVXe-7b563I68_twPVELtA9KX-EdmThwU4UsUCytvR25vMm-dBA_ceCHUa6dvR5IISblFJvQnnI036Lf0D_cWyI2DR-35YVPhL2lUxdCmv2_EAchW6eO3eRlaCutm2pRFilYxTLcsXhTtV9Q4tC8zrvIpIbXeA5gUQoUKCPSkDKGHbz7pAD-hWNR3IfgzTG9kDcVoX9rABpr5Y14vFHOMqTmFCpHdZRFxr_7ODETDLzxbPv3CB7-8nSZ8qMv31Ub_QlZNdyjdUyPnjzkHnZ0psAhg6Kw==",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=1757691703&itemId=2993523275&vendorItemId=70981816684&traceid=V0-153-94bd568c2e198476&requestid=20261221191846111292214234&token=31850C%7CGM&pt=0&slot=1",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9334833111",
@@ -859,13 +860,13 @@
       "unitPrice": 2068,
       "unitVal": "2,068원",
       "badge": "개당 2,068원",
-      "image": "https://ads-partners.coupang.com/image1/zhY87PPtNWHTgFVtzs0HqKgZtd9l6SVQ_ws9F_2NOSzRjrIsViL6DuP7LeWSHfeopdFYbaURchrOZQ3k4EglQN47xSgW4skzzMrpGgWCwhL6jXNpQ9Al7QgrPvEZfKVjtsxk82BfiKPwNq0snWURCQKoby0AckzNG24TS4RKh8gF8Tg5kL8-w4pJLmjZuI2EpOWOlwhDg34T4jWg9uHil0uWvuE-ZZT_wfdHXsULDmSTUs8QJFwgVp2KgVk6vM-61MVslw2ya28oTJt0OlKid3-j6TY2iLj0amMJ5jO1aW4qp_48_86NsLKm09FCIyKbu_IMxdMItqhbbS4MeTaKXoGuKxg-k_zATJbTnRi3o4IF9-mu3U8lZPCB5CKpVz9KO1KR1xOCu6-MMcLRFxrLee6YNq_yUsVjfwABXbvnGFnnxa9xwIueOIJ809WfxilFWaxGQbebwSVXMCIjMPX84-hUy-JZZ-ezIiS7sNoodiX3HQd0jXPoAVknJ1n-p-FKSep3I1KFJNqEi-WNJfdYTOt4O_P3vPox",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9334833111&itemId=28977331356&vendorItemId=96469528396&traceid=V0-153-ada00bbca4d9e2bc&clickBeacon=f3e6d920-fd1c-11f1-9bfd-9f4401bd45f0%7E3&requestid=20261221180021750152966560&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/BttW6ZFtKXXi3_AwBuajzxk0dktLKZZW0-of0AZXZgBh1BDOATP983Tz4GOshFSjzpzH6MWvoyIWaI3c_kjDAzNXa_7XWfk6-Zzt0E0ux2GSpwuHptIaHPJUTt8AerLI4UTGkC77Ml3jkf07DLWhwzFAIWk6EULJDDg_p3wOsRfk0mjfmOi47Pzm1oV4GXmyz4vg2-ACTcxelGp5gOGfffRodJLWXjx1LT8Uvz9ZXQXB8vn9_b8eod7Oz0Q9cJPxQZl34bZhauYJ5P7ePCCW1Y41BmpDvBeMBNExCRWpWtTNcZwPAPanSDBOHBx2GCyyrRsORVCRzxs-RAv2quF0u4u3Q-SSS55r48wPAa8e5QV2taJCvB1MY3F_k0qfORj8O3dpoDVXdEGajVmC1rPrU9iIGB-s8GaRviyFdTyd3A2Ic2u7Z84ejbzqRhitVm3sTP59FHG4Ah9J9j-45fx9ibsTb00hC80KnJRRa96EzexpMMQhqFkEHfiguh3AQkO66WqXXHwtX27HIztmOS2RCOtXgB0HvWo5",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9334833111&itemId=28977331356&vendorItemId=96469528396&traceid=V0-153-ada00bbca4d9e2bc&clickBeacon=e9027400-fd27-11f1-ad1d-7406421e3028%7E3&requestid=20261221191847931185604060&token=31850C%7CMIXED&pt=1&slot=1",
       "ship": "무료배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": true,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8987756843",
@@ -878,32 +879,32 @@
       "unitPrice": 1867,
       "unitVal": "1,867원",
       "badge": "개당 1,867원",
-      "image": "https://ads-partners.coupang.com/image1/8ZQKDZ2d5cMRSxbB8Q_2sHfpz2moOJCWxCMRcythuNPLpzG1hCZxmoCzomeVNk4-dZOmCuqNEbWzD4ROjtKEKF2LVNIRNWqmu58hP-69T8yR7ntiYEIqwG_GTamuNjfbHsriqLxJBOAeaqgUj4ID6XxlXYhA9QDW9ek3qcOftJCvF2rWjcT6T1LEKpJ9TFefhWeAo7e0TFNbJOvVTAVo8Oawq4o_xMogvTmfWWQQ7GvNZh_Z3eV7V-6gVJqRyOgRMTAi_cbkpbUYxDw5k0bnffQyzidv7LdJ2N2L9WZzLbhd0De4skAjZb-t8hPZA1xX7T9gij3564u5eJ1Nlb0U67-BDBR7cWZ4BHbUoPcWT-X0mQgVkqnM-WAB4gN1TlTmnFiODZXMQmvIrnbLrD_QRjDI3XL_yMdGE62HWTxBraBUG7rbY5wY9mDtH79Oz3_lTdDcLkHmkzOwgUn_IPmCShvKY395t7m-40cg2kLtE45IkAv52f31MV7VgaG79tYeUcamRxbjbwmC2WGMRUgqN4Hqj6tdgsohjSFu_WEgcDfa9raVShwR2klx-z3u-DsbwzL1",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8987756843&itemId=26323330568&vendorItemId=93170700550&traceid=V0-153-90a74a229717afe3&clickBeacon=f4fa9310-fd1c-11f1-8bb0-ba62bf910ea4%7E3&requestid=20261221180023551204081331&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/gBDasN8pRF5pj6CRgIImAz-pudrF61n0FxrQ0bqNDTDW3lvKtz4uRGlzdsJB3IcGEYFCcL35AdvK7vskzvnqL-PYIJ6YiEWEnhzBqJRauAdCgoWgurMuYpNUEldLayndW35lHPhs6nBxP1-Ag0udT4LcGXoJzlrPkmSgEaDJsia3cwEgkqbLn00AsCp9CeAnQObhsS4Cnj6g3BOSesTzULKY7CPy89l9QCMAYlJOhvpSDSG2PNTNjkoOB5x2-BVm2BPpYdJnQHZ4otNGufkXcgC8TJ8H6WFQ4A0McX8gqdrTrr5j525chfVJeBOpuy5KHqKzv-uEp5VDtlAYJuD_PE9bxkPUakJ-Dp5r8eM_eWpoMydjvZDha93yostKDIMWe4WzTnb88ehv7ido_u22FOo6nwzj9PoHp3apLKb-V1sSTj-vXu89L_HLn3Dj_Zl_93OTQwe8sLgTisxxV7xdkT5oqpdWRW5g5PGmf4n0_lXkAb0iNkb3LXl3sh12DF6vUidq70Ws4ilUO-TrAfwd-6E4H9Y34ieHKbMhVoe6eJEwaGVcdIPMp3CFEVGRPDBKyNfp",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8987756843&itemId=26323330568&vendorItemId=93170700550&traceid=V0-153-90a74a229717afe3&clickBeacon=ea15dfd0-fd27-11f1-8aaa-caecc2e4dc69%7E3&requestid=20261221191849736146989286&token=31850C%7CMIXED&pt=1&slot=1",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8685993352",
       "productId": 8685993352,
-      "name": "허닭FIT 다이어트 저당 식단관리 도시락 5종 혼합 (무첨가/1g저당/21g단백질), 20개, 260g",
+      "name": "허닭FIT 다이어트 저당 식단관리 도시락 5종 혼합 (무첨가/1g저당/21g단백질), 15개, 260g",
       "category": "다이어트 음식",
-      "price": 89900,
+      "price": 69900,
       "unitKind": "count",
-      "unitLabel": "20개 기준 1개당",
-      "unitPrice": 4495,
-      "unitVal": "4,495원",
-      "badge": "개당 4,495원",
-      "image": "https://ads-partners.coupang.com/image1/0duPkTEn9XaBoiiR0QGuSV9eFjGIed4H-agDDFhtALwEpLV4dL6HGoqVo8rqGgDKpScGZVHYt5ECKtNb4etTaun0jx-qxkhq0zS_cw5MWskSGRFSrbJdmPGnjva9fquNw_5ITV_kCi47l4XX3jS9vDL2IoBAmUca84om6UxkL0jxZ22gmA-9Stc28z4bZEjCgMqieVISjgRsEPQ5lM53cBKS7dhNQo9wf9ZMCbKqm89rSR9mNe5e5cTvFeQE3spQgtOuz8zb9fIlv9-mC7ICNQj4WSd08-gfEwGdH5lTBpNy84wJb1d8U_ZJKtiDJCtClHLwb1OztvGpUVotglr0BGYJ2ekPWOkTmf2Sw0MqwjK3jygjscJPn4md8WwZd7R_cV5q31PMC3ywfxqhkQY1ixpvLFFM7qJL3nFZY4ynOlA7Ojv0ZFrf_FWlvnA_PzFOD_xhjtU67LbxFJeLKUTTE75qkor7YlJ6rrTGCbk0-ASysI7Nth1lTsgL94juy75m2AvaaPvVrK6ANLGp3m8KkvoMJ9_Lb5GV",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8685993352&itemId=25215512899&vendorItemId=92211974097&traceid=V0-153-7e622e9d26a6dbb3&clickBeacon=f60ced70-fd1c-11f1-9dfe-e8649d661c3a%7E3&requestid=20261221180025356283196210&token=31850C%7CMIXED&pt=1&slot=1",
+      "unitLabel": "15개 기준 1개당",
+      "unitPrice": 4660,
+      "unitVal": "4,660원",
+      "badge": "개당 4,660원",
+      "image": "https://ads-partners.coupang.com/image1/cSaAeE8S3ypIBZRucdBNMVbCFxlKvdCR19Ocd3J7wLwQnFKhLL34Tqvys4nGzbL0aTV-IZbXbfs2cJSUqSuTIuJbqt6aYLi6fFRWKN7xJMsT7craiak2VtjrfWWZT448BeRthU8IhkJ1RnhkZxXYCRSdSR8Yhi7cfNLeBi61bXdwaefe2uYKNAMrfZmRJ6vFP29lVqImGihS6lDErdvoBopttXwIBnCfdhAwEPGySata1g-Si8HmrQz7zHzsslG64lSQ1_PFlUm7rGIe5SX53rYZbAeTfOblDiXQT6X4-868iFvBCTLBkpeB4SMqf4xtbAG22NQAeBXrcJ0fb4EQupuioDq7_85GWSqbQPgEJ1dOhzxeM_cHA1pfnXxSuY6HCKkDCAnt9q1HwlWMmGc4oTkiuISL9X7YxLagvBBomI_r6WiKef53wvxrrVKe_0mU5_x4d6x6RoBJNT70LTmeOwc8fQXk76b7_xB6cKm7C0TTqf1urSMW8B34GxXy3XIjTAD6PdSitboIWoCthS0KJ5QcuKxkI8M=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8685993352&itemId=25215512910&vendorItemId=92211974126&traceid=V0-153-7e622e9d26a6dbb3&clickBeacon=eb2ad240-fd27-11f1-a5e2-82c4f49c1432%7E3&requestid=20261221191851549018784150&token=31850C%7CMIXED&pt=1&slot=1",
       "ship": "무료배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": true,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9312052470",
@@ -916,13 +917,13 @@
       "unitPrice": 1878,
       "unitVal": "1,878원",
       "badge": "개당 1,878원",
-      "image": "https://ads-partners.coupang.com/image1/oWPdwHWBdf1PtDdUoXmDKgOh9Jo5r6iTf-eeXn7X1IweRBy6HQbUjgQcjhBbV-m2JqMlqt5gBLd0R36xGZmWd4NFNHZueBARFjKUdqJRrlhgcOrdvJb6HpB61cG7euwNuKlkhC_9scpVm7zz3UrbyW9DaEK177_OIrEFIrQ1GI6otEbFcBLOv8ORJc5y1j-iERZJwm7BICHhYY31xV0o9zpmbMehOFKpb8166Nn1P5BCL3ogVMsxbnbzcm5VS20bJ_KLHTcDc23yS-JnJayceWsLgQRoiRbE6Dte1ABbf7zNxud8rN2Syt9SGpNxVAhdcj-uGqqfLpkqznYPtkHLNeBQK905G9wmxk09gZPXpR2AJ1ENm--pEAPzuKeLoGsFJQTFUy6jznizCdIwT3X0AzeTzZRKSpAGb1CF-DTGb_xIlI1kPxP0Fs1ceiLBddNSYSpeo8jXnid9u1xJyUgdXbwOZ3lG6PB9n1PmB8MLncL4tW95cuSu4uPMv8aseBE3pyudYjkIQt0ztNdOoG7GBi3006bfe88HrL1xtZ6ZUxvXv-50Y2xoDFuxg2g2S4FDe_NSRstQhy6nViEgY5jWGiMaO8s=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9312052470&itemId=27593792513&vendorItemId=94557242606&traceid=V0-153-2888b12481f45bf1&clickBeacon=f72e14e0-fd1c-11f1-ad81-78b8fae10eea%7E3&requestid=20261221180027226198300162&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/Ml0lZ12NbU9BYsW_MlyrfwkqaZkJOetGfiKIW9EPsVBoEgA9yiMUYoeTFHcG4--QKiU7VjUxiWQfj_-0SssRD_2_eI73NlEHZy_HTBUMhXiZiOcfpNaxHVJVdDehsrruzTyBaEmnJD53FwUnR4RJCkz_iz0Z_PcM2ZieFyfSpBHeYyQscCof5vCKm3yTUoKypRbpB4WAFUx52LmHK8Vk6dEcGwB4gN4mVguNRX5LCG2h9D1450TnL5mmwBejr_kOFI2BKFVGQHpvtQects91NWagAKPg31t4RRz1bCti0Q4QH7AkX30S1ff9Atry6jqBQudCLbkUKNifoG9QD0XBulJQaQD_s-N7m8ARTlqDSAZY5HFSzlrgfMCnnYzefa-4gLcO5R2m1V02tvDdwrUrAADXn48qotAX9FCPINc6jSy4w8EWvfvdpk_zH4DS8cMZhOuIhA8wCSpEObx8KyJkNr6JBETuYLymPZGpxiDhhe1EWPAgS28jAMTvC-G9G_PLTgtTsOmfqDEmAqgObonCx7Mzk4GU5poM9NXZpOep9e0FUPH540FS4e8mGaoy3jJd9u-iesBVjYmnk7jyOAMcQuA38pc=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9312052470&itemId=27593792513&vendorItemId=94557242606&traceid=V0-153-2888b12481f45bf1&clickBeacon=ec3a1f60-fd27-11f1-8666-0e0df785caa9%7E3&requestid=20261221191853361146791555&token=31850C%7CMIXED&pt=1&slot=1",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_2206560073",
@@ -935,32 +936,32 @@
       "unitPrice": 3590,
       "unitVal": "3,590원",
       "badge": "개당 3,590원",
-      "image": "https://ads-partners.coupang.com/image1/CmhBloVLsYHKT3zMCiotBURWKKudrIV64qBHfbOqqIQBHiTALcLhlT2c6JLCDTyi4WlFQWk0t8OzRSOqmT55IGhRL31kTWbv0Lp1VUlrBo2bWBI2l3kT42AniQH7sbjy9abInUKYtcs41MsS4p54OjNigGrQaZMgSbMujsVCnn1zjRb3ed4bsgv_POYTctmUB0t_5GhnrZwb5-7CEi9I1zDz1GmrE8iECRmP0Rtn7qwQZmqqVaeThDnTDtu9MNoJSlicPoil5Z-Do1dpb-hqKJBi9vbMne1YtPjVa480QF6BWVKg0WkUM1Tx7a8CeEkYm5g_RDFoyblPGtxa8etvQa87sxKYrcSz67MDFh_xs82Ms3XPX-aPYlxYRmVzpA7Jc8anoc52f8-by_7VgZamnMQcoWrItK_9VoqZxMFFPtYxceCUeATq-aUyVTgWJXKBf9yf9HkmZ4_QH6yyJAcuQV8RnFN652ADHscS3Uj-5wNW_9s3h_epdh5QJOPcf7BBu0BfPHy-M56s3uOFrjiD7Y43-x_VuQT7",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=2206560073&itemId=23766514937&vendorItemId=90790857650&traceid=V0-153-95be471208a532a8&clickBeacon=f84bb9e0-fd1c-11f1-b6a5-5865b2f512d5%7E3&requestid=20261221180029090194709768&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/TdNMV7w5kwC9Z4eSTZi8jTpgoU3DHbAxL6trOwWtFa6KMf8c96XKGR-n2cxws7XlmDnyFwHCnWGz3dqcKkHitaNgi6vHgItQt1CWWdFYCoPL4X3EziFsGrSxD-rLLZugDDzZ7_hdw77_VN5LZiyNi_Lkk0sRPpWKD3nOWM9WfCu2ahdYTRZsqF4JgBnkzZOPFUaD3aQ_-acAToMRQUhtnemnh6AfosqVvO0F4k48J7j_6K8MIvS_BVGkNAaslc9goEOeBic2QBjsmlOfvbdguQAatyEE2ta-08cpnIfoUmQLLWF5q_m26OTkQ2utMc4ZfJO1vBJYcIDkTcqr-urAeHWMS_msYUBosr1Bezdf4HWSXIsvCpXFGScZt21ZX_Qo3jNabMbRtPi0RYwADJxu7f1bZR4eLl6GRi0xS-tN6dDjqvTZ2sRTfvaNsKoehmknfA3jj_0OY2rzetLq3Z9EfFKNHXLH0mYvYPW-21Q01eRLWMm7LAxhMQj1MjaaQMw2AlJhk8h7tAtMozBiKqBaf7FE9ynv2xym",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=2206560073&itemId=23766514937&vendorItemId=90790857650&traceid=V0-153-95be471208a532a8&clickBeacon=ed507160-fd27-11f1-9a64-7b72e7accbbd%7E3&requestid=20261221191855141277709627&token=31850C%7CMIXED&pt=1&slot=1",
       "ship": "무료배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": true,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
-      "id": "cp_7355611826",
-      "productId": 7355611826,
-      "name": "[로켓프레시] 청정원 콩담백면 비빔국수 4인분, 760g, 1개",
+      "id": "cp_9522281721",
+      "productId": 9522281721,
+      "name": "킬로리 저당찜닭 매콤, 4개, 350g",
       "category": "다이어트 음식",
-      "price": 12960,
-      "unitKind": "weight",
-      "unitLabel": "100g 기준",
-      "unitPrice": 1705,
-      "unitVal": "1,705원",
-      "badge": "100g당 1,705원",
-      "image": "https://ads-partners.coupang.com/image1/c7wlh4wF46WwjoaLc9uzWWr-bS3HpjIKwyFOjFnLGNCujOvozgJAdsrkowAUzq7dV8z7vtN00LqJFEk8P_Hp453dIaXrrq_60fMBPVDbovwu1vfOcAzNgidNbW6NNFQb2PPFZtsVrxr_PFEhalkIWeUJweGIEMmSKSEjdt2MWszihEjDpH-vkeznDo0ajWFhNoBbOnwvtm3qO0_LekprwckKreqpE8oBvELPw6VUzjqrwz1aNbbBmMx38_jHY7Qvar9H953wNaFeHqDb9A1n_yp5kbtC6wZ3ivnKZZbY0-FIVswr9EwaqVs5eMc1D8MJgpon2AE4Azjz7gkDjKcqJI1F6Ioum7SyFgsx-mEg0Jtz_4yuwZU07g94VWeVhNBWxTgdiyBHpS_T7rDbDObXrE21LTvn5jr7pbT_ogo4KZDQA14wtBqHGmzRO-g1LgLVfjBXR3FKQaVvZtR-mvHG6Lrzkk3aanQowS9i_WFL1LOVAVmqnIC1R7V4M5ZJSomR1X8FAUbz3g==",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7355611826&itemId=18938852430&vendorItemId=86065385140&traceid=V0-153-6e2b4f53322a587e&clickBeacon=f9b534f0-fd1c-11f1-8378-232a966680c1%7E3&requestid=20261221180031446018781451&token=31850C%7CMIXED&pt=1&slot=3",
+      "price": 29480,
+      "unitKind": "count",
+      "unitLabel": "4개 기준 1개당",
+      "unitPrice": 7370,
+      "unitVal": "7,370원",
+      "badge": "개당 7,370원",
+      "image": "https://ads-partners.coupang.com/image1/3AdDSPs5s3-QcSZy3GWYNgF64AiZQTzvfZ6VvwG-pE17NiKsBSEnZagu2wjnam1Z5-oiQqSDQh5X6GyJPhLdtkuvoMiVvVHW7bspAsRixB40Thnc7uzzvDg2rz5eW7INDP1xTOR4hyy_n83mT3kWj6mvRbkRqp74ifeukBGxohnNbZrCdc45v-9vILZm8cFfQfNXXGj8EkR63WNnVYQdve5pSMEq_HEVg0imXY22GyJzG9l4JsCGUXEBUQ-ag5JwZV9BLTPhhqKj5kPAz_pCmcMDX3eoInH_Y_ZOA46ZorHWHWHlhSLCJ9g7wpLnjxaPyazrN3DcCmMVrHqvX9AWm3pRpdw089oxlJs6KMh8w0Cdv0-LLX4Hs6Qf23gsDc1FX8hPa5xYbbGtDZ-xb-aFO2eNMvGvHK-4DjSOh3g2m4EmY5OWvzdA7h7Fx_absyLysTOaYBsHiyjGlBQXFYZ8INl4k19HnS0Q-0Qu5soEM8zrFZfMeRh44_wCG-uEKidxMG-GmJCi1DLyE7GNFcCjCQGQ7TR1xemG",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9522281721&itemId=28387660073&vendorItemId=95342607962&traceid=V0-153-4484685444841c66&clickBeacon=ee667540-fd27-11f1-b4d8-16e2456034ea%7E3&requestid=20261221191856972133304242&token=31850C%7CMIXED&pt=1&slot=3",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8715555843",
@@ -973,32 +974,32 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "로켓배송",
-      "image": "https://ads-partners.coupang.com/image1/yqwDSVVvjcohrVq3yo_3RKuwV4LTh14R9BXF-xDIcVZego26NW6lMSOZlO0ZKl7YruXKYw7FwSrj87b0NnIwpPxfSthinwf0ExnB9yHdx-tLKoPFOSRo59mPt-SbCewXWAmkHYh4FE3BO0h17P11ExHciLdy4yTZP7J6gUWcYhIOiwcB_FvfQjXQMDxvFqQZqXn6U5aq2ggImywYRz1XPuz9D7GfhzrEWHSpwgeVvUWQH5GE6PzOtVEC_o79Ik_I6cNslvZqGliD_BnXefh8H2iIfL2Xyys5sbjQQmUOsE9Z1TZyk1MjMJ39wtLzcknVw89_Pe_gIUfrEdeU1EG50i1lr4Dhxa-aT_u5tSEjFCf0KR7SEHHqEQ_1WEqaeWc8VCRUCn5fC5C7hsCrpdXQLvAWCaz9SRFk8vdex1AVxKiccbjaXL0UE20vE_qgEU6m9MuTC_3NPC1aDZkwakNhPoSSKSQSj75TdBfbNTPTPs-GxfK6_VDmRShE43yzqMa_iCVgI-KHCdV6hE-oGJY=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8715555843&itemId=25313281511&vendorItemId=90113127013&traceid=V0-153-4055bbc5047a99b0&requestid=20261221180019940156583857&token=31850C%7CGM&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/9VbXi3Zi9PDVBMCj9fyG7E59CuSRGXoEoAEsn6Z90M9yUVh_lgRS-QqmJTK75r9H9o7meEK3kfcGLUDXa3X7WMPAWjB11wlCSlXFM5EOH9GHW5R2U3latJu3sSXWe5pI0LVdUCZtkqAjB8WkF0Nry4st5H9xtS9vClevhoR5pv30kN4LzerPBGzCHFLupqfZlakjuWVoPvIRwJxFaGyBzzHfN91eBJHiaKbM5GKFX0m7tZpxJRrM2QByG3xbgqRcq6z67EZik-cDV86AjNf8mV6r9PtdYnWkNn-4lWSe2xWy36ETN1VY8AsdHcTwbaAk-PdPIHOWdxeTUYE5fR1Fx3FNp5jwZJ4_rFbb8ddkxJtmyfJHImU5CSYGItqZHO5zDLFz_ZEm1HoNUbzPMPXDBP-M0MKJuVxdif0BwlA4M9nfG5Vp-FMcFxdNyPTdvlJmc_soAuTVCHconq_covdGHcijvy4umkALaukvxvFubtPTZfI2BGTkTEm3Te-xvVOI29OWbwmwHfEum9wZzei6",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8715555843&itemId=25313281511&vendorItemId=90113127013&traceid=V0-153-4055bbc5047a99b0&requestid=20261221191846111292214234&token=31850C%7CGM&pt=0&slot=2",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
-      "id": "cp_9649773175",
-      "productId": 9649773175,
-      "name": "[로켓프레시] 청정원 콩담백면 PLUS, 150g, 4개",
+      "id": "cp_2053614300",
+      "productId": 2053614300,
+      "name": "[풀무원] 지구식단 넓은두부면 100g 10개",
       "category": "다이어트 음식",
-      "price": 9120,
+      "price": 22900,
       "unitKind": "count",
-      "unitLabel": "4개 기준 1개당",
-      "unitPrice": 2280,
-      "unitVal": "2,280원",
-      "badge": "개당 2,280원",
-      "image": "https://ads-partners.coupang.com/image1/2O01Bd1eHjCWZ6c42BwJkMc5XCzyoiR5NawENNxs0uy6JJ6SkDxfgmpN6S-r4ikyAfTwxL_xPsYq69ZSGHBfwgwTPsSbKFO8zmd35TcdfVre5PseCobxYuVL4EJCVxtgSo6QuWdV2r9oai17sU78wnzMzgB9k3Ub0weEUG7yBptmp_bB8OdUjUjQ6azGgM33Rq1bXh4IJDux-bbwrABZWDZKmKhMET1SRznfDHMPFHwvSHEsDJXrgP3v4UNfOiOmC6fS1OE_ywEjx9JvSJScWyumS84xiuLXThI0LdQDs1cVna1ut-AD_JktZdoXLObBYuAwPbd5oG27m9Y2p2tiByvtGCERipOk9puTxzkMJQMUfIVhrYIYJ45rqbe2XuoJqrUgSfskNO9Xq_jT8Mj8HMEnuzOWiJfvbx_t2kgjgXob5ZXSzIGIZmQEuiGYrlPWm5oYV-K5a_hoyaElNV4snAsBCkLL4ujtxDT4VLbtn0GQC41jH3P38iJq6E7VoyqhVbSUOaiE",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9649773175&itemId=28872749446&vendorItemId=95806017690&traceid=V0-153-c752e3c5a80bdd56&clickBeacon=f3e6d920-fd1c-11f1-a879-295a178a74eb%7E3&requestid=20261221180021750152966560&token=31850C%7CMIXED&pt=1&slot=2",
-      "ship": "로켓배송",
-      "shipClass": "rocket",
-      "isRocket": true,
-      "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "unitLabel": "10개 기준 1개당",
+      "unitPrice": 2290,
+      "unitVal": "2,290원",
+      "badge": "개당 2,290원",
+      "image": "https://ads-partners.coupang.com/image1/WqJfXIND1I8jSZKcWtOhEqZ9Z_IHi6Lj8dpwiurFbunSAYAQ4luN1Mq3ztJd4KUiLHi7sH2ARBmgy3NaXkD6iUp-r2FBdUFSEhI0idnA0M8jQouI5_1TfzwqpZ6KOiS0PLEaMmvRFW1cMVqAArDReJMRmKRT8XV029wvyizId434mxyhEkfPvrDNdParUdiF0E7QOQ49-2YTmysdfA_Np1Q3WpEmyANOEExR8G8bgT9EB5iGxnYNLjuRcWgJ3We-241KXDxlIJycXd9p8sxnpXH416uaWgcR3SBxsYCxk74dp8gKIhKCH49L7i55NXSbQPCgGGbr2oTcRRu70_Izp-pzsULoRJBpdu8Pbi8R6foOrGGHpMM3-3_5eoTVYIkNwFh2CvEgHtCilldM5AvUEd_Pc62m-uZ3lDCadgO1fqKzC9krO41So-vTEB-Tsrcy_jLWWlNVpLRc9RaT5mYRRt6PelMhFRR1VA8ir4RgH4Fd3VZWBMIQisAAdin-IzwwBeTM3E1UzzJnBL1I6t_MmgGpHypI7gL65k-KhDJpZ7KVfpI=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=2053614300&itemId=23622041297&vendorItemId=91294469208&traceid=V0-153-14add74a0081963c&requestid=20261221191847931185604060&token=31850C%7CMIXED&pt=0&slot=5",
+      "ship": "무료배송",
+      "shipClass": "",
+      "isRocket": false,
+      "isFreeShipping": true,
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_7170869707",
@@ -1011,13 +1012,13 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "로켓배송",
-      "image": "https://ads-partners.coupang.com/image1/4yMLU3ljXfYoETgt4yVSuyLAzOWz0M8mBdNyQLnFHhu1LSrBGKSLAviCGl3gst6b2HXNDJoALha_ckI6Be3RBwv7jKi4RwQ8TDLER1sxSjsGDLRkqk-VHumu9NwKZ901NgQWl5kJxKXFAhCHTluuAhlmcDCQDka3kd3UemtGyi2Xc-x5NCk3GGouFRjp5sDvuVd9-ZQ7uV5-uy9LbMVBKWJcPLpKotqwZSu-uUWJEdW3g2SRGpz4CjqIh-WNIcYC1TQshB8itAfKGudErXwjtX_qMnGo52nhuTJ-cOLzi0RnhzWE1kxCoDeaRSJxrS4YkQmBcP9EbojBS2bcwiLPH8CoHSPWdidY3MluJuia8XVOkou9d9PBQJEFvS3G7UK95V0YcGHaWfWANSpN4kstLHrEvNb4rXLJq-7_WB9ZjztCBKIO-lSxyYn44lbwHlkoFSatfIsq-DyJezQRri2O_CarVFLBwOdxBPI0EkPSFn2310cLJ4UPPE4rXRjSiZdD2XKI7XiAkRUcswCBjzJVwyzI",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7170869707&itemId=24060191284&vendorItemId=85219038329&traceid=V0-153-830c304daa2ff77c&requestid=20261221180033498082843606&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/0lD16e3mK1Cwqti-0osIHN0vHiRiUCZqG40z7Jhgt3PNVQpaUUYryh0GVvyFFHl5HOw8SGUSXNpG1GSGBS6HGQfs99V2YbcAg9obHWeqve2SQxa54dN60Sq93YkZXdrDTXmsJpftDa9YVOS5NvXWLnOJU9Fz3W5A5t292uPOXNbrq1Rl-W8vXpmd-UWKGXZVN7jaArf6KJCUsbRYLrcHyqyBuoMACNIqA2OIcA_JpO4HFTcGbLincKKoMR29OGnI5BB0THQi9W-Xj6dW85tbTIA7MYgErWHIrGm3l3anOOOljHHpKBSLoUDWXyqmjz1cyDn1k7lCo3F-utVlVGg1vogvpGtcOapxKitI2rVCxvTdm_OVaNP9I-1282vJjcagp-7AZ-E2soFtzDPaW4boOy2FLS4aEqjNDx1SBqGMKImlb5SvWkNjDvxPkzxJRzmWtlMwa-10wFNGfEAMOttAP-OCazYojqK6enBGzoq1KXjF9IvchjIWXd_1UCbw7NZcXeDbvqvHcHvjz_XwNVttkIpX",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7170869707&itemId=24060191284&vendorItemId=85219038329&traceid=V0-153-830c304daa2ff77c&requestid=20261221191858782247816137&token=31850C%7CMIXED&pt=0&slot=1",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_7674534196",
@@ -1030,13 +1031,13 @@
       "unitPrice": 5445,
       "unitVal": "5,445원",
       "badge": "개당 5,445원",
-      "image": "https://ads-partners.coupang.com/image1/Mfiy5hRekcVPD9IrMQXOP82XP8hRN8N1opql24Ys_Zf_eYYnWrIfiCISC26TF2GQif3CObjIqhvrhkAsII2pvE_YWa1e5W_zR1utZNNGjzSZz7hNs7MVLHmRFi9wcv_VXpBvsXC0ProcCZzwOuENdqncdsg67xpV_ss0hUznJIEYgu0q0jegEjO_117tfvDMAUHzjxLXi2qCGxzBxK-jSjOcp_X-fW6AqCzA58KC6pL9WK6tGNltAyiyBDoPgKlWTpV-qotXwmVzng9-OZT5Kxsg7J4IqEUaAcE-s15rHLXiI4wN8ixyoZwQlgo2jUzt0uY-937me9ToQM8tizYALsmlXfNSl8PBJl83jmf5WCAKeFCvkBJhMLAsitqV4AKRBve4kWzOvuiazHcdbSgdyuIu0zq-6A2Fk0PKJvEwlClOD8NdHx9YexlvHzHhafcojf1KNuNyt3ogoL8Sw-ieAvRpmxKmAQXVAY1O8kvg6rrGp9Bd4gSW6TqoiWm_m7LZeEfh64FJoEVZSCyeEYdA91xsN8nTe1I=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7674534196&itemId=26205853343&vendorItemId=95233911836&traceid=V0-153-1a83ec748f102a13&clickBeacon=fc000f50-fd1c-11f1-b377-ce9a2b6c507f%7E3&requestid=20261221180035299030746403&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/a0rCHj6w-Bz7tm99a8RQV5YnXm-EoDZQBS6pX9mnrfeI5mq6wB_DT5A8ne0_sJYnz3AP3Pv3AIDpTbHyu9JQb7brbyXnzMiNFgLFTkeJo4yy0pc8FKySdwrz6tuixS5WXajLvM6HMvFrwyZ8HCY7UqWmtyuOnJo22GoRgCY2OW19pt6jS8GZtgJouG2S0GCSEi-HNnOsyNa3lNPa4PX-llnllzypC8hYFqmIOO8n1QRschJ-aTho1Ck9tQHDjzWD5W8hN1RMAYEypT5_QdCs8cl0Z-iNOD16V4KrAUn2HWMTNxKUEnjCMIHI27do2WQ7g7W2XMLGoNa2jmwiqxiGNqTuU5ImK0g7OpC7nD-N0ZOLAnG_a65Map6JtdebZ4Wsb8e8yU4m_aKuVEKFB0kX115bi9--P5MXf8C1_6jFWp5z45e2zH4zKPxUEgFetAw3NPCDxWMI_KLz0bu1Pbaqq-rsiJybTQAivPP0SpV4U29gOvIccFVeN7a7Ac6ADT6e2jdlWo8onvcaJILHPfivxJncbCVzDPXp",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7674534196&itemId=26205853343&vendorItemId=95233911836&traceid=V0-153-1a83ec748f102a13&clickBeacon=f08e1030-fd27-11f1-b80d-56b59e8e7284%7E3&requestid=20261221191900590010863813&token=31850C%7CMIXED&pt=1&slot=3",
       "ship": "일반배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8943313555",
@@ -1049,13 +1050,13 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "로켓프레시",
-      "image": "https://ads-partners.coupang.com/image1/W4mIBejJszD0adtGW8l1RYmZpqBveANG4HIAgQeI6d4FoqangHEiYvlX_aDvLgRfATKFGu7ln2e3ngNDSK36OhbhMNDlEnaTkP18MW3Z9rZcSYvGNfbquYx19yMatM8I9gZ9F2Mwv6JRnfigXGXRnN9LhGI3FoNMWD2z4NF_laKNJouDKwVo5c9tATpgQ-YqB4bOnDomouqU27XlmAr1sIhnU9yEP_vEt7cqsqBMa2sgoN_VyMtE3V1EppsE2HSWbMlquT0saMwMp5R8WJigEcMLfxX5Eluu2bJCAEwUcZL72n_5z6JBXgK-0oOSYPAU_ubGCcnAV2mSq2LWi_Dh6XkSKQDUpkvGLoEaZCKimXr9joPJhP-wnS47zAEQ81J9JMi2M8jv-YeakOpd0oHrlPxuq5k5rKlz43gUmA0tbERKz27k_aCRRTPrPxmxkZjfB8PSt_Ep-VfpEAFcJM5jI-2rnJ-NzGZwUh1OAxBxYnTNlTb-Z06bsToDHQFaugJD8dzLKu_qmZ9RQNhDP7r6knTj",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8943313555&itemId=26157089336&vendorItemId=93136982216&traceid=V0-153-3336dcacfea0b29e&requestid=20261221180037147277701920&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/GLq5jWJOXiyZ4k2QGANCq87ZUg5DKUl0-DiuQqKEX0Hb7QEq1nNiRxTl0YHot9h7r_VbqaXi5n_rP1vQCcnVLyHrLtvZpTMcj6YgyTtujAeHKPDV-KGCal7U845qrvC66cZtfKnrg3y0rxk1QNyl2PuBrGksOhPDQBrbIjJoXwb2jCrHqbZI1_9f_7beFd3muA6YacHIhv-n1CjPf8C3i24d8PiE9q8OT0OxXud_F5THWNK-U_FeQYfrVK77lBvDVM22woKBHoun9br9TYx4qA8ZJaMgJSFfMQ7418kHtgi4WSYNvSe0xr55tROY8GbZbfmr6_OojOai1fQ1elDyv8cOKME78ngcyy7r2hV-qCuCsR5EN7CpyZ9fojrfw1TaDAiVhR2NZ2dR26Bu84Zy5yO9DBVkPKgaeKeEyYmmPu4AVtVfC3gGaVVJkbZxQJhuv1bcLDdvssf6909BpAYQgVYtInmM7j6J47EAtaiZ3wPmz1l8aZfTb3kyGOfxfWHrAqDi0AP7fjmQjhseYraBjmPEP7U=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8943313555&itemId=26157089336&vendorItemId=93136982216&traceid=V0-153-3336dcacfea0b29e&requestid=20261221191902396277111138&token=31850C%7CMIXED&pt=0&slot=1",
       "ship": "로켓프레시",
       "shipClass": "fresh",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_8595683135",
@@ -1068,13 +1069,13 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "로켓배송",
-      "image": "https://ads-partners.coupang.com/image1/VQm0pPGDlzQlrXTXVZr_YdUVv2BBojLsduk7BrBbH6bbX2ZKvojpvhyg9OB088mVt19yjARXPOaICbP-3B_BGjOcFoLgw69IXxaDcQ4hHezshNalHn07oFEs4_FoiGKmcV060k4aCq-m2xrinRENwKKPN3ntwBHnE7OwO5bqWfi4jMaHRiAnut7d3lfBNlSJVuqXoKC8zGEgCSLPJ8W3uDsf_BhfQC-tZZSGKHKxvFbI6dnj0oW6-Ox4-TcSzVw7oVWO8D_qkkuFXLqI9WbN1FvgeKNofYBEB4jmey4HUL7I6u2YOYB87pOlr-peROsk1AkspplcLrXgjWTFSEjrnCZmtty1DBIxP1_V6fhYVTQJ0f8-glr3dRIUvlP85C18OTyu8bG8exqcCRjT6zEs_CkGnevNpRW3b5P2hbAZWk7YoxDhd2kjOUbUSEXBbZVi_3wxXfRpA34VSG-V8UAjHfyX5kt5IoUfZek4KV_1AKgz6p0ZAQYrTdiNmLeMcdkmYojGKGwxU01OzTR9E468Gt3Sdw==",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8595683135&itemId=24923540415&vendorItemId=91929801494&traceid=V0-153-dc6e5d67dc8b5395&requestid=20261221180038939280467612&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/HyIZlJVEsZplHlHsH1OAVPepiLrayAf005IT7WLg2XH8dCVI4dNKTvW1tWG0-8lhwxeNnteZ_XcHrvOaFFDikvNwB2eGWpQqSEjemSmLZVimEyTAk8rBhr0KoZQqB-B0PwW6wDboGpah2f6R031g93E4Do7-eM_LhIa76dRoQMV4kQThOFTdPPsgI5PU0xkYSmYRKzhuLX2t2e66BxmVxGdjzFBObF3CknhZs29F_Y9_1wLFgP2XYTmTn1FI9VHhhBOdZqiUlMWO9R9SRWkJ0U4k8XZIw8qDmR2xNTtwoa0_bFV16VfFpTTemV5b_hmymcq5o4AZTcQ9_7ZSyqDPSsq2coY_9s0EDQNYKYDqInElsBZnU62GvA-jr2QB8FLXerEpbGB_v2bEBOPjMszjgey9wXpJ5C4JVm8v55LRnkLH3dF1jJ3RiCdfv1HdSTDvefKCUoeclDT_yQjlV47dk3nFL0AzASByGJlRXeGDWxrC5I6XcLZUvIi97njDi7G5A01FyWUM2x1_1ipcQXQ9XQxk",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8595683135&itemId=24923540415&vendorItemId=91929801494&traceid=V0-153-dc6e5d67dc8b5395&requestid=20261221191904190140583225&token=31850C%7CMIXED&pt=0&slot=1",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9101913610",
@@ -1087,13 +1088,13 @@
       "unitPrice": 7300,
       "unitVal": "7,300원",
       "badge": "개당 7,300원",
-      "image": "https://ads-partners.coupang.com/image1/jQqEt7vMiKrFdplxjWFTk-giglsam86zwRRw_Q0pfdtUlxz-W_7qq1en03U0mroqcDfHckSoxAb7-5DWc_L0ymTB1fCmVIQzb6KROrKa4aOe2ST4S57sHV8yTfnC2eQpnUFTaAVRkAbkdznio7pdms-BsCC5gudlkM6jYcaB2gjSexeU3MXeLBqqCX4vb3UGcmuVxDOxbxxaYf_5qGBK7IYRtPeZfbIVf75hJLqQUX5sjVAtB3zjYqgPAaz_Ii9FdsnHbT2I5T94S4yB8eM1ZpTGancbSYaUwFr_8YVEKahCHkFFYEON-kOPcQfRt2yW7Y7hKcHHSxsEo0jzxYmX3oMeyras9b3NN8Fqh47xz1ymZnwGOK8Atrf7PIdfwCjOt6vhHjiPMrsFGRJ4mtPKmaz-nPcSMErYiLxBwyQjMfu_iE6M64r-w2nqvr2Z8x7UNyN17KtnZGdfPkfGU9FDj7Y1ZFicl8H0vHSHqMd-erfx_2yTSpknUUKBcmuKWlh7dhgBYn8yng==",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9101913610&itemId=29019359909&vendorItemId=93736051924&traceid=V0-153-dae1f7103062a954&clickBeacon=fae884d0-fd1c-11f1-af8d-bc5de6a7cd7a%7E3&requestid=20261221180033498082843606&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/Jazj41Wt0p8wP-oYJVbn_GdLcRMAF8NvfQHo1GEZPR8FVjGKJPGt_HljKWg687Asl64TA1o3ZRghVX3WiPGIQ6Z2_3UURXYy1xXCuKId5Nda6RBE1xtOP5p95YAWFI1fU8UMXR3_AP4f21xabFBILbGeWr6RjJMtB4gsbIc9r5A63CEOz43PXehFJW8HuPxfyTw9-JcgWL0Zbe09u4CAaMjo1qhtGmNOXKvvnNR_wc0Fyh2EN4O7s1U1yrBdy2XUy90S5W5vfLpwAFg72tZDzrckJ4k1K8mQLB5q58nikBwdPWXMZEeUBskXL1F4vKIAR_RJvBYBsqth1mF4_BYNOfH_Oom1kD3TNddXQZ3f1UXXlw-lJdx_-LexpMbyYpQNUGhYFx48nd2NixxcMNIV2EpACoAf4bQkejivpwXtkj-rUKpYgc_Fo78VbMcmeVqDNNIxdpWjGYMdZ_3jXOmq4cR_DKI3XgMq6A9PRKOYUyn8FvQwZL8TEU-Z2n2TPFSqG5k_ciiJUg==",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9101913610&itemId=29019359909&vendorItemId=93736051924&traceid=V0-153-dae1f7103062a954&clickBeacon=ef79e110-fd27-11f1-bf26-562b2edd4ae6%7E3&requestid=20261221191858782247816137&token=31850C%7CMIXED&pt=1&slot=2",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_7313487398",
@@ -1106,13 +1107,13 @@
       "unitPrice": 2460,
       "unitVal": "2,460원",
       "badge": "100g당 2,460원",
-      "image": "https://ads-partners.coupang.com/image1/FjJMJCXcUj0PvlVgFkLwy8VZRC9AXeO6mJKsCF_3lk3R1vd9laOZs78u_NWcmjjH9hsd1uYtxYxSkPWdp5RsOepT9yC1F1zA_gSKMm9Jtg4ionIbglCkaNokdxvcE7I81y81uuGWUkRhDBHFZ3iq2w0IpgKD2uBNznHPsL5dmL-92-7ZFToT2YL6QglTMQo2LfCYOTDKdb-vuyNK2JYbV-euWA9vphbV2rwU6g-m6RwA4GV_rs45peoWxxq5VVFBtEpAR2hIl-yUDam7W0gQh0FfNng3mC852Y0uap6rAYZpleBTixYzn0Y6zHNEYTH5WAM3JsOaOG_guWXv53YdZNWkq1yfPHu0NoSpBGqY2ttjFNZfMKGTVo8sFrtZRVCLt8ACMS_zrRuIs71ETJyCeam7HPwPGn00fB7eRr46Rw71VEqClq1cTMR0Xt6Rt6l1cWy37tUGY0cNvBgQbhipfvh1pqiCMohXkJUqhBIIIfbrjIDe5tpNBwUGjtQ00UugdIZQQgue",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7313487398&itemId=18741110424&vendorItemId=85873385264&traceid=V0-153-01e5f2f5037960c7&clickBeacon=fc000f50-fd1c-11f1-b1ea-9f6937635120%7E3&requestid=20261221180035299030746403&token=31850C%7CMIXED&pt=1&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/FjznyLQpSzWF8TiKFo-eCPW2YCMo564bmqvHvGFqTUYP99qNPe-DmKBOJWThdjFvuSSTRcr9APw_4OtTE1Hz_doIEYNM50lojusHxi8TF01GzPw2EQe-yl4CGf4nCEPPg5ujX3hOoWN_Wf1V6D65abWVwPL7TQ3D1B3ml4zPImdRH1t-ono2t8cias_ZRmrzGrUyx1pklEonpATzrL-z5nozAYjZr_K9S3JSTXBvGUkQcqtWqtMmR_RND0Fj1YtifCOT6Ix6cNe9BhSjvZKU0Ao0CfN9RmSAJCRZUGLN-JY0nnvXgyV7SFiQfy7tf7iKnod9E69ksr9guxc6tAzh_ev464l3Fq0ifqfFEQJkqxS8Vtp2PJ7WVJrmviYaxg35SKzS8ewtrReyvIRem1nx5ivn3IPemSZTsliamlQoc4D8QNmUuW2A9ZIzweF0U4G8CaPLpabCDlqZUPUmQuk4mahyfmB351LWO7yBeDubwD4blgMfL0HaviZNf89DoqlqkB_o3yUeJ_0=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7313487398&itemId=18741110424&vendorItemId=85873385264&traceid=V0-153-01e5f2f5037960c7&clickBeacon=f08e1030-fd27-11f1-b69b-c5e39e12a53f%7E3&requestid=20261221191900590010863813&token=31850C%7CMIXED&pt=1&slot=2",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_9165841848",
@@ -1125,13 +1126,13 @@
       "unitPrice": 5967,
       "unitVal": "5,967원",
       "badge": "개당 5,967원",
-      "image": "https://ads-partners.coupang.com/image1/99Ct-4qBcxhpmMQ8983NtGrflEGgDTA4gCXksvf3YYCdObfWSBTVHjANlD49z7uUWXgMY8pxOWfa41PGP0MwgYN_MiOAnkoG2OTcGd8Lgx68mMTcKqdEGeVcGh0PuhoZnrJvjSOGYuR_Nq3Zp46bDQkWIrjqYnxyGhaWGUAVIVSAstw_pQY6LqA_D-p_wYV5V4YDrdFW3g86sX1Rr4M1jgcT-1uDfDxKhJmsK8MFTsek_EbiBUroN_GPgcDHsNSPNaeVnulhKCldsMs0mRbqgQ34O5K2IrtztJhCJgDDL1eGtwagFNugZSB1KgvM_zdEUf8g3VNdb-WVY7JJ8RIVqEIuq6xSfVNP7EOgNaZoaZ9wuVdUQ61lSlgihbe1j7JZDSbDwlKWWackcahgJ1DaQJERVCKYW0xzrBG9JafbqxJ305-cI7EH3LJBZKaR2aS_k9wLolYIe0G7aLyGWzCAsmor_RNdqgCqcmetXTIIQbWfLLQY2P9hj_cVBQSqWsDBdyZIPa00fUdLGThsD3x2eQTv5TwV",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9165841848&itemId=27005426160&vendorItemId=93974109899&traceid=V0-153-ea13e299a0a55d79&clickBeacon=fe2efd40-fd1c-11f1-adc4-95f2a5102096%7E3&requestid=20261221180038939280467612&token=31850C%7CMIXED&pt=1&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/G6uASsKmMFSuKwE1Gxku2U4ibUIMrdUZSQXlMUICPBvamA-X__6zlvZJIPR4uCQGLl3RIfWrzc_BtE5Nf56rrX5v6zuHMB_CWu0zRMmAjcbYJq6dhhiSOPX7IRaKpG4BPgF093F0_YvLkUbpkLkqj6ZV6xBayR_OXepxzE5E6Si-8X934AAPWBxJV5YgJNYoeEuWRlXLaTBmtI19uOt2hCmz9Jmbg4s3Ix8_8XSDc43UoJfLuPqsPY3X7S2xH36DZaUBDV-r3q8pm6fH3q83gewju8PgtiDsmvWFBbstdTj_3T6tbZDyWZ3hWoSzF91zsD1vrYEyna_C9-7mrlC83KO3uWIU4rgWKtIvOSO9Abh8xFV3VH8A8Czlm-MF01XFsN-EW9IFXwKrv6zAE7EXYOMFWrIIBuUKYdPvOO6Jz2pt-TYkdyMZ3oPe69B98RgP3fUOU1cFq24Ncj3NM_kfN2gqp51rpATYEqqB3IUjkhHDf5w9b-vSCjfig--C1Q65v41kBq3mj1LxRGOC4pGmDjG7bW6m",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9165841848&itemId=27005426160&vendorItemId=93974109899&traceid=V0-153-ea13e299a0a55d79&clickBeacon=f2b24fc0-fd27-11f1-931c-f2d37115680f%7E3&requestid=20261221191904190140583225&token=31850C%7CMIXED&pt=1&slot=3",
       "ship": "무료배송",
       "shipClass": "",
       "isRocket": false,
       "isFreeShipping": true,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     },
     {
       "id": "cp_7327391783",
@@ -1144,13 +1145,165 @@
       "unitPrice": null,
       "unitVal": "쿠팡에서 확인",
       "badge": "로켓배송",
-      "image": "https://ads-partners.coupang.com/image1/AWxYa5Xb6INigq8pAWvSCnUEG2e2g3flPee6Jc-pOwRu53BAGVlYtbGRSBBoJTTOAsmo45O1B4cMKl6CaLDhxfC5SJy31j6H8aMgY6GiTAizRVYrSHZdrikn5LA0REm8SUe4TWxQqtgt4fZa4G21SbQRDl_o-UKIL-lPtpWLs-VNTS3e1ycf9ASqvx2Kj0cUdFYUb3UAUDvJFDLZCzH0QjcZt6z0ktimuNbs-vJIoaYMQ9iYgRIViAHwAL2NOuQf4Ar0omIRC4iH256hpOuL40lPD0BB2nZPVtCHn3_urHmLTiIi3DStRZ8klOgAiOd4u1bNDHYZFoKVUx4oVd0AB11W9OMcKAGwAgS6dIIzQCSZ5ssZu9hxtr-2OiS2e3zWRYRn4Sf60ouAjav0TLGnJCEmePdWMO9qTdR3M9uiyDW4HUItc9gmzq2ux37Y9UzFc-4HRW-h_U4TUcJh2D30CVmXwmANJRqLNYL3h3fzpQFw1PCenRvmbhSS1JDCkpSzGd9LFx3ZHnceK1luudGpXYXAl6kp6-DHhC95E9RGDtqih0BMAjMmaiVQgeM=",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7327391783&itemId=18805192839&vendorItemId=85935858659&traceid=V0-153-3c2f715142563388&requestid=20261221180033498082843606&token=31850C%7CMIXED&pt=0&slot=6",
+      "image": "https://ads-partners.coupang.com/image1/kVxVffNL7qS1QvQHkbCbUq2Fd-LlSVOCYTvZTBEVCE-KOxHyGqivrILP3A4W8C7VNjMDaezNe74ZMoESSMXVdbxA6fY5qOw_oXPDxsZWC37qXkxugV086nHqiFPptOe62UuqztrYPNbXVBS0F4DqA-d34ebnjh4WK1ocS-MdFxbJYLO_dvSGMhZ4-gWFCYvU84K-lrqFPChhUkerk5X8jXO1mepDrDkpyel9DMhjR-qrCHX-2--uiWzbkAqHEyrNvICzW7qSt6T_oQCgeAakSnj1yVhRoj1Fezi_7uPV3rqmFckSJuVtwSy7DQsKh5C_Wv8S_-K_FZI3n5O0oBLUHKjRIPVIb0E9Jkcp-DeasfLYXFE3spoTeVKiqACFxmIC5waPJLazbIk2_k0qsknN7WVdknRTeTQPRP2VrnaJ3Ne6wSPNvse81S7u5HbOjViQcZEM4HVmMwzKuEooHZu2XhHNps__CqIg2ol16x7J5mC-BXQbfcNsQ0Klw9N1PgGxy45CEvf_8PzwTi1E3enufRazAlJPzFD1YMjI_x6UeWJbvA1hdQM-oKZE4g==",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7327391783&itemId=18805192839&vendorItemId=85935858659&traceid=V0-153-3c2f715142563388&requestid=20261221191858782247816137&token=31850C%7CMIXED&pt=0&slot=6",
       "ship": "로켓배송",
       "shipClass": "rocket",
       "isRocket": true,
       "isFreeShipping": false,
-      "updatedAt": "2026-12-21T18:00:40+09:00"
+      "updatedAt": "2026-12-21T19:19:13+09:00"
+    },
+    {
+      "id": "cp_8527378949",
+      "productId": 8527378949,
+      "name": "[로켓프레시] 셀렉더요그 그릭요거트 오리지널, 500g, 2개",
+      "category": "그릭요거트",
+      "price": 22000,
+      "unitKind": "count",
+      "unitLabel": "2개 기준 1개당",
+      "unitPrice": 11000,
+      "unitVal": "11,000원",
+      "badge": "개당 11,000원",
+      "image": "https://ads-partners.coupang.com/image1/K2W0Jp6auS9eUEejK0rIFTm5QeNpeTwq2kCijBOxyISoMTDfrm3AST4IpvuCOt44P55nhBzby2exLoiMAN2ah4CZJbNHQcAs3AyqH2yK_mJf-7boteoBdvu1Da5JAlO40kxx4eNV8KQ2DC-YYomg9uImxK1oPDaigEfkSkxoZkATZasrK6XQJcDjIwJG6dyVGz4jbtkrEgkO0iiGf8UNTOCrYQvXgxxbuev58-TIhBU_lc7FSfYRitEj9dBwv_c73VCUBqtUPlztwP6ucIJ_BO2LjBH5Ncvd16Q0Fr3xg7NmYx-h5qdlTdYjyfyB7u_Q_QSj49_c4qBmxvLtUqqmBb8kT0aG6S0kkAOWrfhvJxcK21Vo4ifO1d19gRok8UqHY1Nsk0xXtEflIplb94AEbcaPphew3L5ZEh7ks3ZOY8Sv_wG41iKjsdBwZubF76xe3yfM5Tpts_lT00O1kaPYVpNkL6uvX2YfsGZU6YsyeScCaz3kTl8N1vnCxOBWL-7sciVycjhVoA==",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8527378949&itemId=24718359816&vendorItemId=91727649233&traceid=V0-153-c817a5b61bc0489d&clickBeacon=f3c7de70-fd27-11f1-ad35-4008444fbdfb%7E3&requestid=20261221191905998179183074&token=31850C%7CMIXED&pt=1&slot=1",
+      "ship": "로켓배송",
+      "shipClass": "rocket",
+      "isRocket": true,
+      "isFreeShipping": false,
+      "updatedAt": "2026-12-21T19:19:13+09:00"
+    },
+    {
+      "id": "cp_9341801988",
+      "productId": 9341801988,
+      "name": "셀렉더요그 생크림 같은 수제 그릭요거트 라이트 플레인 무가당, 500g, 2개",
+      "category": "그릭요거트",
+      "price": 23420,
+      "unitKind": "count",
+      "unitLabel": "2개 기준 1개당",
+      "unitPrice": 11710,
+      "unitVal": "11,710원",
+      "badge": "개당 11,710원",
+      "image": "https://ads-partners.coupang.com/image1/1MJdA8yKEqNQ7_P01DiAG3XZxaKQJ-lqsTS8WbROkrgg7IwJGpYa58W9gOx1u3ZydfJ2L6Ubw-5GjqmC7Ja0mTOZU1mdbAPtCfuwFB3aVBlH5eSt7WL6DaNDkVsKXBHUGz37P_n0JV14VMi_b2SwJHq3Pdf7YfhdtEHGhFlwiOkTZj8ghzE8NyIhH6duSFV0NMplxJMYYITCcaXZBFU9ZK_I4hwhn-icJq7lMqveK6b5TyA7FuPwADTvNrOQTZkLFC25KOJYiHt_Tvr8JppAGFULrmIoYw7arRl7q8C3GCc5oN7sU9OoomleR5ETILyPTMHwwNLqQa6kFsf3dLFxhPoIhWmAJbicPKjPFXbPt9aw6xV2n6o7Bm8mlVcxWCWQEfF5W2Z1VQxUNoY-gagxwBKHYulC_02ualIpFah_kqSoTNc2TE3wBdkcuIYRD_ZaIAj6ueCERktrWCLJePpKylWJgVNpoSWAtmyGasOL98uIa7D4gGYlCjfRRHlsbBcqkR6MzTUt5gJ5EAfqjlHqH-8eaVJgU1E=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9341801988&itemId=21328849825&vendorItemId=91607577803&traceid=V0-153-b4a5e7f0f4d6e0f8&clickBeacon=f4dde250-fd27-11f1-8485-3b5016dfc0ce%7E3&requestid=20261221191907807152967617&token=31850C%7CMIXED&pt=1&slot=2",
+      "ship": "무료배송",
+      "shipClass": "",
+      "isRocket": false,
+      "isFreeShipping": true,
+      "updatedAt": "2026-12-21T19:19:13+09:00"
+    },
+    {
+      "id": "cp_8960395129",
+      "productId": 8960395129,
+      "name": "매일바이오 그릭요거트 무가당 플레인 8개입",
+      "category": "그릭요거트",
+      "price": 6980,
+      "unitKind": "count",
+      "unitLabel": "8개 기준 1개당",
+      "unitPrice": 873,
+      "unitVal": "873원",
+      "badge": "개당 873원",
+      "image": "https://ads-partners.coupang.com/image1/l-p4RmGYXJFQq8oLlyrdsvK5WZeFwgNbK_JEVtUnGriSqbuILhwhWv5WEyPtrZIjlJIUCDeAbw13cokIzUWZmjlkzkYxz2GRoT6N1CqKM49TowIzght75LGkZ8_xew0wEnrXEnIXSrdWUriKjGNgH3-E6JdIAbiGkY7eaHE3q_r9kunyoUCmtL-CQ1dHO8YoMkMXOA9mWKLR9QtpFmjRTXTnOrRUJ_cO1__aArE0lCNg3lLi8QRPfsUzYfKbMv5ISzVnzCqcnn6KKD4L2MNJ5SNBa0j9lEntoWDIXM4YLyMlKaOhMaAUMWnIjK_rynTXcDFssm6Z-TGemX_KgBFB7o_qG4-OTY5A23OFZYn_h-sseTX0LEhW2z5DtJfeoXzVrmvYlZmEgNt4jqHWxytyUVi9IvthmnqkxbWEGGyFjJODyw1WEqdlVUASmerGWe2KKaga-dLjBzqhBI3eLwE17DXSa7lnfBwNelGm55zsp7y8ngwi7jlx90bvzI-2IFRpgYG5aziiA-rMR4fZPRnzqsVM",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=8960395129&itemId=13743166161&vendorItemId=80993989084&traceid=V0-153-627bd58305b1c101&requestid=20261221191909627198309409&token=31850C%7CMIXED&pt=0&slot=1",
+      "ship": "로켓프레시",
+      "shipClass": "fresh",
+      "isRocket": true,
+      "isFreeShipping": false,
+      "updatedAt": "2026-12-21T19:19:13+09:00"
+    },
+    {
+      "id": "cp_9574455225",
+      "productId": 9574455225,
+      "name": "[로켓프레시] 불가리스 락토프리 그릭요거트 프로틴 41g",
+      "category": "그릭요거트",
+      "price": 8960,
+      "unitKind": "weight",
+      "unitLabel": "100g 기준",
+      "unitPrice": 21854,
+      "unitVal": "21,854원",
+      "badge": "100g당 21,854원",
+      "image": "https://ads-partners.coupang.com/image1/dcGzBP60-jVN4-avdRfQpzIVUD6ZXiXIpFr01fAqolNnp2uJ-FJHzGdezd3xq4SosxVRek61C5yjzZDrfGpsZ4YKzsZteVSvy0QaPiCx5MF60YV8BkvmzUjKFBnUy6hBsvdjEw2UlJqYXM1FCXXfisaIoo5XACrI_vPnFpeGVnXZWdVeqvo1n6FIJ7a9cokHIZ77gcjfHx4lEn8Y_cKgWzvo9Xf5UtCQx196TLafjlXwg37FOKPrmV_pZFkmmD2Uilg4P3ZJVY8Yoc4Q7ly2zWAXnWorE8lr76swbSWxGb0ZsMSlx_nSkR0iviyW5Kv8qjtcZXQG_BevAYgyP10zOzF0PBNRcyPg1O29Qnp_mpz4nxy8QBIFrWngjY0BSO2xT_eFTHKzRaoMBJUUM77H_4ik5R15IuQZPwH7g01ULo_8PDpY1rZdiSd9wY1Mx0-hxjn5pD8GcLVUZpZXV8g0nVkNsIMi127gI2QZpsXA_uxwWtMwgVETnsM6gm5cwTINOHmp1_ykwb6mqFHjsHESceBDr2Hi",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=9574455225&itemId=28593569783&vendorItemId=95537391187&traceid=V0-153-bb690f3de837bcc9&requestid=20261221191911478010867352&token=31850C%7CMIXED&pt=0&slot=4",
+      "ship": "로켓프레시",
+      "shipClass": "fresh",
+      "isRocket": true,
+      "isFreeShipping": false,
+      "updatedAt": "2026-12-21T19:19:13+09:00"
+    },
+    {
+      "id": "cp_6277895309",
+      "productId": 6277895309,
+      "name": "셀렉더요그 플레인 무가당 그릭요거트, 500g, 4개",
+      "category": "그릭요거트",
+      "price": 42000,
+      "unitKind": "count",
+      "unitLabel": "4개 기준 1개당",
+      "unitPrice": 10500,
+      "unitVal": "10,500원",
+      "badge": "개당 10,500원",
+      "image": "https://ads-partners.coupang.com/image1/aDoNTyvFbcdsXAhvaArzVUq4KpZQc5hYoJlR-zyHsKHy8pJ03dgBYcHp5PbZdeA3XqKhGZdwQKu9xWMkbu1-8fvWThb_elVxYKNzW9-CHkgpODgbIWjPomUlndDSx74acAJgW2CmSI50lJpf612tR6NW-Oo9nZSldQLYql83ZqxXr-90TT2o7E08IAUdsK1f3KHRDN720vK1vHHJ9JWlrx4728qKNtsr3F0sCTVxrTKDiICVU9LLNVCci5ncHBYzRtvPqrGR9baTqjt6YPHo6uHbiT8oF-bxgJLcDav39ZaIW7jA2fh0TwrdLpls7hJsQVPLTPDEdkQ-n4bpBgKwflspIE5MHCJA055O3GTq27FcJ-1KQVIJKoGTRakqvGTZJYNXR7alUI827acGXLhEBS0FKdAJ0DSHbzzDGPJ9_MrNuz1d19uMRhrlzDgmeG4AMtfxAHSBb8CwBuCPRfW7gMVGFtvUQ5x03ly4o03XnR83G0YvsqOkGCycE4PD3TlMWRggpr9sYMRFdK4sFefdt8xoUnrWEFsAyjcFjHm5Wdw3G0f9VoQMMznOM22yhw2yErNzCtCbqlB3_uI=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=6277895309&itemId=16416263116&vendorItemId=91643480928&traceid=V0-153-2eb4735041760933&clickBeacon=f3c7de70-fd27-11f1-8b6b-5d1db1e2ea1d%7E3&requestid=20261221191905998179183074&token=31850C%7CMIXED&pt=1&slot=2",
+      "ship": "무료배송",
+      "shipClass": "",
+      "isRocket": false,
+      "isFreeShipping": true,
+      "updatedAt": "2026-12-21T19:19:13+09:00"
+    },
+    {
+      "id": "cp_6809405272",
+      "productId": 6809405272,
+      "name": "매일유업 매일바이오 그릭요거트 무가당플레인 150g 6개입/냉장무배",
+      "category": "그릭요거트",
+      "price": 15840,
+      "unitKind": "count",
+      "unitLabel": "6개 기준 1개당",
+      "unitPrice": 2640,
+      "unitVal": "2,640원",
+      "badge": "개당 2,640원",
+      "image": "https://ads-partners.coupang.com/image1/fXlXt-z2ZTT9hx_NfalzsXu4wo84wknNn7KgSzrBfgXzlPCaJffnNvNRmea6jBVhk0oPxZn3xJC7kMGbRIurorf3i6XH7tXITg1x6GaCMC1cqXUXZHip28bFU2YrqC0JmDGhNXY1O7SXKIiK3r9KXs97U1CLI-3UOGXfAwxgr_FhpNfJpv08-Cz7T2bkuvTUf1DYAhUvm6MUfcfTvYPa-Lb-KiJK25h_3mJpJsAr9ksOToYFOWMwg4Ifj0JHE-1y-0BqJspjFKR1deJNSS5SNhlrDH4WfzWvtLpHaEwIOc6aaCBCr_UVLESQbQQ7vE7Dbr44AYxHEUY2f8En9gvVqWfDpJVJWaEVj_42x9sJ7cuGaydGIouwcNEOZ-NqIChzQ1Rm9z8SyHMwf549FbNjy-y8HzhzIK6pZwarHzEGGfY3V141f5Io29IWcKDa935igJRE03U-Mo7th_apeWhX5Re_rX583UUKrDl8tndxcoUsuHZXGTB_np7WmopITlaMiSaY9q4bQu-nzjLU-IQSNUTxTaKdyGmQ6_SFsU4mb2isGxQ=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=6809405272&itemId=27127605967&vendorItemId=94095889190&traceid=V0-153-98509a4c4e6535cb&requestid=20261221191907807152967617&token=31850C%7CMIXED&pt=0&slot=6",
+      "ship": "무료배송",
+      "shipClass": "",
+      "isRocket": false,
+      "isFreeShipping": true,
+      "updatedAt": "2026-12-21T19:19:13+09:00"
+    },
+    {
+      "id": "cp_249357928",
+      "productId": 249357928,
+      "name": "무지방 그릭요거트 코스트코 커클랜드 플레인 대용량 907G (아이스박스,아이스팩무료), 907g, 1개",
+      "category": "그릭요거트",
+      "price": 6870,
+      "unitKind": "weight",
+      "unitLabel": "100g 기준",
+      "unitPrice": 757,
+      "unitVal": "757원",
+      "badge": "100g당 757원",
+      "image": "https://ads-partners.coupang.com/image1/v7MpJ2Kb0Ew4dX1hv90X2GlZnSP9-0sDU5IsCa3hnKUrFhlAbwNXWhIERSfmsP8Q7ZKiIHhh8aIIx6iDO6HxyAU-N4V3RfmmKB4HcGi_yK59EtC1a-mp60pj_7v34NxmovQST4TRcROUhB6AiWsHrOsHZTwXPG9qQn2GGZHn8-x7EBAm_TZxrZkjUoeCAU_AcdAVJpeR9PI3IGVcX8IRiSH7w-4ZAGpeSWf-NSJL5vCVQhB3MXnSL_2j3tA1rwalPdgBB7R3U_41k-Fx1KKPLIfBNBPFpQthUUPDfQ0FOPaIKZcVNWmx30CZx74Scjhfs2s3uaY4hctwY3eb7ripdjj1gUWUQWT_hMmGaYfPumZ8ZiPsuxaPAvUMKGq34d5aIGFL4pa7Yr5YzAIFo4DUN9Vh3WWerVP7624P-8VfGTL_d_ng6wZtVbr3KWwZs1ekaO2AECY7g_v0AdR6penUUGsyOz9-5lvEGzdSxbpdnm8dO0rhHidR0PTAhxPrXJcY32QUgFI-BYAvyAUm7t6vLOeAlY3bAVo=",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=249357928&itemId=7114074530&vendorItemId=96303348579&traceid=V0-153-b08e143aa086ed2b&clickBeacon=f3c7de70-fd27-11f1-8914-4ac5ba8db225%7E3&requestid=20261221191905998179183074&token=31850C%7CMIXED&pt=1&slot=4",
+      "ship": "일반배송",
+      "shipClass": "",
+      "isRocket": false,
+      "isFreeShipping": false,
+      "updatedAt": "2026-12-21T19:19:13+09:00"
+    },
+    {
+      "id": "cp_7663543620",
+      "productId": 7663543620,
+      "name": "요빌 거품 싹 뺀 진짜 대용량 수제 그릭요거트 무가당 꾸덕",
+      "category": "그릭요거트",
+      "price": 19890,
+      "unitKind": null,
+      "unitLabel": "구성 상세",
+      "unitPrice": null,
+      "unitVal": "쿠팡에서 확인",
+      "badge": "무료배송",
+      "image": "https://ads-partners.coupang.com/image1/3UYbg64yECu27gtA3ciH6rY95Ug29-fawoGqlwk4lgjfLvy8maGKLrXSFBh4iBAe7YkuMzk97uE-cRv9T8tnrSLy2N0Ze90R3HKT9FHRWVHubEPz-aAZPBTjw2RWhwtxJbgFTGeIi8hS6scLv1UTDthjJWQpGDAY1KZ4F_JA2rzAEwVSKTeGrSrZlTsGzSiT4LlmbOUvcNRbaLt0a92equLE7USrDAWo0aJMOtQ75Wg--Rwuwv0BJrPAJi5yxWSmNgCGRk11BbtkAABqwTnYKzrRCTV0pJArx3hCMMLVS_1P0EP_Xmk0-rrd7mcWt8WQxiqewC_vTNmOzUjKcWA_5XTz58tK46sQNJ7X720nqD6yBmi4cCTk8zq3IRp6sUnycSqRoYtM0IWjJpZ0Y9Dw5VqWDJ16OGUeWqHoQ211ccAw1tu6dJxCL9VGsj0XyUQZckoYDekX5A89NszH_CYkpeTNMXYTCxMXehX68QvKl_7uHz103baqW-g8UlD9tmkO92bjHRm1iQvMtifTzLaeNR0MmlsC31CQcQRnR-7MRFL945Hu-fmKzTwu1HIvKQ==",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7356300&pageKey=7663543620&itemId=20423381605&vendorItemId=85001639216&traceid=V0-153-caa6288bb0968030&requestid=20261221191905998179183074&token=31850C%7CMIXED&pt=0&slot=5",
+      "ship": "무료배송",
+      "shipClass": "",
+      "isRocket": false,
+      "isFreeShipping": true,
+      "updatedAt": "2026-12-21T19:19:13+09:00"
     }
   ]
 }
