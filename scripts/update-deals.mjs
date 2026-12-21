@@ -196,12 +196,23 @@ export function parseUnit(name, price) {
   }
 
   // 중량/용량 기준 (개수 정보가 없을 때만)
+  // 영양성분 함량 표기(예: "프로틴 41g", "단백질26g", "21g단백질", "당류 1g")는 제품 중량이 아니다.
+  //   · 수치 앞에 성분명이 단독으로 올 때: "단백질 20g", "프로틴 41g", "당 0g", "포화지방 1g"
+  //   · 수치 뒤에 성분명이 붙을 때: "21g단백질", "1g저당"
+  //   "무가당 500g"·"무지방 907g"처럼 성분명이 수식어(무가당/저당/무지방…) 안에 있는 경우와
+  //   "100g당"·"500g 단백질 40g"의 제품 중량은 그대로 둔다.
+  const NUTRIENT_WORD = '단백질|프로틴|protein|포화지방|트랜스지방|당류|당|설탕|탄수화물|지방|나트륨|콜레스테롤|식이섬유|유산균';
+  const nutrientBefore = new RegExp(`(?:^|[^가-힣a-z])(?:${NUTRIENT_WORD})(?:함량)?\\s*[:/]?\\s*$`, 'i');
+  const nutrientAfter = /^\s*(?:단백질|프로틴|protein|당류|저당|설탕|탄수화물|지방|나트륨|콜레스테롤|식이섬유|유산균)(?!\s*\d)/i;
   const weights = new Set();
   let volume = false;
   for (const m of s.matchAll(/(\d+(?:\.\d+)?)\s*(kg|g|ml|l)(?![a-z])/gi)) {
     const v = Number(m[1]);
     const u = m[2].toLowerCase();
     if (!Number.isFinite(v) || v <= 0) continue;
+    const before = s.slice(0, m.index);
+    const after = s.slice(m.index + m[0].length);
+    if (nutrientBefore.test(before) || nutrientAfter.test(after)) continue;
     if (u === 'kg') weights.add(Math.round(v * 1000));
     else if (u === 'g') weights.add(Math.round(v));
     else if (u === 'l') { weights.add(Math.round(v * 1000)); volume = true; }
