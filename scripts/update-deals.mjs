@@ -122,6 +122,18 @@ export const CATEGORY_CONFIG = [
     exclude: /(강아지|고양이|사료|반려)/,
     max: 8,
   },
+  {
+    label: '그릭요거트',
+    queries: [
+      { keyword: '그릭요거트', limit: 8 },
+      { keyword: '무가당 그릭요거트', limit: 6 },
+      { keyword: '저당 그릭요거트', limit: 5 },
+      { keyword: '단백질 그릭요거트', limit: 5 },
+    ],
+    mustMatch: [/그릭/, /(요거트|요구르트)/],
+    exclude: /(강아지|고양이|사료|반려|메이커|스트레이너|거름망|제조기|키트)/,
+    max: 8,
+  },
 ];
 
 export const CATEGORIES = ['전체', ...CATEGORY_CONFIG.map((c) => c.label)];
